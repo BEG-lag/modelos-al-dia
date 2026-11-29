@@ -1,5 +1,14 @@
 [
  {
+  "antes": 117964,
+  "despues": 65536,
+  "fecha": "2026-11-29",
+  "id": "gpt-oss-20b",
+  "nombre": "gpt-oss-20b",
+  "proveedor": "openai",
+  "tipo": "salida_max"
+ },
+ {
   "antes": 16384,
   "despues": 117964,
   "fecha": "2026-11-28",

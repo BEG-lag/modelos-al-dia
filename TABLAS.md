@@ -1,7 +1,7 @@
 <!-- Archivo generado por `modelos-al-dia build`. No se edita a mano. -->
 # Tablas comparativas
 
-Datos al **28 de noviembre de 2026**. Versión interactiva: <https://beg-lag.github.io/modelos-al-dia/>.
+Datos al **29 de noviembre de 2026**. Versión interactiva: <https://beg-lag.github.io/modelos-al-dia/>.
 Precios de API en USD por millón de tokens (entrada/salida). Cada dato liga a su fuente.
 Etiquetas: [ESTIMADO], [SUPUESTO] y [BRECHA DE DATO] marcan lo que no está confirmado.
 
@@ -304,5 +304,3 @@ Fuente: [models.dev](https://models.dev) y [OpenRouter](https://openrouter.ai/mo
 | 30 oct 2026 | OpenAI | API | [Added automatic review for eligible Agents API projects.](https://developers.openai.com/api/docs/changelog) |
 | 30 oct 2026 | Google | API | [Computer Use generally available (GA)](https://ai.google.dev/gemini-api/docs/changelog#10-30-2026) |
 | 30 oct 2026 | Anthropic | API | [We’ve deprecated fast mode for Claude Opus 4.8, with removal on November 30, 2026.](https://platform.claude.com/docs/en/release-notes/overview) |
-| 29 oct 2026 | Anthropic | API | [The Usage and Cost API is now a legacy API, and so are the usagereport, costreport, userusagereport, and usercostreport endpoints of the Claude Enterprise Analytics API.](https://platform.claude.com/docs/en/release-notes/overview) |
-| 29 oct 2026 | Anthropic | API | [We’ve launched the Usage and Cost Analytics API in beta with the analytics-usage-cost-2026-08-24 beta header.](https://platform.claude.com/docs/en/release-notes/overview) |
