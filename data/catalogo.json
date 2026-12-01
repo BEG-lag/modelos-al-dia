@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29",
+ "actualizado": "2026-11-30",
  "modelos": [
   {
    "alias": [],
@@ -412,28 +412,26 @@
    "tipo": "texto"
   },
   {
-   "alias": [
-    "claude-sonnet-4-5-20250929"
-   ],
+   "alias": [],
    "conocimiento": "2025-01-31",
-   "contexto": 200000,
+   "contexto": 1000000,
    "entrada": [
     "image",
     "pdf",
     "text"
    ],
-   "estado": "obsoleto",
-   "familia": "claude-sonnet",
-   "fuente": "models.dev",
+   "estado": "vigente",
+   "familia": "",
+   "fuente": "openrouter",
    "herramientas": true,
-   "id": "claude-sonnet-4-5",
+   "id": "claude-sonnet-4.5",
    "lanzamiento": "2025-09-29",
-   "nombre": "Claude Sonnet 4.5 (latest)",
+   "nombre": "Claude Sonnet 4.5",
    "openrouter": "anthropic/claude-sonnet-4.5",
    "pesos_abiertos": false,
-   "precio_cache": 0.3,
-   "precio_entrada": 3.0,
-   "precio_salida": 15.0,
+   "precio_cache": 0.0,
+   "precio_entrada": 0.0,
+   "precio_salida": 0.0,
    "proveedor": "anthropic",
    "razonamiento": true,
    "salida": [
@@ -1716,7 +1714,7 @@
    "nombre": "Gemma 3 4B",
    "openrouter": "google/gemma-3-4b-it",
    "pesos_abiertos": true,
-   "precio_cache": 0.0,
+   "precio_cache": null,
    "precio_entrada": 0.0,
    "precio_salida": 0.0,
    "proveedor": "google",
@@ -1724,7 +1722,7 @@
    "salida": [
     "text"
    ],
-   "salida_max": 117964,
+   "salida_max": 16384,
    "tipo": "texto"
   },
   {
@@ -1744,7 +1742,7 @@
    "nombre": "Gemma 3 27B",
    "openrouter": "google/gemma-3-27b-it",
    "pesos_abiertos": true,
-   "precio_cache": null,
+   "precio_cache": 0.0,
    "precio_entrada": 0.0,
    "precio_salida": 0.0,
    "proveedor": "google",
@@ -1752,7 +1750,7 @@
    "salida": [
     "text"
    ],
-   "salida_max": 16384,
+   "salida_max": 117964,
    "tipo": "texto"
   },
   {

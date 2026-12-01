@@ -1,5 +1,98 @@
 [
  {
+  "etiquetas": [],
+  "fecha": "2026-11-30",
+  "fuente": "google-blog",
+  "id": "google-blog-bb99c49ea39d",
+  "origen": "blog",
+  "precision": "dia",
+  "proveedor": "google",
+  "titulo": "How agents are reshaping software engineering",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-11-30",
+  "fuente": "google-blog",
+  "id": "google-blog-173c5e6caaba",
+  "origen": "blog",
+  "precision": "dia",
+  "proveedor": "google",
+  "titulo": "What this year’s Black Friday trends say about how people shop",
+  "url": "https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-11-30",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-e6d622a012bf",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "The Claude Enterprise Analytics API now reports daily usage of the new projects experience, in beta for Claude Enterprise organizations, at GET /v1/organizations/analytics/projects.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [
+   "claude-opus-4-8"
+  ],
+  "fecha": "2026-11-30",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-e477071299bb",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "We’ve removed fast mode for Claude Opus 4.8.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-11-30",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-e33ffb067688",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "The Compliance API now covers the new projects experience, in beta for Claude Enterprise organizations.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [
+   "claude-sonnet-4-5",
+   "claude-sonnet-4-5-20250929"
+  ],
+  "fecha": "2026-11-30",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-c36e16e758a0",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "We’ve retired the Claude Sonnet 4.5 model (claude-sonnet-4-5-20250929 and claude-sonnet-4-5) on the Claude API.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-11-30",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-bdc050fb1709",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "In Claude Managed Agents, update each agent that sets speed: \"fast\" on Claude Opus 4.8 (see Update semantics).",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-11-30",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-9be2f0f63a48",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "If your fast mode requests can fall back to Claude Opus 4.8, check that model’s fallback entry.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
   "etiquetas": [
    "gpt-6-astra-healthcare",
    "gpt-6.1-sol-healthcare",
@@ -598,6 +691,17 @@
   "proveedor": "google",
   "titulo": "Connect Google Wallet to Gemini for personal finance insights",
   "url": "https://blog.google/innovation-and-ai/products/gemini-app/google-wallet-gemini-app/"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-11-13",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-14787367941c",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "The Compliance API Activity Feed no longer records activities that belong to a member’s account for every member.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
  },
  {
   "etiquetas": [],
@@ -4449,6 +4553,17 @@
   "url": "https://platform.claude.com/docs/en/release-notes/overview"
  },
  {
+  "etiquetas": [],
+  "fecha": "2026-07-08",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-3eab1f51f554",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "You can now set an expiration when you create an API key or an Admin API key.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
   "etiquetas": [
    "gpt-realtime-2.1",
    "gpt-realtime-2.1-mini"
@@ -5303,6 +5418,17 @@
   "precision": "mes",
   "proveedor": "xai",
   "titulo": "Public URLs and Files API ↔ image & video integration",
+  "url": "https://docs.x.ai/docs/release-notes"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-06-01",
+  "fuente": "xai-api",
+  "id": "xai-api-c1f809220b6a",
+  "origen": "api",
+  "precision": "mes",
+  "proveedor": "xai",
+  "titulo": "Priority processing",
   "url": "https://docs.x.ai/docs/release-notes"
  },
  {
@@ -6309,6 +6435,28 @@
   "etiquetas": [],
   "fecha": "2026-05-01",
   "fuente": "xai-api",
+  "id": "xai-api-d2d816cfbe7f",
+  "origen": "api",
+  "precision": "mes",
+  "proveedor": "xai",
+  "titulo": "WebSocket Responses API mode",
+  "url": "https://docs.x.ai/docs/release-notes"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-05-01",
+  "fuente": "xai-api",
+  "id": "xai-api-af475cf17179",
+  "origen": "api",
+  "precision": "mes",
+  "proveedor": "xai",
+  "titulo": "Custom voices",
+  "url": "https://docs.x.ai/docs/release-notes"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-05-01",
+  "fuente": "xai-api",
   "id": "xai-api-8e2b4c4148b5",
   "origen": "api",
   "precision": "mes",
@@ -6342,6 +6490,17 @@
   "etiquetas": [],
   "fecha": "2026-05-01",
   "fuente": "xai-api",
+  "id": "xai-api-5ca24d30153c",
+  "origen": "api",
+  "precision": "mes",
+  "proveedor": "xai",
+  "titulo": "Image search in web search",
+  "url": "https://docs.x.ai/docs/release-notes"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-05-01",
+  "fuente": "xai-api",
   "id": "xai-api-399270ad70f1",
   "origen": "api",
   "precision": "mes",
@@ -6358,6 +6517,28 @@
   "precision": "mes",
   "proveedor": "xai",
   "titulo": "Context Compaction",
+  "url": "https://docs.x.ai/docs/release-notes"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-05-01",
+  "fuente": "xai-api",
+  "id": "xai-api-31023ef2ce00",
+  "origen": "api",
+  "precision": "mes",
+  "proveedor": "xai",
+  "titulo": "Smart turn for streaming STT",
+  "url": "https://docs.x.ai/docs/release-notes"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-05-01",
+  "fuente": "xai-api",
+  "id": "xai-api-30b9bc6f4e90",
+  "origen": "api",
+  "precision": "mes",
+  "proveedor": "xai",
+  "titulo": "Context compaction",
   "url": "https://docs.x.ai/docs/release-notes"
  },
  {
@@ -6926,6 +7107,17 @@
   "etiquetas": [],
   "fecha": "2026-04-01",
   "fuente": "xai-api",
+  "id": "xai-api-cbcb0c57010f",
+  "origen": "api",
+  "precision": "mes",
+  "proveedor": "xai",
+  "titulo": "Cost tracking",
+  "url": "https://docs.x.ai/docs/release-notes"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-04-01",
+  "fuente": "xai-api",
   "id": "xai-api-af2b9913f844",
   "origen": "api",
   "precision": "mes",
@@ -7475,6 +7667,39 @@
   "precision": "mes",
   "proveedor": "xai",
   "titulo": "Batch API supports Image and Video generation",
+  "url": "https://docs.x.ai/docs/release-notes"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-03-01",
+  "fuente": "xai-api",
+  "id": "xai-api-ddd49bb9774a",
+  "origen": "api",
+  "precision": "mes",
+  "proveedor": "xai",
+  "titulo": "Batch API supports image and video generation",
+  "url": "https://docs.x.ai/docs/release-notes"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-03-01",
+  "fuente": "xai-api",
+  "id": "xai-api-bdd38cfe6d8c",
+  "origen": "api",
+  "precision": "mes",
+  "proveedor": "xai",
+  "titulo": "Grok 4.20 and Grok 4.20 multi-agent are live",
+  "url": "https://docs.x.ai/docs/release-notes"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-03-01",
+  "fuente": "xai-api",
+  "id": "xai-api-a644677c41ad",
+  "origen": "api",
+  "precision": "mes",
+  "proveedor": "xai",
+  "titulo": "Text-to-speech is available",
   "url": "https://docs.x.ai/docs/release-notes"
  },
  {
@@ -8601,6 +8826,17 @@
   "url": "https://docs.x.ai/docs/release-notes"
  },
  {
+  "etiquetas": [],
+  "fecha": "2026-01-01",
+  "fuente": "xai-api",
+  "id": "xai-api-ba0efd20165e",
+  "origen": "api",
+  "precision": "mes",
+  "proveedor": "xai",
+  "titulo": "Video generation & next-gen image generation",
+  "url": "https://docs.x.ai/docs/release-notes"
+ },
+ {
   "etiquetas": [
    "chatgpt-image-latest",
    "gpt-image-1.5"
@@ -9500,6 +9736,17 @@
   "precision": "mes",
   "proveedor": "xai",
   "titulo": "Files API is generally available",
+  "url": "https://docs.x.ai/docs/release-notes"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2025-11-01",
+  "fuente": "xai-api",
+  "id": "xai-api-b4467c67e559",
+  "origen": "api",
+  "precision": "mes",
+  "proveedor": "xai",
+  "titulo": "New tools available",
   "url": "https://docs.x.ai/docs/release-notes"
  },
  {
@@ -12059,6 +12306,17 @@
  {
   "etiquetas": [],
   "fecha": "2025-05-01",
+  "fuente": "xai-api",
+  "id": "xai-api-0b89fa3a7637",
+  "origen": "api",
+  "precision": "mes",
+  "proveedor": "xai",
+  "titulo": "Live search is available on API",
+  "url": "https://docs.x.ai/docs/release-notes"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2025-05-01",
   "fuente": "anthropic-api",
   "id": "anthropic-api-764294806cc4",
   "origen": "api",
@@ -12595,6 +12853,17 @@
   "url": "https://docs.x.ai/docs/release-notes"
  },
  {
+  "etiquetas": [],
+  "fecha": "2025-03-01",
+  "fuente": "xai-api",
+  "id": "xai-api-9dbf9da9373c",
+  "origen": "api",
+  "precision": "mes",
+  "proveedor": "xai",
+  "titulo": "Image generation model available on API",
+  "url": "https://docs.x.ai/docs/release-notes"
+ },
+ {
   "etiquetas": [
    "gemini-2.0-pro-exp-02-05"
   ],
@@ -12998,6 +13267,17 @@
   "url": "https://docs.x.ai/docs/release-notes"
  },
  {
+  "etiquetas": [],
+  "fecha": "2025-02-01",
+  "fuente": "xai-api",
+  "id": "xai-api-17f8c8325800",
+  "origen": "api",
+  "precision": "mes",
+  "proveedor": "xai",
+  "titulo": "Audit logs",
+  "url": "https://docs.x.ai/docs/release-notes"
+ },
+ {
   "etiquetas": [
    "o3-mini",
    "o3-mini-2025-01-31"
@@ -13137,6 +13417,28 @@
   "proveedor": "anthropic",
   "titulo": "We’ve optimized support for prompt caching in the Message Batches API to improve cache hit rate.",
   "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2025-01-01",
+  "fuente": "xai-api",
+  "id": "xai-api-ab93cb740240",
+  "origen": "api",
+  "precision": "mes",
+  "proveedor": "xai",
+  "titulo": "Docs dark mode",
+  "url": "https://docs.x.ai/docs/release-notes"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2025-01-01",
+  "fuente": "xai-api",
+  "id": "xai-api-5ef79879e54a",
+  "origen": "api",
+  "precision": "mes",
+  "proveedor": "xai",
+  "titulo": "Status page",
+  "url": "https://docs.x.ai/docs/release-notes"
  },
  {
   "etiquetas": [],
