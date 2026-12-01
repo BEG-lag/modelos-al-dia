@@ -1,5 +1,104 @@
 [
  {
+  "antes": "GPT-5 Image Mini",
+  "despues": null,
+  "fecha": "2026-12-01",
+  "id": "gpt-5-image-mini",
+  "nombre": "GPT-5 Image Mini",
+  "proveedor": "openai",
+  "tipo": "retirado"
+ },
+ {
+  "antes": 1.25,
+  "despues": 0.75,
+  "fecha": "2026-12-01",
+  "id": "gemini-2.5-pro",
+  "nombre": "Gemini 2.5 Pro",
+  "proveedor": "google",
+  "tipo": "precio_entrada"
+ },
+ {
+  "antes": 10.0,
+  "despues": 3.75,
+  "fecha": "2026-12-01",
+  "id": "gemini-2.5-pro",
+  "nombre": "Gemini 2.5 Pro",
+  "proveedor": "google",
+  "tipo": "precio_salida"
+ },
+ {
+  "antes": 2.0,
+  "despues": 4.0,
+  "fecha": "2026-12-01",
+  "id": "gemini-4-argon",
+  "nombre": "Gemini 4 Argon",
+  "proveedor": "google",
+  "tipo": "precio_entrada"
+ },
+ {
+  "antes": 10.0,
+  "despues": 20.0,
+  "fecha": "2026-12-01",
+  "id": "gemini-4-argon",
+  "nombre": "Gemini 4 Argon",
+  "proveedor": "google",
+  "tipo": "precio_salida"
+ },
+ {
+  "antes": 2.0,
+  "despues": 4.0,
+  "fecha": "2026-12-01",
+  "id": "gemini-4-carbon",
+  "nombre": "Gemini 4 Carbon",
+  "proveedor": "google",
+  "tipo": "precio_entrada"
+ },
+ {
+  "antes": 10.0,
+  "despues": 20.0,
+  "fecha": "2026-12-01",
+  "id": "gemini-4-carbon",
+  "nombre": "Gemini 4 Carbon",
+  "proveedor": "google",
+  "tipo": "precio_salida"
+ },
+ {
+  "antes": 4.0,
+  "despues": 5.0,
+  "fecha": "2026-12-01",
+  "id": "gpt-5.6",
+  "nombre": "GPT-5.6",
+  "proveedor": "openai",
+  "tipo": "precio_entrada"
+ },
+ {
+  "antes": 20.0,
+  "despues": 30.0,
+  "fecha": "2026-12-01",
+  "id": "gpt-5.6",
+  "nombre": "GPT-5.6",
+  "proveedor": "openai",
+  "tipo": "precio_salida"
+ },
+ {
+  "antes": 4.0,
+  "despues": 5.0,
+  "fecha": "2026-12-01",
+  "id": "gpt-5.6-sol",
+  "nombre": "GPT-5.6 Sol",
+  "proveedor": "openai",
+  "tipo": "precio_entrada"
+ },
+ {
+  "antes": 20.0,
+  "despues": 30.0,
+  "fecha": "2026-12-01",
+  "id": "gpt-5.6-sol",
+  "nombre": "GPT-5.6 Sol",
+  "proveedor": "openai",
+  "tipo": "precio_salida"
+ },
+ {
   "antes": null,
   "despues": "Claude Sonnet 4.5",
   "fecha": "2026-11-30",
