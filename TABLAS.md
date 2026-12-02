@@ -1,7 +1,7 @@
 <!-- Archivo generado por `modelos-al-dia build`. No se edita a mano. -->
 # Tablas comparativas
 
-Datos al **1 de diciembre de 2026**. Versión interactiva: <https://beg-lag.github.io/modelos-al-dia/>.
+Datos al **2 de diciembre de 2026**. Versión interactiva: <https://beg-lag.github.io/modelos-al-dia/>.
 Precios de API en USD por millón de tokens (entrada/salida). Cada dato liga a su fuente.
 Etiquetas: [ESTIMADO], [SUPUESTO] y [BRECHA DE DATO] marcan lo que no está confirmado.
 
@@ -119,7 +119,7 @@ Etiquetas: [ESTIMADO], [SUPUESTO] y [BRECHA DE DATO] marcan lo que no está conf
 | [**Devin (Devin Desktop, antes Windsurf)**](https://devin.ai/pricing)<br>Cognition | ide, escritorio, cli, web, nube, slack | SWE-2, SWE-2 Flash, Claude Fable 5.1, modelos de OpenAI, Anthropic, Google y abiertos | Free 0 USD; Pro 20 USD (incluye Devin Cloud y uso de tu plan de ChatGPT); Max 200 USD; Teams 80 USD; Enterprise a cotizar. | ✅ | ✅ | ✅ | ✅ | ✅ | ❓ | 🟡 | ❓ | 🟡 |
 | [**Kiro**](https://kiro.dev/pricing/)<br>Amazon Web Services | ide, cli, web, nube | Auto, Claude Opus 5.5, Claude Sonnet 5.5, GPT-5.6 Sol, Grok 4.7, Kimi K3, Qwen3 Coder Next | Free 0 USD (50 créditos); Pro 20 USD (1,000); Pro+ 40 USD (2,000); Pro Max 100 USD (5,000); Power 200 USD (10,000); Teams 20 USD por asiento; crédito extra 0.04 USD. | ✅ | ✅ | ✅ | ✅ | 🟡 | ❓ | ✅ | ✅ | ❓ |
 | [**Cline**](https://github.com/cline/cline)<br>Cline Bot Inc.<br>`v4.1.28` | ide, cli, escritorio | cualquier modelo vía tu propia API key o el proveedor Cline | Gratis para individuos (Apache 2.0); se paga solo la inferencia (BYOK o proveedor Cline). Enterprise a cotizar (incluye plugin de JetBrains). | ✅ | ✅ | ❓ | ❓ | ❓ | ❓ | ✅ | ❓ | ✅ |
-| [**OpenCode**](https://opencode.ai/) [ESTIMADO]<br>Anomaly (antes SST)<br>`v2.4.3` | cli, escritorio, movil | más de 200 proveedores vía Models.dev, incluidos modelos locales y suscripciones de ChatGPT o Copilot | Gratis (MIT) con modelos gratuitos sin cuenta; OpenCode Go desde 10 USD/mes con modelos seleccionados; o tus propias llaves y suscripciones. | ✅ | ✅ | ⚪ | ❓ | ❓ | ❓ | ✅ | ❓ | ✅ |
+| [**OpenCode**](https://opencode.ai/) [ESTIMADO]<br>Anomaly (antes SST)<br>`vscode-v1.0.1` | cli, escritorio, movil | más de 200 proveedores vía Models.dev, incluidos modelos locales y suscripciones de ChatGPT o Copilot | Gratis (MIT) con modelos gratuitos sin cuenta; OpenCode Go desde 10 USD/mes con modelos seleccionados; o tus propias llaves y suscripciones. | ✅ | ✅ | ⚪ | ❓ | ❓ | ❓ | ✅ | ❓ | ✅ |
 
 ## 6. Catálogo de la API: modelos de texto vigentes
 
@@ -203,10 +203,16 @@ Fuente: [models.dev](https://models.dev) y [OpenRouter](https://openrouter.ai/mo
 
 | Fecha | Proveedor | Origen | Nota |
 |---|---|---|---|
+| 2 dic 2026 | OpenAI | Blog | [Bringing dots to more people in ChatGPT](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt) |
+| 2 dic 2026 | Google | Blog | [See what 14 builders are making with Gemini 4 models](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/) |
+| 2 dic 2026 | Google | Blog | [Introducing Gemini 4 Live and Gemini 4 Live Translate](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/) |
+| 2 dic 2026 | Google | API | [Gemini 4 Live (gemini-4-live)](https://ai.google.dev/gemini-api/docs/changelog#12-02-2026) |
+| 2 dic 2026 | Google | API | [Gemini 4 Live Translate (gemini-4-live-translate)](https://ai.google.dev/gemini-api/docs/changelog#12-02-2026) |
 | 1 dic 2026 | Google | Blog | [Ask Family Link makes managing parental controls easier](https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/) |
 | 1 dic 2026 | Google | API | [Gemini 4 Carbon and Gemini 4 Argon standard pricing](https://ai.google.dev/gemini-api/docs/changelog#12-01-2026) |
 | 1 dic 2026 | Google | API | [Gemini 2.5 Flash deprecation and automatic routing](https://ai.google.dev/gemini-api/docs/changelog#12-01-2026) |
 | 1 dic 2026 | Google | API | [Gemini 2.5 Pro deprecation and automatic routing](https://ai.google.dev/gemini-api/docs/changelog#12-01-2026) |
+| 1 dic 2026 | Google | API | [Gemini 4 Argon deprecation](https://ai.google.dev/gemini-api/docs/changelog#12-01-2026) |
 | 1 dic 2026 | Anthropic | API | [We’ve launched Claude Managed Agents in beta on Amazon Bedrock.](https://platform.claude.com/docs/en/release-notes/overview) |
 | 30 nov 2026 | Google | Blog | [How agents are reshaping software engineering](https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/) |
 | 30 nov 2026 | Google | Blog | [What this year’s Black Friday trends say about how people shop](https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/) |
@@ -315,5 +321,3 @@ Fuente: [models.dev](https://models.dev) y [OpenRouter](https://openrouter.ai/mo
 | 2 nov 2026 | Google | API | [Gemini 2.5 Flash deprecation](https://ai.google.dev/gemini-api/docs/changelog#11-02-2026) |
 | 2 nov 2026 | Google | API | [Gemini 2.5 Pro deprecation](https://ai.google.dev/gemini-api/docs/changelog#11-02-2026) |
 | 2 nov 2026 | Anthropic | API | [Long conversations and agent loops on the Messages API can now send smaller requests and get a lower time to first token with message threads, in beta with the message-threads-2026-08-12 beta header.](https://platform.claude.com/docs/en/release-notes/overview) |
-| nov 2026 | xAI | API | [grok-build-0.1 end of life](https://docs.x.ai/docs/release-notes) |
-| nov 2026 | xAI | API | [grok-imagine-image-quality retired](https://docs.x.ai/docs/release-notes) |

@@ -5,9 +5,49 @@
   <link rel="self" type="application/atom+xml" href="https://beg-lag.github.io/modelos-al-dia/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://beg-lag.github.io/modelos-al-dia/"/>
   <id>https://beg-lag.github.io/modelos-al-dia/feed.xml</id>
-  <updated>2026-12-01T12:00:00Z</updated>
+  <updated>2026-12-02T12:00:00Z</updated>
   <author><name>Benjamín Esponda García</name><uri>https://pivotek.mx</uri></author>
   <generator uri="https://github.com/BEG-lag/modelos-al-dia">modelos-al-dia</generator>
+  <entry>
+    <title>OpenAI: Bringing dots to more people in ChatGPT</title>
+    <link rel="alternate" href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/openai-blog-8e9e6821bf60</id>
+    <updated>2026-12-02T12:00:00Z</updated>
+    <category term="openai" label="OpenAI"/>
+    <summary>OpenAI, blog.</summary>
+  </entry>
+  <entry>
+    <title>Google: See what 14 builders are making with Gemini 4 models</title>
+    <link rel="alternate" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-blog-e69a39e812bb</id>
+    <updated>2026-12-02T12:00:00Z</updated>
+    <category term="google" label="Google"/>
+    <summary>Google, blog.</summary>
+  </entry>
+  <entry>
+    <title>Google: Introducing Gemini 4 Live and Gemini 4 Live Translate</title>
+    <link rel="alternate" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-blog-c6b98f5cded6</id>
+    <updated>2026-12-02T12:00:00Z</updated>
+    <category term="google" label="Google"/>
+    <summary>Google, blog.</summary>
+  </entry>
+  <entry>
+    <title>Google: Gemini 4 Live (gemini-4-live)</title>
+    <link rel="alternate" href="https://ai.google.dev/gemini-api/docs/changelog#12-02-2026"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-api-4358f7d1fa11</id>
+    <updated>2026-12-02T12:00:00Z</updated>
+    <category term="google" label="Google"/>
+    <summary>Google, notas de la API.</summary>
+  </entry>
+  <entry>
+    <title>Google: Gemini 4 Live Translate (gemini-4-live-translate)</title>
+    <link rel="alternate" href="https://ai.google.dev/gemini-api/docs/changelog#12-02-2026"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-api-1f78c6761ca0</id>
+    <updated>2026-12-02T12:00:00Z</updated>
+    <category term="google" label="Google"/>
+    <summary>Google, notas de la API.</summary>
+  </entry>
   <entry>
     <title>Google: Ask Family Link makes managing parental controls easier</title>
     <link rel="alternate" href="https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/"/>
@@ -36,6 +76,14 @@
     <title>Google: Gemini 2.5 Pro deprecation and automatic routing</title>
     <link rel="alternate" href="https://ai.google.dev/gemini-api/docs/changelog#12-01-2026"/>
     <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-api-402cbbf5e49b</id>
+    <updated>2026-12-01T12:00:00Z</updated>
+    <category term="google" label="Google"/>
+    <summary>Google, notas de la API.</summary>
+  </entry>
+  <entry>
+    <title>Google: Gemini 4 Argon deprecation</title>
+    <link rel="alternate" href="https://ai.google.dev/gemini-api/docs/changelog#12-01-2026"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-api-1c21c69ad8d2</id>
     <updated>2026-12-01T12:00:00Z</updated>
     <category term="google" label="Google"/>
     <summary>Google, notas de la API.</summary>
@@ -1157,54 +1205,6 @@
     <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
     <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-06d8298566ca</id>
     <updated>2026-10-21T12:00:00Z</updated>
-    <category term="anthropic" label="Anthropic"/>
-    <summary>Anthropic, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic: We’ve released new versions of the client SDKs and the ant CLI that send API version 2026-10-21 by default: Python SDK 2.0.0, TypeScript SDK 1.0.0, C# SDK 13.0.0, Go SDK 2.0.0, Java SDK 3.0.0, PHP SDK 1.0.0, Ruby SDK…</title>
-    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-01ed42a52611</id>
-    <updated>2026-10-21T12:00:00Z</updated>
-    <category term="anthropic" label="Anthropic"/>
-    <summary>Anthropic, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI: You can now choose 12-hour prompt caching in the API. 12-hour prompt caching keeps shared instructions, tools, and context cached longer to benefit from lower cached-input pricing, even when requests are hours apart.…</title>
-    <link rel="alternate" href="https://developers.openai.com/api/docs/changelog"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/openai-api-a2f165b8d53a</id>
-    <updated>2026-10-20T12:00:00Z</updated>
-    <category term="openai" label="OpenAI"/>
-    <summary>OpenAI, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic: In Claude Managed Agents, sessions follow your organization’s web search settings on the Capabilities page of the Claude Console: the Allow web search setting since October 6, and its web search domain restrictions…</title>
-    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-ea9fbf85d720</id>
-    <updated>2026-10-20T12:00:00Z</updated>
-    <category term="anthropic" label="Anthropic"/>
-    <summary>Anthropic, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic: Organization admins can now turn off web fetch for their organization on the Capabilities page of the Claude Console.</title>
-    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-df614b3e9420</id>
-    <updated>2026-10-20T12:00:00Z</updated>
-    <category term="anthropic" label="Anthropic"/>
-    <summary>Anthropic, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic: In Claude Managed Agents, the webfetch tool now follows your organization’s web fetch domain restrictions set on the Capabilities page of the Claude Console.</title>
-    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-8983089a6958</id>
-    <updated>2026-10-20T12:00:00Z</updated>
-    <category term="anthropic" label="Anthropic"/>
-    <summary>Anthropic, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic: We’ve launched user profiles, so you can tell Anthropic which of your end customers each API request is for.</title>
-    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-76fd4fe79fe7</id>
-    <updated>2026-10-20T12:00:00Z</updated>
     <category term="anthropic" label="Anthropic"/>
     <summary>Anthropic, notas de la API.</summary>
   </entry>

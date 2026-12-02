@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01",
+ "actualizado": "2026-12-02",
  "modelos": [
   {
    "alias": [],
@@ -2964,35 +2964,6 @@
   },
   {
    "alias": [],
-   "conocimiento": null,
-   "contexto": null,
-   "entrada": [
-    "image",
-    "text"
-   ],
-   "estado": "obsoleto",
-   "familia": "gpt-image",
-   "fuente": "models.dev",
-   "herramientas": false,
-   "id": "gpt-image-1.5",
-   "lanzamiento": "2025-11-25",
-   "nombre": "gpt-image-1.5",
-   "openrouter": null,
-   "pesos_abiertos": false,
-   "precio_cache": 1.25,
-   "precio_entrada": 5.0,
-   "precio_salida": 10.0,
-   "proveedor": "openai",
-   "razonamiento": false,
-   "salida": [
-    "image",
-    "text"
-   ],
-   "salida_max": null,
-   "tipo": "imagen"
-  },
-  {
-   "alias": [],
    "conocimiento": "2024-09-30",
    "contexto": 400000,
    "entrada": [
@@ -3159,35 +3130,6 @@
    ],
    "salida_max": 272000,
    "tipo": "texto"
-  },
-  {
-   "alias": [],
-   "conocimiento": null,
-   "contexto": null,
-   "entrada": [
-    "image",
-    "text"
-   ],
-   "estado": "obsoleto",
-   "familia": "gpt-image-mini",
-   "fuente": "models.dev",
-   "herramientas": false,
-   "id": "gpt-image-1-mini",
-   "lanzamiento": "2025-09-26",
-   "nombre": "gpt-image-1-mini",
-   "openrouter": null,
-   "pesos_abiertos": false,
-   "precio_cache": null,
-   "precio_entrada": null,
-   "precio_salida": null,
-   "proveedor": "openai",
-   "razonamiento": false,
-   "salida": [
-    "image",
-    "text"
-   ],
-   "salida_max": null,
-   "tipo": "imagen"
   },
   {
    "alias": [],

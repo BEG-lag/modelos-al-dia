@@ -210,6 +210,11 @@
  "grok-build": [],
  "opencode": [
   {
+   "fecha": "2026-12-02",
+   "url": "https://github.com/anomalyco/opencode/releases/tag/vscode-v1.0.1",
+   "version": "vscode-v1.0.1"
+  },
+  {
    "fecha": "2026-11-29",
    "url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.3",
    "version": "v2.4.3"

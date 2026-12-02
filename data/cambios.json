@@ -1,5 +1,23 @@
 [
  {
+  "antes": "gpt-image-1-mini",
+  "despues": null,
+  "fecha": "2026-12-02",
+  "id": "gpt-image-1-mini",
+  "nombre": "gpt-image-1-mini",
+  "proveedor": "openai",
+  "tipo": "retirado"
+ },
+ {
+  "antes": "gpt-image-1.5",
+  "despues": null,
+  "fecha": "2026-12-02",
+  "id": "gpt-image-1.5",
+  "nombre": "gpt-image-1.5",
+  "proveedor": "openai",
+  "tipo": "retirado"
+ },
+ {
   "antes": "GPT-5 Image Mini",
   "despues": null,
   "fecha": "2026-12-01",
