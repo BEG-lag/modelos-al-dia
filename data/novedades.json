@@ -1,6 +1,71 @@
 [
  {
   "etiquetas": [],
+  "fecha": "2026-12-01",
+  "fuente": "google-blog",
+  "id": "google-blog-2154df4f7bcd",
+  "origen": "blog",
+  "precision": "dia",
+  "proveedor": "google",
+  "titulo": "Ask Family Link makes managing parental controls easier",
+  "url": "https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/"
+ },
+ {
+  "etiquetas": [
+   "gemini-4-argon",
+   "gemini-4-carbon"
+  ],
+  "fecha": "2026-12-01",
+  "fuente": "google-api",
+  "id": "google-api-f7e14a8e803b",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "google",
+  "titulo": "Gemini 4 Carbon and Gemini 4 Argon standard pricing",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#12-01-2026"
+ },
+ {
+  "etiquetas": [
+   "gemini-2.5-flash",
+   "gemini-2.5-flash-lite",
+   "gemini-3.5-flash-lite"
+  ],
+  "fecha": "2026-12-01",
+  "fuente": "google-api",
+  "id": "google-api-60a6efea4edc",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "google",
+  "titulo": "Gemini 2.5 Flash deprecation and automatic routing",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#12-01-2026"
+ },
+ {
+  "etiquetas": [
+   "gemini-2.5-pro",
+   "gemini-3.8-flash"
+  ],
+  "fecha": "2026-12-01",
+  "fuente": "google-api",
+  "id": "google-api-402cbbf5e49b",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "google",
+  "titulo": "Gemini 2.5 Pro deprecation and automatic routing",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#12-01-2026"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-01",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-f93f972dcc02",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "We’ve launched Claude Managed Agents in beta on Amazon Bedrock.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [],
   "fecha": "2026-11-30",
   "fuente": "google-blog",
   "id": "google-blog-bb99c49ea39d",
@@ -893,6 +958,17 @@
   "etiquetas": [],
   "fecha": "2026-11-09",
   "fuente": "anthropic-api",
+  "id": "anthropic-api-eb81d0c18e30",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "Four changes from Claude Fable 5.1 can break code on these models.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-11-09",
+  "fuente": "anthropic-api",
   "id": "anthropic-api-ce32aa8d689f",
   "origen": "api",
   "precision": "dia",
@@ -940,6 +1016,17 @@
   "etiquetas": [],
   "fecha": "2026-11-09",
   "fuente": "anthropic-api",
+  "id": "anthropic-api-7c6e8c41fac0",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "Thinking blocks from both models work only in the account that produced them or in an account linked to it.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-11-09",
+  "fuente": "anthropic-api",
   "id": "anthropic-api-727df0011c08",
   "origen": "api",
   "precision": "dia",
@@ -956,6 +1043,20 @@
   "precision": "dia",
   "proveedor": "anthropic",
   "titulo": "Dreams (research preview) now supports Claude Fable 5.2.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [
+   "claude-fable-5-2",
+   "claude-mythos-5-2"
+  ],
+  "fecha": "2026-11-09",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-41d82f3e6445",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "We’ve launched Claude Fable 5.2 (claude-fable-5-2) and Claude Mythos 5.2 (claude-mythos-5-2), built for demanding reasoning and long-horizon agentic work.",
   "url": "https://platform.claude.com/docs/en/release-notes/overview"
  },
  {
@@ -2752,6 +2853,17 @@
   "etiquetas": [],
   "fecha": "2026-09-14",
   "fuente": "anthropic-api",
+  "id": "anthropic-api-5960bc56c9f3",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "With the thinking-binding-controls-2026-08-01 beta header, inputtransformations gains a second entry type, thinkingmismatchallowed.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-09-14",
+  "fuente": "anthropic-api",
   "id": "anthropic-api-42d56e395b8a",
   "origen": "api",
   "precision": "dia",
@@ -3207,6 +3319,17 @@
   "precision": "dia",
   "proveedor": "anthropic",
   "titulo": "thinking.display accepts a third value, \"updates\", in beta (thinking-display-updates-2026-08-18 header).",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-09-01",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-466647f5d1b4",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "Thinking blocks from Claude Fable 5.1 and Claude Mythos 5.1 are preserved across turns only for the model that produced them or a newer one.",
   "url": "https://platform.claude.com/docs/en/release-notes/overview"
  },
  {

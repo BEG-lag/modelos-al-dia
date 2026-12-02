@@ -1,6 +1,11 @@
 {
  "claude-code": [
   {
+   "fecha": "2026-12-01",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+   "version": "v2.1.334"
+  },
+  {
    "fecha": "2026-11-30",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
    "version": "v2.1.333"
@@ -155,6 +160,11 @@
  ],
  "codex": [
   {
+   "fecha": "2026-12-02",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0",
+   "version": "rust-v0.173.0"
+  },
+  {
    "fecha": "2026-11-24",
    "url": "https://github.com/openai/codex/releases/tag/rust-v0.172.0",
    "version": "rust-v0.172.0"
@@ -166,6 +176,11 @@
   }
  ],
  "gemini-cli": [
+  {
+   "fecha": "2026-12-02",
+   "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0",
+   "version": "v0.72.0"
+  },
   {
    "fecha": "2026-11-24",
    "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.1",
