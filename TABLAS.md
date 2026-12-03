@@ -1,7 +1,7 @@
 <!-- Archivo generado por `modelos-al-dia build`. No se edita a mano. -->
 # Tablas comparativas
 
-Datos al **2 de diciembre de 2026**. Versión interactiva: <https://beg-lag.github.io/modelos-al-dia/>.
+Datos al **3 de diciembre de 2026**. Versión interactiva: <https://beg-lag.github.io/modelos-al-dia/>.
 Precios de API en USD por millón de tokens (entrada/salida). Cada dato liga a su fuente.
 Etiquetas: [ESTIMADO], [SUPUESTO] y [BRECHA DE DATO] marcan lo que no está confirmado.
 
@@ -108,7 +108,7 @@ Etiquetas: [ESTIMADO], [SUPUESTO] y [BRECHA DE DATO] marcan lo que no está conf
 
 | Producto | Dónde corre | Modelos | Precio | MCP | Subagentes | Tareas en la nube | Abre PR | Revisa código | Prueba en navegador | Hooks y extensiones | Memoria del proyecto | SDK |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [**Claude Code**](https://code.claude.com/docs/en/overview)<br>Anthropic<br>`v2.1.334` | cli, ide, escritorio, web, movil, nube, slack | Claude Opus 5.5, Claude Sonnet 5.5, Claude Haiku 5.5, Claude Fable 5.2 | Incluido en Pro (20 USD/mes mensual o 17 USD/mes anual), Max (desde 100 USD/mes), Team y Enterprise; o pago por uso con API. Fable 5.2 puede cobrarse aparte con créditos de uso. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| [**Claude Code**](https://code.claude.com/docs/en/overview)<br>Anthropic<br>`v2.1.335` | cli, ide, escritorio, web, movil, nube, slack | Claude Opus 5.5, Claude Sonnet 5.5, Claude Haiku 5.5, Claude Fable 5.2 | Incluido en Pro (20 USD/mes mensual o 17 USD/mes anual), Max (desde 100 USD/mes), Team y Enterprise; o pago por uso con API. Fable 5.2 puede cobrarse aparte con créditos de uso. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | [**Codex**](https://learn.chatgpt.com/docs/pricing)<br>OpenAI<br>`rust-v0.173.0` | cli, ide, escritorio, web, movil, nube, slack | GPT-6.2 Sol, GPT-6.2 Astra, GPT-6.1 Terra, GPT-6.1 Sol, GPT-6 Luna | Incluido en ChatGPT Free y Go (8 USD) con límites y solo GPT-6 Luna; Plus 20 USD; Pro desde 100 USD (100, 200 y 500); Business 20 USD/usuario anual (25 mensual); Enterprise y Edu a cotizar; o pago por uso con API key (sin funciones de nube). | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | [**Google Antigravity**](https://antigravity.google/docs/models)<br>Google | escritorio, ide, cli, web | Gemini 4 Neon, Gemini 4 Argon, Gemini 4 Hydrogen, Gemini 4 Carbon, Orchestrator, Gemini 3.8 Flash, Claude Opus 5.5, Claude Sonnet 5.5, GPT-OSS-120b | Sin costo para desarrolladores con Gemini 3.8 Flash y modelos legados; Google AI Pro (20 USD) con cuota de entrada; AI Ultra de 100 USD (5x Pro) y de 200 USD (20x Pro); empresas vía Gemini Enterprise Agent Platform. | ✅ | ✅ | 🟡 | ❓ | 🟡 | ✅ | ✅ | 🟡 | ✅ |
 | [**Gemini CLI**](https://github.com/google-gemini/gemini-cli)<br>Google<br>`v0.72.0` | cli, ide | Gemini 3.1 Pro, Gemini 3 Flash, Gemini 2.5 Pro, Gemini 2.5 Flash | Ya no hay acceso gratuito ni con Google AI Pro o Ultra (pasaron a Antigravity CLI el 18 de junio de 2026). Se usa con licencias Gemini Code Assist Standard o Enterprise, Code Assist for GitHub, o llaves de pago de API o Vertex AI. | ✅ | 🟡 | ⚪ | ❓ | ❓ | ❓ | ✅ | ✅ | 🟡 |
@@ -119,7 +119,7 @@ Etiquetas: [ESTIMADO], [SUPUESTO] y [BRECHA DE DATO] marcan lo que no está conf
 | [**Devin (Devin Desktop, antes Windsurf)**](https://devin.ai/pricing)<br>Cognition | ide, escritorio, cli, web, nube, slack | SWE-2, SWE-2 Flash, Claude Fable 5.1, modelos de OpenAI, Anthropic, Google y abiertos | Free 0 USD; Pro 20 USD (incluye Devin Cloud y uso de tu plan de ChatGPT); Max 200 USD; Teams 80 USD; Enterprise a cotizar. | ✅ | ✅ | ✅ | ✅ | ✅ | ❓ | 🟡 | ❓ | 🟡 |
 | [**Kiro**](https://kiro.dev/pricing/)<br>Amazon Web Services | ide, cli, web, nube | Auto, Claude Opus 5.5, Claude Sonnet 5.5, GPT-5.6 Sol, Grok 4.7, Kimi K3, Qwen3 Coder Next | Free 0 USD (50 créditos); Pro 20 USD (1,000); Pro+ 40 USD (2,000); Pro Max 100 USD (5,000); Power 200 USD (10,000); Teams 20 USD por asiento; crédito extra 0.04 USD. | ✅ | ✅ | ✅ | ✅ | 🟡 | ❓ | ✅ | ✅ | ❓ |
 | [**Cline**](https://github.com/cline/cline)<br>Cline Bot Inc.<br>`v4.1.28` | ide, cli, escritorio | cualquier modelo vía tu propia API key o el proveedor Cline | Gratis para individuos (Apache 2.0); se paga solo la inferencia (BYOK o proveedor Cline). Enterprise a cotizar (incluye plugin de JetBrains). | ✅ | ✅ | ❓ | ❓ | ❓ | ❓ | ✅ | ❓ | ✅ |
-| [**OpenCode**](https://opencode.ai/) [ESTIMADO]<br>Anomaly (antes SST)<br>`vscode-v1.0.1` | cli, escritorio, movil | más de 200 proveedores vía Models.dev, incluidos modelos locales y suscripciones de ChatGPT o Copilot | Gratis (MIT) con modelos gratuitos sin cuenta; OpenCode Go desde 10 USD/mes con modelos seleccionados; o tus propias llaves y suscripciones. | ✅ | ✅ | ⚪ | ❓ | ❓ | ❓ | ✅ | ❓ | ✅ |
+| [**OpenCode**](https://opencode.ai/) [ESTIMADO]<br>Anomaly (antes SST)<br>`v2.4.4` | cli, escritorio, movil | más de 200 proveedores vía Models.dev, incluidos modelos locales y suscripciones de ChatGPT o Copilot | Gratis (MIT) con modelos gratuitos sin cuenta; OpenCode Go desde 10 USD/mes con modelos seleccionados; o tus propias llaves y suscripciones. | ✅ | ✅ | ⚪ | ❓ | ❓ | ❓ | ✅ | ❓ | ✅ |
 
 ## 6. Catálogo de la API: modelos de texto vigentes
 
@@ -203,11 +203,13 @@ Fuente: [models.dev](https://models.dev) y [OpenRouter](https://openrouter.ai/mo
 
 | Fecha | Proveedor | Origen | Nota |
 |---|---|---|---|
+| 3 dic 2026 | OpenAI | API | [Released Health alerts to monitor error rates, prompt cache hit rates, rate limit utilization, and service tier spillover.](https://developers.openai.com/api/docs/changelog) |
 | 2 dic 2026 | OpenAI | Blog | [Bringing dots to more people in ChatGPT](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt) |
 | 2 dic 2026 | Google | Blog | [See what 14 builders are making with Gemini 4 models](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/) |
 | 2 dic 2026 | Google | Blog | [Introducing Gemini 4 Live and Gemini 4 Live Translate](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/) |
 | 2 dic 2026 | Google | API | [Gemini 4 Live (gemini-4-live)](https://ai.google.dev/gemini-api/docs/changelog#12-02-2026) |
 | 2 dic 2026 | Google | API | [Gemini 4 Live Translate (gemini-4-live-translate)](https://ai.google.dev/gemini-api/docs/changelog#12-02-2026) |
+| 2 dic 2026 | Anthropic | Blog | [Joint statement on transition to post-quantum cryptography](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography) |
 | 1 dic 2026 | Google | Blog | [Ask Family Link makes managing parental controls easier](https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/) |
 | 1 dic 2026 | Google | API | [Gemini 4 Carbon and Gemini 4 Argon standard pricing](https://ai.google.dev/gemini-api/docs/changelog#12-01-2026) |
 | 1 dic 2026 | Google | API | [Gemini 2.5 Flash deprecation and automatic routing](https://ai.google.dev/gemini-api/docs/changelog#12-01-2026) |
@@ -317,7 +319,3 @@ Fuente: [models.dev](https://models.dev) y [OpenRouter](https://openrouter.ai/mo
 | 4 nov 2026 | Google | API | [Voice remixing for Gemini 3.8 TTS](https://ai.google.dev/gemini-api/docs/changelog#11-04-2026) |
 | 4 nov 2026 | Anthropic | API | [We’ve added error codes to the SDK so you can handle one cause of an error without parsing the response body.](https://platform.claude.com/docs/en/release-notes/overview) |
 | 3 nov 2026 | Anthropic | API | [Text generated by Claude Mythos 5, Claude Opus 4.7, and Claude Sonnet 4.6 carries Anthropic’s text watermark on the platforms listed in How Claude marks AI-generated content.](https://platform.claude.com/docs/en/release-notes/overview) |
-| 2 nov 2026 | OpenAI | API | [Outbound SIP calling is now available to all organizations through the Live API.](https://developers.openai.com/api/docs/changelog) |
-| 2 nov 2026 | Google | API | [Gemini 2.5 Flash deprecation](https://ai.google.dev/gemini-api/docs/changelog#11-02-2026) |
-| 2 nov 2026 | Google | API | [Gemini 2.5 Pro deprecation](https://ai.google.dev/gemini-api/docs/changelog#11-02-2026) |
-| 2 nov 2026 | Anthropic | API | [Long conversations and agent loops on the Messages API can now send smaller requests and get a lower time to first token with message threads, in beta with the message-threads-2026-08-12 beta header.](https://platform.claude.com/docs/en/release-notes/overview) |

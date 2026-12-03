@@ -1,6 +1,11 @@
 {
  "claude-code": [
   {
+   "fecha": "2026-12-03",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+   "version": "v2.1.335"
+  },
+  {
    "fecha": "2026-12-01",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
    "version": "v2.1.334"
@@ -209,6 +214,11 @@
  ],
  "grok-build": [],
  "opencode": [
+  {
+   "fecha": "2026-12-03",
+   "url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.4",
+   "version": "v2.4.4"
+  },
   {
    "fecha": "2026-12-02",
    "url": "https://github.com/anomalyco/opencode/releases/tag/vscode-v1.0.1",
