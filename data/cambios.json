@@ -1,5 +1,41 @@
 [
  {
+  "antes": null,
+  "despues": "Claude Mythos 5",
+  "fecha": "2026-12-04",
+  "id": "claude-mythos-5",
+  "nombre": "Claude Mythos 5",
+  "proveedor": "anthropic",
+  "tipo": "nuevo"
+ },
+ {
+  "antes": null,
+  "despues": "Claude Mythos 5.1",
+  "fecha": "2026-12-04",
+  "id": "claude-mythos-5.1",
+  "nombre": "Claude Mythos 5.1",
+  "proveedor": "anthropic",
+  "tipo": "nuevo"
+ },
+ {
+  "antes": null,
+  "despues": "Claude Mythos 5.2",
+  "fecha": "2026-12-04",
+  "id": "claude-mythos-5.2",
+  "nombre": "Claude Mythos 5.2",
+  "proveedor": "anthropic",
+  "tipo": "nuevo"
+ },
+ {
+  "antes": null,
+  "despues": "GPT-5.6 Cyber",
+  "fecha": "2026-12-04",
+  "id": "gpt-5.6-cyber",
+  "nombre": "GPT-5.6 Cyber",
+  "proveedor": "openai",
+  "tipo": "nuevo"
+ },
+ {
   "antes": "vigente",
   "despues": "obsoleto",
   "fecha": "2026-12-03",
