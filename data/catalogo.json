@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02",
+ "actualizado": "2026-12-03",
  "modelos": [
   {
    "alias": [],
@@ -633,7 +633,7 @@
     "text",
     "video"
    ],
-   "estado": "vigente",
+   "estado": "obsoleto",
    "familia": "gemini",
    "fuente": "models.dev",
    "herramientas": true,

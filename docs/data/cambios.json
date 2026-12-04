@@ -1,5 +1,14 @@
 [
  {
+  "antes": "vigente",
+  "despues": "obsoleto",
+  "fecha": "2026-12-03",
+  "id": "gemini-4-argon",
+  "nombre": "Gemini 4 Argon",
+  "proveedor": "google",
+  "tipo": "estado"
+ },
+ {
   "antes": "gpt-image-1-mini",
   "despues": null,
   "fecha": "2026-12-02",

@@ -17,6 +17,46 @@
     <summary>OpenAI, notas de la API.</summary>
   </entry>
   <entry>
+    <title>OpenAI: Released Health alerts which allows platform users to get notified when certain metrics violate thresholds or when certain events are triggered, through the configured notification mechanisms.</title>
+    <link rel="alternate" href="https://developers.openai.com/api/docs/changelog"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/openai-api-167f76584008</id>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <category term="openai" label="OpenAI"/>
+    <summary>OpenAI, notas de la API.</summary>
+  </entry>
+  <entry>
+    <title>Google: The latest AI news we announced in November 2026</title>
+    <link rel="alternate" href="https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-blog-dd1a5e0703f5</id>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <category term="google" label="Google"/>
+    <summary>Google, blog.</summary>
+  </entry>
+  <entry>
+    <title>Google: 3 Gemini holiday trends — and prompts to try</title>
+    <link rel="alternate" href="https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-blog-0f72444db267</id>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <category term="google" label="Google"/>
+    <summary>Google, blog.</summary>
+  </entry>
+  <entry>
+    <title>Google: Mid-conversation system instructions (Public Preview)</title>
+    <link rel="alternate" href="https://ai.google.dev/gemini-api/docs/changelog#12-03-2026"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-api-9ef8e063a7be</id>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <category term="google" label="Google"/>
+    <summary>Google, notas de la API.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic: We’ve launched the Terraform provider in beta, so you can manage Claude Platform resources as code.</title>
+    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-1bc4ba951611</id>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <category term="anthropic" label="Anthropic"/>
+    <summary>Anthropic, notas de la API.</summary>
+  </entry>
+  <entry>
     <title>OpenAI: Bringing dots to more people in ChatGPT</title>
     <link rel="alternate" href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"/>
     <id>tag:beg-lag.github.io,2026:modelos-al-dia/openai-blog-8e9e6821bf60</id>
@@ -1165,46 +1205,6 @@
     <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
     <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-39b467c49442</id>
     <updated>2026-10-22T12:00:00Z</updated>
-    <category term="anthropic" label="Anthropic"/>
-    <summary>Anthropic, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic: Fast mode is available for Claude Opus 5.5 on Claude Models on Google Cloud (Anthropic managed).</title>
-    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-2c2d3cdec3d3</id>
-    <updated>2026-10-22T12:00:00Z</updated>
-    <category term="anthropic" label="Anthropic"/>
-    <summary>Anthropic, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI: ChatGPT Ads expands to 26 new countries as over 100,000 advertisers have used the platform</title>
-    <link rel="alternate" href="https://openai.com/index/chatgpt-ads-expands-26-new-countries"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/openai-blog-996ed8c29f3e</id>
-    <updated>2026-10-21T12:00:00Z</updated>
-    <category term="openai" label="OpenAI"/>
-    <summary>OpenAI, blog.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI: You can now choose which service tiers projects can use in Platform settings.</title>
-    <link rel="alternate" href="https://developers.openai.com/api/docs/changelog"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/openai-api-03038ed9c948</id>
-    <updated>2026-10-21T12:00:00Z</updated>
-    <category term="openai" label="OpenAI"/>
-    <summary>OpenAI, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic: Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust</title>
-    <link rel="alternate" href="https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-blog-d2544204a5c2</id>
-    <updated>2026-10-21T12:00:00Z</updated>
-    <category term="anthropic" label="Anthropic"/>
-    <summary>Anthropic, blog.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic: We’ve released API version 2026-10-21.</title>
-    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-49cb1443d2b4</id>
-    <updated>2026-10-21T12:00:00Z</updated>
     <category term="anthropic" label="Anthropic"/>
     <summary>Anthropic, notas de la API.</summary>
   </entry>
