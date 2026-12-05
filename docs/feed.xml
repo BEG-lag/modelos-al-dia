@@ -5,9 +5,17 @@
   <link rel="self" type="application/atom+xml" href="https://beg-lag.github.io/modelos-al-dia/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://beg-lag.github.io/modelos-al-dia/"/>
   <id>https://beg-lag.github.io/modelos-al-dia/feed.xml</id>
-  <updated>2026-12-04T12:00:00Z</updated>
+  <updated>2026-12-05T12:00:00Z</updated>
   <author><name>Benjamín Esponda García</name><uri>https://pivotek.mx</uri></author>
   <generator uri="https://github.com/BEG-lag/modelos-al-dia">modelos-al-dia</generator>
+  <entry>
+    <title>Anthropic: Joint statement from Anthropic and OpenAI on recent advances in cryptography</title>
+    <link rel="alternate" href="https://www.anthropic.com/news/joint-statement-cryptography"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-blog-26dd537328b4</id>
+    <updated>2026-12-05T12:00:00Z</updated>
+    <category term="anthropic" label="Anthropic"/>
+    <summary>Anthropic, blog.</summary>
+  </entry>
   <entry>
     <title>Google: Durable implicit caching (SSD) for Gemini 4 models</title>
     <link rel="alternate" href="https://ai.google.dev/gemini-api/docs/changelog#12-04-2026"/>
@@ -1199,13 +1207,5 @@
     <updated>2026-10-22T12:00:00Z</updated>
     <category term="openai" label="OpenAI"/>
     <summary>OpenAI, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic: Open call for guest investigators in the life sciences</title>
-    <link rel="alternate" href="https://www.anthropic.com/news/open-call-guest-investigators-life-sciences"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-blog-8e74cc0d7171</id>
-    <updated>2026-10-22T12:00:00Z</updated>
-    <category term="anthropic" label="Anthropic"/>
-    <summary>Anthropic, blog.</summary>
   </entry>
 </feed>

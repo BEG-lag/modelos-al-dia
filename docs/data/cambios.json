@@ -1,5 +1,41 @@
 [
  {
+  "antes": "GPT-3.5 Turbo (older v0613)",
+  "despues": null,
+  "fecha": "2026-12-05",
+  "id": "gpt-3.5-turbo-0613",
+  "nombre": "GPT-3.5 Turbo (older v0613)",
+  "proveedor": "openai",
+  "tipo": "retirado"
+ },
+ {
+  "antes": "GPT-3.5 Turbo 16k",
+  "despues": null,
+  "fecha": "2026-12-05",
+  "id": "gpt-3.5-turbo-16k",
+  "nombre": "GPT-3.5 Turbo 16k",
+  "proveedor": "openai",
+  "tipo": "retirado"
+ },
+ {
+  "antes": "GPT-4",
+  "despues": null,
+  "fecha": "2026-12-05",
+  "id": "gpt-4",
+  "nombre": "GPT-4",
+  "proveedor": "openai",
+  "tipo": "retirado"
+ },
+ {
+  "antes": 65536,
+  "despues": 117964,
+  "fecha": "2026-12-05",
+  "id": "gpt-oss-20b",
+  "nombre": "gpt-oss-20b",
+  "proveedor": "openai",
+  "tipo": "salida_max"
+ },
+ {
   "antes": null,
   "despues": "Claude Mythos 5",
   "fecha": "2026-12-04",

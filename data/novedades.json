@@ -1,6 +1,17 @@
 [
  {
   "etiquetas": [],
+  "fecha": "2026-12-05",
+  "fuente": "anthropic-blog",
+  "id": "anthropic-blog-26dd537328b4",
+  "origen": "blog",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+  "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+ },
+ {
+  "etiquetas": [],
   "fecha": "2026-12-04",
   "fuente": "google-api",
   "id": "google-api-e0185d5792f7",

@@ -3381,12 +3381,12 @@
    "salida": [
     "text"
    ],
-   "salida_max": 65536,
+   "salida_max": 117964,
    "tipo": "texto"
   },
   {
    "alias": [],
-   "conocimiento": "2024-05",
+   "conocimiento": "2024-06",
    "contexto": 200000,
    "entrada": [
     "image",
@@ -3414,7 +3414,7 @@
   },
   {
    "alias": [],
-   "conocimiento": "2024-05",
+   "conocimiento": "2024-06",
    "contexto": 200000,
    "entrada": [
     "image",
@@ -3443,7 +3443,7 @@
   },
   {
    "alias": [],
-   "conocimiento": "2024-04",
+   "conocimiento": "2024-06",
    "contexto": 1047576,
    "entrada": [
     "image",
@@ -3472,7 +3472,7 @@
   },
   {
    "alias": [],
-   "conocimiento": "2024-04",
+   "conocimiento": "2024-06",
    "contexto": 1047576,
    "entrada": [
     "image",
@@ -3530,7 +3530,7 @@
   },
   {
    "alias": [],
-   "conocimiento": "2023-09",
+   "conocimiento": "2023-10",
    "contexto": 128000,
    "entrada": [
     "image",
@@ -3591,7 +3591,7 @@
     "gpt-4o-2024-08-06",
     "gpt-4o-2024-11-20"
    ],
-   "conocimiento": "2023-09",
+   "conocimiento": "2023-10",
    "contexto": 128000,
    "entrada": [
     "image",
@@ -3649,33 +3649,6 @@
   },
   {
    "alias": [],
-   "conocimiento": "2021-09-30",
-   "contexto": 4095,
-   "entrada": [
-    "text"
-   ],
-   "estado": "vigente",
-   "familia": "",
-   "fuente": "openrouter",
-   "herramientas": true,
-   "id": "gpt-3.5-turbo-0613",
-   "lanzamiento": "2024-01-25",
-   "nombre": "GPT-3.5 Turbo (older v0613)",
-   "openrouter": "openai/gpt-3.5-turbo-0613",
-   "pesos_abiertos": false,
-   "precio_cache": null,
-   "precio_entrada": 0.0,
-   "precio_salida": 0.0,
-   "proveedor": "openai",
-   "razonamiento": false,
-   "salida": [
-    "text"
-   ],
-   "salida_max": 3685,
-   "tipo": "texto"
-  },
-  {
-   "alias": [],
    "conocimiento": "2024-01",
    "contexto": 8191,
    "entrada": [
@@ -3727,60 +3700,6 @@
    ],
    "salida_max": 1536,
    "tipo": "embeddings"
-  },
-  {
-   "alias": [],
-   "conocimiento": "2021-09-30",
-   "contexto": 16385,
-   "entrada": [
-    "text"
-   ],
-   "estado": "vigente",
-   "familia": "",
-   "fuente": "openrouter",
-   "herramientas": true,
-   "id": "gpt-3.5-turbo-16k",
-   "lanzamiento": "2023-08-28",
-   "nombre": "GPT-3.5 Turbo 16k",
-   "openrouter": "openai/gpt-3.5-turbo-16k",
-   "pesos_abiertos": false,
-   "precio_cache": null,
-   "precio_entrada": 0.0,
-   "precio_salida": 0.0,
-   "proveedor": "openai",
-   "razonamiento": false,
-   "salida": [
-    "text"
-   ],
-   "salida_max": 4096,
-   "tipo": "texto"
-  },
-  {
-   "alias": [],
-   "conocimiento": "2021-09-30",
-   "contexto": 8191,
-   "entrada": [
-    "text"
-   ],
-   "estado": "vigente",
-   "familia": "",
-   "fuente": "openrouter",
-   "herramientas": true,
-   "id": "gpt-4",
-   "lanzamiento": "2023-05-28",
-   "nombre": "GPT-4",
-   "openrouter": "openai/gpt-4",
-   "pesos_abiertos": false,
-   "precio_cache": null,
-   "precio_entrada": 0.0,
-   "precio_salida": 100.0,
-   "proveedor": "openai",
-   "razonamiento": false,
-   "salida": [
-    "text"
-   ],
-   "salida_max": 4096,
-   "tipo": "texto"
   },
   {
    "alias": [],
