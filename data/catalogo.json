@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04",
+ "actualizado": "2026-12-05",
  "modelos": [
   {
    "alias": [],
@@ -3346,7 +3346,7 @@
    "nombre": "gpt-oss-120b",
    "openrouter": "openai/gpt-oss-120b",
    "pesos_abiertos": true,
-   "precio_cache": 0.0,
+   "precio_cache": null,
    "precio_entrada": 0.0,
    "precio_salida": 0.0,
    "proveedor": "openai",
