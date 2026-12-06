@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05",
+ "actualizado": "2026-12-06",
  "modelos": [
   {
    "alias": [],
@@ -3276,7 +3276,7 @@
   },
   {
    "alias": [],
-   "conocimiento": "2024-05-30",
+   "conocimiento": "2024-05-31",
    "contexto": 400000,
    "entrada": [
     "image",
@@ -3304,7 +3304,7 @@
   },
   {
    "alias": [],
-   "conocimiento": "2024-05-30",
+   "conocimiento": "2024-05-31",
    "contexto": 400000,
    "entrada": [
     "image",

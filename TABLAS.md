@@ -1,7 +1,7 @@
 <!-- Archivo generado por `modelos-al-dia build`. No se edita a mano. -->
 # Tablas comparativas
 
-Datos al **5 de diciembre de 2026**. Versión interactiva: <https://beg-lag.github.io/modelos-al-dia/>.
+Datos al **6 de diciembre de 2026**. Versión interactiva: <https://beg-lag.github.io/modelos-al-dia/>.
 Precios de API en USD por millón de tokens (entrada/salida). Cada dato liga a su fuente.
 Etiquetas: [ESTIMADO], [SUPUESTO] y [BRECHA DE DATO] marcan lo que no está confirmado.
 
@@ -313,12 +313,3 @@ Fuente: [models.dev](https://models.dev) y [OpenRouter](https://openrouter.ai/mo
 | 9 nov 2026 | Anthropic | API | [No other model reads thinking blocks from Claude Fable 5.2 or Claude Mythos 5.2.](https://platform.claude.com/docs/en/release-notes/overview) |
 | 9 nov 2026 | Anthropic | API | [Claude Fable 5.2 and Claude Mythos 5.2 read other models’ thinking blocks on the Claude API and Claude Models on Google Cloud (Google managed).](https://platform.claude.com/docs/en/release-notes/overview) |
 | 6 nov 2026 | Google | API | [Gemini Embedding 2 Preview deprecation](https://ai.google.dev/gemini-api/docs/changelog#11-06-2026) |
-| 5 nov 2026 | OpenAI | Blog | [GPT‑6 Cyber: Advancing the frontier of aligned cybersecurity agents](https://openai.com/index/introducing-gpt-6-cyber) |
-| 5 nov 2026 | OpenAI | API | [Use GPT-6 Cyber to investigate vulnerabilities, reproduce them in an authorized test environment, and verify fixes.](https://developers.openai.com/api/docs/changelog) |
-| 5 nov 2026 | Google | API | [Gemini Omni 1.1 Flash automatic routing notice](https://ai.google.dev/gemini-api/docs/changelog#11-05-2026) |
-| 5 nov 2026 | Google | API | [Gemini Omni 1.2 Flash generally available (GA)](https://ai.google.dev/gemini-api/docs/changelog#11-05-2026) |
-| 5 nov 2026 | Google | API | [Expanded Office and OpenDocument file support](https://ai.google.dev/gemini-api/docs/changelog#11-05-2026) |
-| 5 nov 2026 | Google | API | [More file types and file URIs in function responses](https://ai.google.dev/gemini-api/docs/changelog#11-05-2026) |
-| 5 nov 2026 | Anthropic | API | [You can now sign a member of your Claude Enterprise (claude.ai) organization out of Claude everywhere with the Admin API.](https://platform.claude.com/docs/en/release-notes/overview) |
-| 5 nov 2026 | Anthropic | API | [You can now set up an IP allowlist for your organization in the Claude Console, in beta.](https://platform.claude.com/docs/en/release-notes/overview) |
-| 5 nov 2026 | Anthropic | API | [The Compliance API now includes Security posture data, in beta for Claude Enterprise organizations.](https://platform.claude.com/docs/en/release-notes/overview) |
