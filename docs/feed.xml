@@ -17,6 +17,14 @@
     <summary>Anthropic, blog.</summary>
   </entry>
   <entry>
+    <title>OpenAI: Use an Admin API key to read and update your organization’s profile and settings.</title>
+    <link rel="alternate" href="https://developers.openai.com/api/docs/changelog"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/openai-api-509203d037f0</id>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <category term="openai" label="OpenAI"/>
+    <summary>OpenAI, notas de la API.</summary>
+  </entry>
+  <entry>
     <title>Google: Durable implicit caching (SSD) for Gemini 4 models</title>
     <link rel="alternate" href="https://ai.google.dev/gemini-api/docs/changelog#12-04-2026"/>
     <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-api-e0185d5792f7</id>
@@ -1199,13 +1207,5 @@
     <updated>2026-10-22T12:00:00Z</updated>
     <category term="openai" label="OpenAI"/>
     <summary>OpenAI, blog.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI: The Decisions API is now generally available with gpt-6-luna.</title>
-    <link rel="alternate" href="https://developers.openai.com/api/docs/changelog"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/openai-api-ddccad6d204f</id>
-    <updated>2026-10-22T12:00:00Z</updated>
-    <category term="openai" label="OpenAI"/>
-    <summary>OpenAI, notas de la API.</summary>
   </entry>
 </feed>

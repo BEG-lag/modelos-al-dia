@@ -204,6 +204,7 @@ Fuente: [models.dev](https://models.dev) y [OpenRouter](https://openrouter.ai/mo
 | Fecha | Proveedor | Origen | Nota |
 |---|---|---|---|
 | 5 dic 2026 | Anthropic | Blog | [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) |
+| 4 dic 2026 | OpenAI | API | [Use an Admin API key to read and update your organization’s profile and settings.](https://developers.openai.com/api/docs/changelog) |
 | 4 dic 2026 | Google | API | [Durable implicit caching (SSD) for Gemini 4 models](https://ai.google.dev/gemini-api/docs/changelog#12-04-2026) |
 | 4 dic 2026 | Anthropic | API | [File checks for Inference hooks are in beta for Claude Enterprise organizations.](https://platform.claude.com/docs/en/release-notes/overview) |
 | 3 dic 2026 | OpenAI | API | [Released Health alerts to monitor error rates, prompt cache hit rates, rate limit utilization, and service tier spillover.](https://developers.openai.com/api/docs/changelog) |
