@@ -197,6 +197,11 @@
  ],
  "gemini-cli": [
   {
+   "fecha": "2026-12-07",
+   "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1",
+   "version": "v0.72.1"
+  },
+  {
    "fecha": "2026-12-02",
    "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0",
    "version": "v0.72.0"

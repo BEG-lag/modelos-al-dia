@@ -1,5 +1,14 @@
 [
  {
+  "antes": 117964,
+  "despues": 16384,
+  "fecha": "2026-12-07",
+  "id": "gemma-3-27b-it",
+  "nombre": "Gemma 3 27B",
+  "proveedor": "google",
+  "tipo": "salida_max"
+ },
+ {
   "antes": "GPT-3.5 Turbo (older v0613)",
   "despues": null,
   "fecha": "2026-12-05",
