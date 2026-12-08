@@ -1,6 +1,28 @@
 [
  {
   "etiquetas": [],
+  "fecha": "2026-12-07",
+  "fuente": "google-blog",
+  "id": "google-blog-0d4c9221820b",
+  "origen": "blog",
+  "precision": "dia",
+  "proveedor": "google",
+  "titulo": "Join Google and Kaggle’s new AI Evaluation Intensive",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-06",
+  "fuente": "openai-api",
+  "id": "openai-api-51eccfb38d56",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "openai",
+  "titulo": "Released OpenAI Java SDK 5.0 with improved extensibility, updated runtime dependencies, a standalone Responses API package, and removal of retired APIs.",
+  "url": "https://developers.openai.com/api/docs/changelog"
+ },
+ {
+  "etiquetas": [],
   "fecha": "2026-12-05",
   "fuente": "anthropic-blog",
   "id": "anthropic-blog-26dd537328b4",
@@ -125,6 +147,17 @@
   "proveedor": "openai",
   "titulo": "Bringing dots to more people in ChatGPT",
   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-02",
+  "fuente": "openai-api",
+  "id": "openai-api-0398e5a44f62",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "openai",
+  "titulo": "Released OpenAI Go SDK 4.0 with support for base64-encoded embeddings, improved request serialization, stronger authentication and webhook verification, and removal of retired APIs.",
+  "url": "https://developers.openai.com/api/docs/changelog"
  },
  {
   "etiquetas": [],
@@ -554,6 +587,17 @@
   "proveedor": "anthropic",
   "titulo": "The List User Activity endpoint will change in the same way when you filter by projectid. messagecount and distinctconversationcount can be higher, lastactivitydate can be later, and more users can appear.",
   "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-11-21",
+  "fuente": "openai-api",
+  "id": "openai-api-5b1626f39a0b",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "openai",
+  "titulo": "Released OpenAI Ruby SDK 1.0 with stronger compatibility guarantees, improved Responses API types, support for named graders, and removal of retired APIs.",
+  "url": "https://developers.openai.com/api/docs/changelog"
  },
  {
   "etiquetas": [],

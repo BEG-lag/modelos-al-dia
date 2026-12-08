@@ -5,9 +5,25 @@
   <link rel="self" type="application/atom+xml" href="https://beg-lag.github.io/modelos-al-dia/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://beg-lag.github.io/modelos-al-dia/"/>
   <id>https://beg-lag.github.io/modelos-al-dia/feed.xml</id>
-  <updated>2026-12-05T12:00:00Z</updated>
+  <updated>2026-12-07T12:00:00Z</updated>
   <author><name>Benjamín Esponda García</name><uri>https://pivotek.mx</uri></author>
   <generator uri="https://github.com/BEG-lag/modelos-al-dia">modelos-al-dia</generator>
+  <entry>
+    <title>Google: Join Google and Kaggle’s new AI Evaluation Intensive</title>
+    <link rel="alternate" href="https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-blog-0d4c9221820b</id>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <category term="google" label="Google"/>
+    <summary>Google, blog.</summary>
+  </entry>
+  <entry>
+    <title>OpenAI: Released OpenAI Java SDK 5.0 with improved extensibility, updated runtime dependencies, a standalone Responses API package, and removal of retired APIs.</title>
+    <link rel="alternate" href="https://developers.openai.com/api/docs/changelog"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/openai-api-51eccfb38d56</id>
+    <updated>2026-12-06T12:00:00Z</updated>
+    <category term="openai" label="OpenAI"/>
+    <summary>OpenAI, notas de la API.</summary>
+  </entry>
   <entry>
     <title>Anthropic: Joint statement from Anthropic and OpenAI on recent advances in cryptography</title>
     <link rel="alternate" href="https://www.anthropic.com/news/joint-statement-cryptography"/>
@@ -95,6 +111,14 @@
     <updated>2026-12-02T12:00:00Z</updated>
     <category term="openai" label="OpenAI"/>
     <summary>OpenAI, blog.</summary>
+  </entry>
+  <entry>
+    <title>OpenAI: Released OpenAI Go SDK 4.0 with support for base64-encoded embeddings, improved request serialization, stronger authentication and webhook verification, and removal of retired APIs.</title>
+    <link rel="alternate" href="https://developers.openai.com/api/docs/changelog"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/openai-api-0398e5a44f62</id>
+    <updated>2026-12-02T12:00:00Z</updated>
+    <category term="openai" label="OpenAI"/>
+    <summary>OpenAI, notas de la API.</summary>
   </entry>
   <entry>
     <title>Google: See what 14 builders are making with Gemini 4 models</title>
@@ -383,6 +407,14 @@
     <updated>2026-11-23T12:00:00Z</updated>
     <category term="anthropic" label="Anthropic"/>
     <summary>Anthropic, notas de la API.</summary>
+  </entry>
+  <entry>
+    <title>OpenAI: Released OpenAI Ruby SDK 1.0 with stronger compatibility guarantees, improved Responses API types, support for named graders, and removal of retired APIs.</title>
+    <link rel="alternate" href="https://developers.openai.com/api/docs/changelog"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/openai-api-5b1626f39a0b</id>
+    <updated>2026-11-21T12:00:00Z</updated>
+    <category term="openai" label="OpenAI"/>
+    <summary>OpenAI, notas de la API.</summary>
   </entry>
   <entry>
     <title>Google: Get your year-end tasks done with new Connected Apps.</title>
@@ -1175,37 +1207,5 @@
     <updated>2026-10-26T12:00:00Z</updated>
     <category term="google" label="Google"/>
     <summary>Google, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic: Anthropic files S-1 with the SEC for proposed initial public offering</title>
-    <link rel="alternate" href="https://www.anthropic.com/news/s1-sec"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-blog-b5e6eaa01d47</id>
-    <updated>2026-10-26T12:00:00Z</updated>
-    <category term="anthropic" label="Anthropic"/>
-    <summary>Anthropic, blog.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI: Added scheduled automations to the Agents API public beta.</title>
-    <link rel="alternate" href="https://developers.openai.com/api/docs/changelog"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/openai-api-e9894de53206</id>
-    <updated>2026-10-23T12:00:00Z</updated>
-    <category term="openai" label="OpenAI"/>
-    <summary>OpenAI, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic: The Claude Tag API is available in beta for Claude Enterprise organizations with the experimental-claude-tag-2026-10-21 beta header.</title>
-    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-4ad55d7d68de</id>
-    <updated>2026-10-23T12:00:00Z</updated>
-    <category term="anthropic" label="Anthropic"/>
-    <summary>Anthropic, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI: Build more responsive apps with the Decisions API</title>
-    <link rel="alternate" href="https://openai.com/index/decisions-api"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/openai-blog-9491a7ccc78e</id>
-    <updated>2026-10-22T12:00:00Z</updated>
-    <category term="openai" label="OpenAI"/>
-    <summary>OpenAI, blog.</summary>
   </entry>
 </feed>
