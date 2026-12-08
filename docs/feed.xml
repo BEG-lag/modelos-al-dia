@@ -5,9 +5,73 @@
   <link rel="self" type="application/atom+xml" href="https://beg-lag.github.io/modelos-al-dia/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://beg-lag.github.io/modelos-al-dia/"/>
   <id>https://beg-lag.github.io/modelos-al-dia/feed.xml</id>
-  <updated>2026-12-07T12:00:00Z</updated>
+  <updated>2026-12-08T12:00:00Z</updated>
   <author><name>Benjamín Esponda García</name><uri>https://pivotek.mx</uri></author>
   <generator uri="https://github.com/BEG-lag/modelos-al-dia">modelos-al-dia</generator>
+  <entry>
+    <title>Google: Introducing Nano Banana 3 and a fresh new image experience in Gemini</title>
+    <link rel="alternate" href="https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-blog-bbb2ad28dbbe</id>
+    <updated>2026-12-08T12:00:00Z</updated>
+    <category term="google" label="Google"/>
+    <summary>Google, blog.</summary>
+  </entry>
+  <entry>
+    <title>Google: Nano Banana 3 brings precise creative control to your images</title>
+    <link rel="alternate" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-blog-abe06d946362</id>
+    <updated>2026-12-08T12:00:00Z</updated>
+    <category term="google" label="Google"/>
+    <summary>Google, blog.</summary>
+  </entry>
+  <entry>
+    <title>Google: Bringing Nano Banana 3 to Google Flow</title>
+    <link rel="alternate" href="https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-blog-5e57533c5753</id>
+    <updated>2026-12-08T12:00:00Z</updated>
+    <category term="google" label="Google"/>
+    <summary>Google, blog.</summary>
+  </entry>
+  <entry>
+    <title>Google: Lyria RealTime deprecation</title>
+    <link rel="alternate" href="https://ai.google.dev/gemini-api/docs/changelog#12-08-2026"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-api-a670885f71f8</id>
+    <updated>2026-12-08T12:00:00Z</updated>
+    <category term="google" label="Google"/>
+    <summary>Google, notas de la API.</summary>
+  </entry>
+  <entry>
+    <title>Google: Gemini Nano Banana 3 (gemini-nano-banana-3) generally available (GA)</title>
+    <link rel="alternate" href="https://ai.google.dev/gemini-api/docs/changelog#12-08-2026"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-api-a56941ebeef9</id>
+    <updated>2026-12-08T12:00:00Z</updated>
+    <category term="google" label="Google"/>
+    <summary>Google, notas de la API.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic: Compliance API keys restricted to one organization can read more of the Activity Feed.</title>
+    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-e44ad16fdf05</id>
+    <updated>2026-12-08T12:00:00Z</updated>
+    <category term="anthropic" label="Anthropic"/>
+    <summary>Anthropic, notas de la API.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic: Centralized Management is out of beta.</title>
+    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-af12774aed5c</id>
+    <updated>2026-12-08T12:00:00Z</updated>
+    <category term="anthropic" label="Anthropic"/>
+    <summary>Anthropic, notas de la API.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic: We’ve launched workload authorization grants in beta for Claude Managed Agents on the Claude API, as part of agent identity.</title>
+    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-9cdba70b79df</id>
+    <updated>2026-12-08T12:00:00Z</updated>
+    <category term="anthropic" label="Anthropic"/>
+    <summary>Anthropic, notas de la API.</summary>
+  </entry>
   <entry>
     <title>Google: Join Google and Kaggle’s new AI Evaluation Intensive</title>
     <link rel="alternate" href="https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"/>
@@ -1143,69 +1207,5 @@
     <updated>2026-10-29T12:00:00Z</updated>
     <category term="anthropic" label="Anthropic"/>
     <summary>Anthropic, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI: Eligible ChatGPT Pro and Business subscribers can now claim up to $500 per month in free API credits as a subscription benefit.</title>
-    <link rel="alternate" href="https://developers.openai.com/api/docs/changelog"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/openai-api-a7cf2b61bf33</id>
-    <updated>2026-10-28T12:00:00Z</updated>
-    <category term="openai" label="OpenAI"/>
-    <summary>OpenAI, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic: AI for Science expands to foundations and institutions</title>
-    <link rel="alternate" href="https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-blog-7dfd5028a196</id>
-    <updated>2026-10-28T12:00:00Z</updated>
-    <category term="anthropic" label="Anthropic"/>
-    <summary>Anthropic, blog.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic: We’ve raised the maximum request size for the Messages API and the Token Counting API from 32 MB to 128 MB on the first-party Claude API.</title>
-    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-aaf241943719</id>
-    <updated>2026-10-28T12:00:00Z</updated>
-    <category term="anthropic" label="Anthropic"/>
-    <summary>Anthropic, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Google: Gemini API CLI (gemini-api) beta</title>
-    <link rel="alternate" href="https://ai.google.dev/gemini-api/docs/changelog#10-27-2026"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-api-8f3913786d80</id>
-    <updated>2026-10-27T12:00:00Z</updated>
-    <category term="google" label="Google"/>
-    <summary>Google, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic: Expanding our partnership with GSA to bring Claude to all levels of government</title>
-    <link rel="alternate" href="https://www.anthropic.com/news/expanding-partnership-gsa"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-blog-8e11beb48348</id>
-    <updated>2026-10-27T12:00:00Z</updated>
-    <category term="anthropic" label="Anthropic"/>
-    <summary>Anthropic, blog.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI: Introducing GPT-6.1 Terra</title>
-    <link rel="alternate" href="https://openai.com/index/introducing-gpt-6-1-terra"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/openai-blog-6ad6296156a2</id>
-    <updated>2026-10-26T12:00:00Z</updated>
-    <category term="openai" label="OpenAI"/>
-    <summary>OpenAI, blog.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI: Released GPT-6.1 Terra, a fast, efficient model for visual reasoning, precise computer use, and clear, natural writing.</title>
-    <link rel="alternate" href="https://developers.openai.com/api/docs/changelog"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/openai-api-18eac8cdfe13</id>
-    <updated>2026-10-26T12:00:00Z</updated>
-    <category term="openai" label="OpenAI"/>
-    <summary>OpenAI, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Google: Generate Content API storage on by default</title>
-    <link rel="alternate" href="https://ai.google.dev/gemini-api/docs/changelog#10-26-2026"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-api-404264ff7493</id>
-    <updated>2026-10-26T12:00:00Z</updated>
-    <category term="google" label="Google"/>
-    <summary>Google, notas de la API.</summary>
   </entry>
 </feed>

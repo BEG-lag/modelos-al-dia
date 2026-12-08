@@ -1,6 +1,11 @@
 {
  "claude-code": [
   {
+   "fecha": "2026-12-08",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+   "version": "v2.1.340"
+  },
+  {
    "fecha": "2026-12-07",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
    "version": "v2.1.339"
@@ -201,6 +206,11 @@
   }
  ],
  "gemini-cli": [
+  {
+   "fecha": "2026-12-08",
+   "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0",
+   "version": "v0.73.0"
+  },
   {
    "fecha": "2026-12-07",
    "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1",

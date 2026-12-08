@@ -1,6 +1,101 @@
 [
  {
   "etiquetas": [],
+  "fecha": "2026-12-08",
+  "fuente": "google-blog",
+  "id": "google-blog-bbb2ad28dbbe",
+  "origen": "blog",
+  "precision": "dia",
+  "proveedor": "google",
+  "titulo": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-08",
+  "fuente": "google-blog",
+  "id": "google-blog-abe06d946362",
+  "origen": "blog",
+  "precision": "dia",
+  "proveedor": "google",
+  "titulo": "Nano Banana 3 brings precise creative control to your images",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-08",
+  "fuente": "google-blog",
+  "id": "google-blog-5e57533c5753",
+  "origen": "blog",
+  "precision": "dia",
+  "proveedor": "google",
+  "titulo": "Bringing Nano Banana 3 to Google Flow",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/"
+ },
+ {
+  "etiquetas": [
+   "lyria-3-clip-preview",
+   "lyria-3.5",
+   "lyria-realtime-exp"
+  ],
+  "fecha": "2026-12-08",
+  "fuente": "google-api",
+  "id": "google-api-a670885f71f8",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "google",
+  "titulo": "Lyria RealTime deprecation",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#12-08-2026"
+ },
+ {
+  "etiquetas": [
+   "gemini-nano-banana-2.1",
+   "gemini-nano-banana-3"
+  ],
+  "fecha": "2026-12-08",
+  "fuente": "google-api",
+  "id": "google-api-a56941ebeef9",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "google",
+  "titulo": "Gemini Nano Banana 3 (gemini-nano-banana-3) generally available (GA)",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#12-08-2026"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-08",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-e44ad16fdf05",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "Compliance API keys restricted to one organization can read more of the Activity Feed.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-08",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-af12774aed5c",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "Centralized Management is out of beta.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-08",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-9cdba70b79df",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "We’ve launched workload authorization grants in beta for Claude Managed Agents on the Claude API, as part of agent identity.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [],
   "fecha": "2026-12-07",
   "fuente": "google-blog",
   "id": "google-blog-0d4c9221820b",
@@ -2779,6 +2874,17 @@
   "precision": "dia",
   "proveedor": "anthropic",
   "titulo": "Code written for Claude Sonnet 5 can break on Claude Sonnet 5.5 in five ways.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-09-28",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-99780d85ad10",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "The Compliance API Activity Feed now records a systemactor on memory activities from Anthropic’s bulk migration off the legacy memory experience.",
   "url": "https://platform.claude.com/docs/en/release-notes/overview"
  },
  {
