@@ -1,7 +1,7 @@
 <!-- Archivo generado por `modelos-al-dia build`. No se edita a mano. -->
 # Tablas comparativas
 
-Datos al **7 de diciembre de 2026**. Versión interactiva: <https://beg-lag.github.io/modelos-al-dia/>.
+Datos al **8 de diciembre de 2026**. Versión interactiva: <https://beg-lag.github.io/modelos-al-dia/>.
 Precios de API en USD por millón de tokens (entrada/salida). Cada dato liga a su fuente.
 Etiquetas: [ESTIMADO], [SUPUESTO] y [BRECHA DE DATO] marcan lo que no está confirmado.
 
@@ -119,7 +119,7 @@ Etiquetas: [ESTIMADO], [SUPUESTO] y [BRECHA DE DATO] marcan lo que no está conf
 | [**Devin (Devin Desktop, antes Windsurf)**](https://devin.ai/pricing)<br>Cognition | ide, escritorio, cli, web, nube, slack | SWE-2, SWE-2 Flash, Claude Fable 5.1, modelos de OpenAI, Anthropic, Google y abiertos | Free 0 USD; Pro 20 USD (incluye Devin Cloud y uso de tu plan de ChatGPT); Max 200 USD; Teams 80 USD; Enterprise a cotizar. | ✅ | ✅ | ✅ | ✅ | ✅ | ❓ | 🟡 | ❓ | 🟡 |
 | [**Kiro**](https://kiro.dev/pricing/)<br>Amazon Web Services | ide, cli, web, nube | Auto, Claude Opus 5.5, Claude Sonnet 5.5, GPT-5.6 Sol, Grok 4.7, Kimi K3, Qwen3 Coder Next | Free 0 USD (50 créditos); Pro 20 USD (1,000); Pro+ 40 USD (2,000); Pro Max 100 USD (5,000); Power 200 USD (10,000); Teams 20 USD por asiento; crédito extra 0.04 USD. | ✅ | ✅ | ✅ | ✅ | 🟡 | ❓ | ✅ | ✅ | ❓ |
 | [**Cline**](https://github.com/cline/cline)<br>Cline Bot Inc.<br>`v4.1.28` | ide, cli, escritorio | cualquier modelo vía tu propia API key o el proveedor Cline | Gratis para individuos (Apache 2.0); se paga solo la inferencia (BYOK o proveedor Cline). Enterprise a cotizar (incluye plugin de JetBrains). | ✅ | ✅ | ❓ | ❓ | ❓ | ❓ | ✅ | ❓ | ✅ |
-| [**OpenCode**](https://opencode.ai/) [ESTIMADO]<br>Anomaly (antes SST)<br>`v2.4.5` | cli, escritorio, movil | más de 200 proveedores vía Models.dev, incluidos modelos locales y suscripciones de ChatGPT o Copilot | Gratis (MIT) con modelos gratuitos sin cuenta; OpenCode Go desde 10 USD/mes con modelos seleccionados; o tus propias llaves y suscripciones. | ✅ | ✅ | ⚪ | ❓ | ❓ | ❓ | ✅ | ❓ | ✅ |
+| [**OpenCode**](https://opencode.ai/) [ESTIMADO]<br>Anomaly (antes SST)<br>`v2.4.6` | cli, escritorio, movil | más de 200 proveedores vía Models.dev, incluidos modelos locales y suscripciones de ChatGPT o Copilot | Gratis (MIT) con modelos gratuitos sin cuenta; OpenCode Go desde 10 USD/mes con modelos seleccionados; o tus propias llaves y suscripciones. | ✅ | ✅ | ⚪ | ❓ | ❓ | ❓ | ✅ | ❓ | ✅ |
 
 ## 6. Catálogo de la API: modelos de texto vigentes
 

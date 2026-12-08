@@ -240,6 +240,11 @@
  "grok-build": [],
  "opencode": [
   {
+   "fecha": "2026-12-08",
+   "url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.6",
+   "version": "v2.4.6"
+  },
+  {
    "fecha": "2026-12-05",
    "url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.5",
    "version": "v2.4.5"
