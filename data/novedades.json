@@ -64,6 +64,17 @@
  {
   "etiquetas": [],
   "fecha": "2026-12-08",
+  "fuente": "google-api",
+  "id": "google-api-4f2afa62891f",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "google",
+  "titulo": "Managed Agents Dashboard in Google AI Studio",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#12-08-2026"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-08",
   "fuente": "anthropic-api",
   "id": "anthropic-api-e44ad16fdf05",
   "origen": "api",

@@ -49,6 +49,14 @@
     <summary>Google, notas de la API.</summary>
   </entry>
   <entry>
+    <title>Google: Managed Agents Dashboard in Google AI Studio</title>
+    <link rel="alternate" href="https://ai.google.dev/gemini-api/docs/changelog#12-08-2026"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-api-4f2afa62891f</id>
+    <updated>2026-12-08T12:00:00Z</updated>
+    <category term="google" label="Google"/>
+    <summary>Google, notas de la API.</summary>
+  </entry>
+  <entry>
     <title>Anthropic: Compliance API keys restricted to one organization can read more of the Activity Feed.</title>
     <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
     <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-e44ad16fdf05</id>
@@ -1196,14 +1204,6 @@
     <title>Anthropic: The Usage and Cost API is now a legacy API, and so are the usagereport, costreport, userusagereport, and usercostreport endpoints of the Claude Enterprise Analytics API.</title>
     <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
     <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-53fb77d534ab</id>
-    <updated>2026-10-29T12:00:00Z</updated>
-    <category term="anthropic" label="Anthropic"/>
-    <summary>Anthropic, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic: We’ve launched the Usage and Cost Analytics API in beta with the analytics-usage-cost-2026-08-24 beta header.</title>
-    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-181133837147</id>
     <updated>2026-10-29T12:00:00Z</updated>
     <category term="anthropic" label="Anthropic"/>
     <summary>Anthropic, notas de la API.</summary>

@@ -185,6 +185,11 @@
  ],
  "codex": [
   {
+   "fecha": "2026-12-09",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+   "version": "rust-v0.175.0"
+  },
+  {
    "fecha": "2026-12-04",
    "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
    "version": "rust-v0.174.0"
@@ -249,6 +254,11 @@
  ],
  "grok-build": [],
  "opencode": [
+  {
+   "fecha": "2026-12-09",
+   "url": "https://github.com/anomalyco/opencode/releases/tag/v2.5.0",
+   "version": "v2.5.0"
+  },
   {
    "fecha": "2026-12-08",
    "url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.6",
