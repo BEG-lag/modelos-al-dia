@@ -1,6 +1,138 @@
 [
  {
   "etiquetas": [],
+  "fecha": "2026-12-09",
+  "fuente": "google-blog",
+  "id": "google-blog-27f3b2f7c98b",
+  "origen": "blog",
+  "precision": "dia",
+  "proveedor": "google",
+  "titulo": "7 ways to take the stress out of wedding planning with Gemini",
+  "url": "https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-09",
+  "fuente": "google-blog",
+  "id": "google-blog-2025007e2adf",
+  "origen": "blog",
+  "precision": "dia",
+  "proveedor": "google",
+  "titulo": "Try your Google AI Ultra plan in eligible coding agents",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-09",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-ee07e5479f70",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "Security posture is out of beta for Claude Enterprise organizations.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-09",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-cde88f0db0a0",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "We’ve added permission policies to custom tools in Claude Managed Agents.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-09",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-cddd98669bb8",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "You can now pause an agent in self-hosted Claude Managed Agents.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-09",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-b4418a0e63c2",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "We’ve launched async tools on the Messages API.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-09",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-795fe55ab556",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "We’ve launched async tools in beta for Claude Managed Agents.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-09",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-4a0443bebbfd",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "We’ve added workload authorization grants in beta to self-hosted Claude Managed Agents, as part of agent identity.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-09",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-3e9ce275e4b7",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "You can now read and replace the IP allowlist of your Claude Console or Claude Enterprise (claude.ai) organization with the Admin API.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-09",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-127dc99cc6b8",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "A Compliance Access Key with the read:complianceorgdata scope can now read your organization’s connectors and connector requests through the Admin API’s Connectors API.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-09",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-12753388933e",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "The Compliance API Activity Feed now shows the Microsoft Purview sensitivity labels (MIP labels) of files that members upload to a chat or project.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-09",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-0f4711534dc5",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "API keys from the Claude Console, including Admin API keys, can now only view and test telemetry destinations.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [],
   "fecha": "2026-12-08",
   "fuente": "google-blog",
   "id": "google-blog-bbb2ad28dbbe",
@@ -229,6 +361,17 @@
   "proveedor": "google",
   "titulo": "Mid-conversation system instructions (Public Preview)",
   "url": "https://ai.google.dev/gemini-api/docs/changelog#12-03-2026"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-03",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-f048be2aa833",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "The Compliance API’s remote session list can now return only the sessions with activity since a given time: use orderby=updatedat with updatedat.gte or updatedat.gt.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
  },
  {
   "etiquetas": [],

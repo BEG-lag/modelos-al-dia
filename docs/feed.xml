@@ -5,9 +5,105 @@
   <link rel="self" type="application/atom+xml" href="https://beg-lag.github.io/modelos-al-dia/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://beg-lag.github.io/modelos-al-dia/"/>
   <id>https://beg-lag.github.io/modelos-al-dia/feed.xml</id>
-  <updated>2026-12-08T12:00:00Z</updated>
+  <updated>2026-12-09T12:00:00Z</updated>
   <author><name>Benjamín Esponda García</name><uri>https://pivotek.mx</uri></author>
   <generator uri="https://github.com/BEG-lag/modelos-al-dia">modelos-al-dia</generator>
+  <entry>
+    <title>Google: 7 ways to take the stress out of wedding planning with Gemini</title>
+    <link rel="alternate" href="https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-blog-27f3b2f7c98b</id>
+    <updated>2026-12-09T12:00:00Z</updated>
+    <category term="google" label="Google"/>
+    <summary>Google, blog.</summary>
+  </entry>
+  <entry>
+    <title>Google: Try your Google AI Ultra plan in eligible coding agents</title>
+    <link rel="alternate" href="https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-blog-2025007e2adf</id>
+    <updated>2026-12-09T12:00:00Z</updated>
+    <category term="google" label="Google"/>
+    <summary>Google, blog.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic: Security posture is out of beta for Claude Enterprise organizations.</title>
+    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-ee07e5479f70</id>
+    <updated>2026-12-09T12:00:00Z</updated>
+    <category term="anthropic" label="Anthropic"/>
+    <summary>Anthropic, notas de la API.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic: We’ve added permission policies to custom tools in Claude Managed Agents.</title>
+    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-cde88f0db0a0</id>
+    <updated>2026-12-09T12:00:00Z</updated>
+    <category term="anthropic" label="Anthropic"/>
+    <summary>Anthropic, notas de la API.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic: You can now pause an agent in self-hosted Claude Managed Agents.</title>
+    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-cddd98669bb8</id>
+    <updated>2026-12-09T12:00:00Z</updated>
+    <category term="anthropic" label="Anthropic"/>
+    <summary>Anthropic, notas de la API.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic: We’ve launched async tools on the Messages API.</title>
+    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-b4418a0e63c2</id>
+    <updated>2026-12-09T12:00:00Z</updated>
+    <category term="anthropic" label="Anthropic"/>
+    <summary>Anthropic, notas de la API.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic: We’ve launched async tools in beta for Claude Managed Agents.</title>
+    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-795fe55ab556</id>
+    <updated>2026-12-09T12:00:00Z</updated>
+    <category term="anthropic" label="Anthropic"/>
+    <summary>Anthropic, notas de la API.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic: We’ve added workload authorization grants in beta to self-hosted Claude Managed Agents, as part of agent identity.</title>
+    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-4a0443bebbfd</id>
+    <updated>2026-12-09T12:00:00Z</updated>
+    <category term="anthropic" label="Anthropic"/>
+    <summary>Anthropic, notas de la API.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic: You can now read and replace the IP allowlist of your Claude Console or Claude Enterprise (claude.ai) organization with the Admin API.</title>
+    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-3e9ce275e4b7</id>
+    <updated>2026-12-09T12:00:00Z</updated>
+    <category term="anthropic" label="Anthropic"/>
+    <summary>Anthropic, notas de la API.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic: A Compliance Access Key with the read:complianceorgdata scope can now read your organization’s connectors and connector requests through the Admin API’s Connectors API.</title>
+    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-127dc99cc6b8</id>
+    <updated>2026-12-09T12:00:00Z</updated>
+    <category term="anthropic" label="Anthropic"/>
+    <summary>Anthropic, notas de la API.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic: The Compliance API Activity Feed now shows the Microsoft Purview sensitivity labels (MIP labels) of files that members upload to a chat or project.</title>
+    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-12753388933e</id>
+    <updated>2026-12-09T12:00:00Z</updated>
+    <category term="anthropic" label="Anthropic"/>
+    <summary>Anthropic, notas de la API.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic: API keys from the Claude Console, including Admin API keys, can now only view and test telemetry destinations.</title>
+    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-0f4711534dc5</id>
+    <updated>2026-12-09T12:00:00Z</updated>
+    <category term="anthropic" label="Anthropic"/>
+    <summary>Anthropic, notas de la API.</summary>
+  </entry>
   <entry>
     <title>Google: Introducing Nano Banana 3 and a fresh new image experience in Gemini</title>
     <link rel="alternate" href="https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"/>
@@ -167,6 +263,14 @@
     <updated>2026-12-03T12:00:00Z</updated>
     <category term="google" label="Google"/>
     <summary>Google, notas de la API.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic: The Compliance API’s remote session list can now return only the sessions with activity since a given time: use orderby=updatedat with updatedat.gte or updatedat.gt.</title>
+    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-f048be2aa833</id>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <category term="anthropic" label="Anthropic"/>
+    <summary>Anthropic, notas de la API.</summary>
   </entry>
   <entry>
     <title>Anthropic: We’ve launched the Terraform provider in beta, so you can manage Claude Platform resources as code.</title>
@@ -1101,110 +1205,6 @@
     <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
     <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-7d8ec258a237</id>
     <updated>2026-11-04T12:00:00Z</updated>
-    <category term="anthropic" label="Anthropic"/>
-    <summary>Anthropic, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic: Text generated by Claude Mythos 5, Claude Opus 4.7, and Claude Sonnet 4.6 carries Anthropic’s text watermark on the platforms listed in How Claude marks AI-generated content.</title>
-    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-d4cd49fa9763</id>
-    <updated>2026-11-03T12:00:00Z</updated>
-    <category term="anthropic" label="Anthropic"/>
-    <summary>Anthropic, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI: Outbound SIP calling is now available to all organizations through the Live API.</title>
-    <link rel="alternate" href="https://developers.openai.com/api/docs/changelog"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/openai-api-bbe74bcba610</id>
-    <updated>2026-11-02T12:00:00Z</updated>
-    <category term="openai" label="OpenAI"/>
-    <summary>OpenAI, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Google: Gemini 2.5 Flash deprecation</title>
-    <link rel="alternate" href="https://ai.google.dev/gemini-api/docs/changelog#11-02-2026"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-api-29c88b49ffb0</id>
-    <updated>2026-11-02T12:00:00Z</updated>
-    <category term="google" label="Google"/>
-    <summary>Google, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Google: Gemini 2.5 Pro deprecation</title>
-    <link rel="alternate" href="https://ai.google.dev/gemini-api/docs/changelog#11-02-2026"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-api-0a3b837bd0d5</id>
-    <updated>2026-11-02T12:00:00Z</updated>
-    <category term="google" label="Google"/>
-    <summary>Google, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic: Long conversations and agent loops on the Messages API can now send smaller requests and get a lower time to first token with message threads, in beta with the message-threads-2026-08-12 beta header.</title>
-    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-127457b3dc3d</id>
-    <updated>2026-11-02T12:00:00Z</updated>
-    <category term="anthropic" label="Anthropic"/>
-    <summary>Anthropic, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>xAI: grok-build-0.1 end of life</title>
-    <link rel="alternate" href="https://docs.x.ai/docs/release-notes"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/xai-api-c22786cc726b</id>
-    <updated>2026-11-01T12:00:00Z</updated>
-    <category term="xai" label="xAI"/>
-    <summary>xAI, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>xAI: grok-imagine-image-quality retired</title>
-    <link rel="alternate" href="https://docs.x.ai/docs/release-notes"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/xai-api-1d69be7a55e1</id>
-    <updated>2026-11-01T12:00:00Z</updated>
-    <category term="xai" label="xAI"/>
-    <summary>xAI, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI: Released GPT-6 Rosalind, bringing specialized biological reasoning with scientific tool use to complex life sciences research.</title>
-    <link rel="alternate" href="https://developers.openai.com/api/docs/changelog"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/openai-api-edcb735b3552</id>
-    <updated>2026-10-30T12:00:00Z</updated>
-    <category term="openai" label="OpenAI"/>
-    <summary>OpenAI, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI: You can now update the tools in an existing session in the Agents API public beta.</title>
-    <link rel="alternate" href="https://developers.openai.com/api/docs/changelog"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/openai-api-d98fd7df3bdf</id>
-    <updated>2026-10-30T12:00:00Z</updated>
-    <category term="openai" label="OpenAI"/>
-    <summary>OpenAI, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI: Added automatic review for eligible Agents API projects.</title>
-    <link rel="alternate" href="https://developers.openai.com/api/docs/changelog"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/openai-api-4cedf593401b</id>
-    <updated>2026-10-30T12:00:00Z</updated>
-    <category term="openai" label="OpenAI"/>
-    <summary>OpenAI, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Google: Computer Use generally available (GA)</title>
-    <link rel="alternate" href="https://ai.google.dev/gemini-api/docs/changelog#10-30-2026"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-api-49b208be64f9</id>
-    <updated>2026-10-30T12:00:00Z</updated>
-    <category term="google" label="Google"/>
-    <summary>Google, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic: We’ve deprecated fast mode for Claude Opus 4.8, with removal on November 30, 2026.</title>
-    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-28aa230ba2d8</id>
-    <updated>2026-10-30T12:00:00Z</updated>
-    <category term="anthropic" label="Anthropic"/>
-    <summary>Anthropic, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic: The Usage and Cost API is now a legacy API, and so are the usagereport, costreport, userusagereport, and usercostreport endpoints of the Claude Enterprise Analytics API.</title>
-    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-53fb77d534ab</id>
-    <updated>2026-10-29T12:00:00Z</updated>
     <category term="anthropic" label="Anthropic"/>
     <summary>Anthropic, notas de la API.</summary>
   </entry>
