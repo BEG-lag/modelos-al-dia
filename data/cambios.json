@@ -1,5 +1,14 @@
 [
  {
+  "antes": "GPT-5 Image",
+  "despues": null,
+  "fecha": "2026-12-11",
+  "id": "gpt-5-image",
+  "nombre": "GPT-5 Image",
+  "proveedor": "openai",
+  "tipo": "retirado"
+ },
+ {
   "antes": 117964,
   "despues": 16384,
   "fecha": "2026-12-09",

@@ -1,6 +1,17 @@
 [
  {
   "etiquetas": [],
+  "fecha": "2026-12-11",
+  "fuente": "google-api",
+  "id": "google-api-d2e831fdb17b",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "google",
+  "titulo": "Upcoming Gemini 4 prompt caching updates and pricing changes (effective January 12, 2027): Starting January 12, 2027, cache writes on all Gemini 4 models cost 1.25x your service tier's base input rate.",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#12-11-2026"
+ },
+ {
+  "etiquetas": [],
   "fecha": "2026-12-10",
   "fuente": "google-blog",
   "id": "google-blog-fa5ffcdcdf5e",
