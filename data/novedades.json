@@ -1,6 +1,114 @@
 [
  {
   "etiquetas": [],
+  "fecha": "2026-12-10",
+  "fuente": "google-blog",
+  "id": "google-blog-fa5ffcdcdf5e",
+  "origen": "blog",
+  "precision": "dia",
+  "proveedor": "google",
+  "titulo": "Get more done in Chrome with 3 updates to skills",
+  "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-10",
+  "fuente": "google-blog",
+  "id": "google-blog-368d2405b9db",
+  "origen": "blog",
+  "precision": "dia",
+  "proveedor": "google",
+  "titulo": "Hand off more to-dos with new connected apps in Gemini.",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-10",
+  "fuente": "google-blog",
+  "id": "google-blog-250f6f2f9c0a",
+  "origen": "blog",
+  "precision": "dia",
+  "proveedor": "google",
+  "titulo": "Accurate, robust transcription for real-world audio",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+ },
+ {
+  "etiquetas": [
+   "gemini-omni-1.1-flash",
+   "gemini-omni-1.2-flash"
+  ],
+  "fecha": "2026-12-10",
+  "fuente": "google-api",
+  "id": "google-api-cf0a3b03f60f",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "google",
+  "titulo": "Gemini Omni 1.1 Flash deprecation",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#12-10-2026"
+ },
+ {
+  "etiquetas": [
+   "gemini-3.5-transcribe-live",
+   "gemini-transcribe-live-1"
+  ],
+  "fecha": "2026-12-10",
+  "fuente": "google-api",
+  "id": "google-api-49400ac18bfa",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "google",
+  "titulo": "Gemini Transcribe Live 1 (gemini-transcribe-live-1)",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#12-10-2026"
+ },
+ {
+  "etiquetas": [
+   "gemini-3.5-transcribe",
+   "gemini-transcribe-1"
+  ],
+  "fecha": "2026-12-10",
+  "fuente": "google-api",
+  "id": "google-api-19e720574c30",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "google",
+  "titulo": "Gemini Transcribe 1 (gemini-transcribe-1)",
+  "url": "https://ai.google.dev/gemini-api/docs/changelog#12-10-2026"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-10",
+  "fuente": "anthropic-blog",
+  "id": "anthropic-blog-66ad2b312829",
+  "origen": "blog",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+  "url": "https://www.anthropic.com/news/risk-report-updates"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-10",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-cb9dcb47b38a",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "You can now use the Admin API to manage the project tags that classify your Claude Enterprise organization’s usage and cost.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-10",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-1990f963b069",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "The API emits anthropic.messages.create spans for the requests in a Message Batch when it processes them.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [],
   "fecha": "2026-12-09",
   "fuente": "google-blog",
   "id": "google-blog-27f3b2f7c98b",
@@ -74,6 +182,17 @@
   "precision": "dia",
   "proveedor": "anthropic",
   "titulo": "We’ve launched async tools in beta for Claude Managed Agents.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-09",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-4b3be1eb1f9a",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "Security center is out of beta for Claude Enterprise organizations.",
   "url": "https://platform.claude.com/docs/en/release-notes/overview"
  },
  {

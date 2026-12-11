@@ -1,6 +1,11 @@
 {
  "claude-code": [
   {
+   "fecha": "2026-12-10",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+   "version": "v2.1.345"
+  },
+  {
    "fecha": "2026-12-09",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
    "version": "v2.1.341"
@@ -189,6 +194,21 @@
   }
  ],
  "codex": [
+  {
+   "fecha": "2026-12-11",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.1",
+   "version": "rust-v0.177.1"
+  },
+  {
+   "fecha": "2026-12-11",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0",
+   "version": "rust-v0.177.0"
+  },
+  {
+   "fecha": "2026-12-11",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.1",
+   "version": "rust-v0.176.1"
+  },
   {
    "fecha": "2026-12-09",
    "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",

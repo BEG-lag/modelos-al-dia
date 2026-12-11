@@ -5,9 +5,81 @@
   <link rel="self" type="application/atom+xml" href="https://beg-lag.github.io/modelos-al-dia/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://beg-lag.github.io/modelos-al-dia/"/>
   <id>https://beg-lag.github.io/modelos-al-dia/feed.xml</id>
-  <updated>2026-12-09T12:00:00Z</updated>
+  <updated>2026-12-10T12:00:00Z</updated>
   <author><name>Benjamín Esponda García</name><uri>https://pivotek.mx</uri></author>
   <generator uri="https://github.com/BEG-lag/modelos-al-dia">modelos-al-dia</generator>
+  <entry>
+    <title>Google: Get more done in Chrome with 3 updates to skills</title>
+    <link rel="alternate" href="https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-blog-fa5ffcdcdf5e</id>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <category term="google" label="Google"/>
+    <summary>Google, blog.</summary>
+  </entry>
+  <entry>
+    <title>Google: Hand off more to-dos with new connected apps in Gemini.</title>
+    <link rel="alternate" href="https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-blog-368d2405b9db</id>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <category term="google" label="Google"/>
+    <summary>Google, blog.</summary>
+  </entry>
+  <entry>
+    <title>Google: Accurate, robust transcription for real-world audio</title>
+    <link rel="alternate" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-blog-250f6f2f9c0a</id>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <category term="google" label="Google"/>
+    <summary>Google, blog.</summary>
+  </entry>
+  <entry>
+    <title>Google: Gemini Omni 1.1 Flash deprecation</title>
+    <link rel="alternate" href="https://ai.google.dev/gemini-api/docs/changelog#12-10-2026"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-api-cf0a3b03f60f</id>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <category term="google" label="Google"/>
+    <summary>Google, notas de la API.</summary>
+  </entry>
+  <entry>
+    <title>Google: Gemini Transcribe Live 1 (gemini-transcribe-live-1)</title>
+    <link rel="alternate" href="https://ai.google.dev/gemini-api/docs/changelog#12-10-2026"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-api-49400ac18bfa</id>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <category term="google" label="Google"/>
+    <summary>Google, notas de la API.</summary>
+  </entry>
+  <entry>
+    <title>Google: Gemini Transcribe 1 (gemini-transcribe-1)</title>
+    <link rel="alternate" href="https://ai.google.dev/gemini-api/docs/changelog#12-10-2026"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-api-19e720574c30</id>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <category term="google" label="Google"/>
+    <summary>Google, notas de la API.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic: Updating the alignment and AI R&amp;D risk assessments from our August Risk Report</title>
+    <link rel="alternate" href="https://www.anthropic.com/news/risk-report-updates"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-blog-66ad2b312829</id>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <category term="anthropic" label="Anthropic"/>
+    <summary>Anthropic, blog.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic: You can now use the Admin API to manage the project tags that classify your Claude Enterprise organization’s usage and cost.</title>
+    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-cb9dcb47b38a</id>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <category term="anthropic" label="Anthropic"/>
+    <summary>Anthropic, notas de la API.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic: The API emits anthropic.messages.create spans for the requests in a Message Batch when it processes them.</title>
+    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-1990f963b069</id>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <category term="anthropic" label="Anthropic"/>
+    <summary>Anthropic, notas de la API.</summary>
+  </entry>
   <entry>
     <title>Google: 7 ways to take the stress out of wedding planning with Gemini</title>
     <link rel="alternate" href="https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/"/>
@@ -60,6 +132,14 @@
     <title>Anthropic: We’ve launched async tools in beta for Claude Managed Agents.</title>
     <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
     <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-795fe55ab556</id>
+    <updated>2026-12-09T12:00:00Z</updated>
+    <category term="anthropic" label="Anthropic"/>
+    <summary>Anthropic, notas de la API.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic: Security center is out of beta for Claude Enterprise organizations.</title>
+    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-4b3be1eb1f9a</id>
     <updated>2026-12-09T12:00:00Z</updated>
     <category term="anthropic" label="Anthropic"/>
     <summary>Anthropic, notas de la API.</summary>
@@ -1127,85 +1207,5 @@
     <updated>2026-11-05T12:00:00Z</updated>
     <category term="google" label="Google"/>
     <summary>Google, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Google: Expanded Office and OpenDocument file support</title>
-    <link rel="alternate" href="https://ai.google.dev/gemini-api/docs/changelog#11-05-2026"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-api-2f95a3b38c6d</id>
-    <updated>2026-11-05T12:00:00Z</updated>
-    <category term="google" label="Google"/>
-    <summary>Google, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Google: More file types and file URIs in function responses</title>
-    <link rel="alternate" href="https://ai.google.dev/gemini-api/docs/changelog#11-05-2026"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-api-2329c993361f</id>
-    <updated>2026-11-05T12:00:00Z</updated>
-    <category term="google" label="Google"/>
-    <summary>Google, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic: You can now sign a member of your Claude Enterprise (claude.ai) organization out of Claude everywhere with the Admin API.</title>
-    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-de8a8f371c4f</id>
-    <updated>2026-11-05T12:00:00Z</updated>
-    <category term="anthropic" label="Anthropic"/>
-    <summary>Anthropic, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic: You can now set up an IP allowlist for your organization in the Claude Console, in beta.</title>
-    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-6dee7cc92ea9</id>
-    <updated>2026-11-05T12:00:00Z</updated>
-    <category term="anthropic" label="Anthropic"/>
-    <summary>Anthropic, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic: The Compliance API now includes Security posture data, in beta for Claude Enterprise organizations.</title>
-    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-418d1a0bc42c</id>
-    <updated>2026-11-05T12:00:00Z</updated>
-    <category term="anthropic" label="Anthropic"/>
-    <summary>Anthropic, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI: Introducing Images 2.6</title>
-    <link rel="alternate" href="https://openai.com/index/introducing-images-2-6"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/openai-blog-ec90f765b68b</id>
-    <updated>2026-11-04T12:00:00Z</updated>
-    <category term="openai" label="OpenAI"/>
-    <summary>OpenAI, blog.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI: Daybreak Red is now available in AWS GovCloud (US-East)</title>
-    <link rel="alternate" href="https://openai.com/index/daybreak-red-aws-govcloud"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/openai-blog-41839d072d34</id>
-    <updated>2026-11-04T12:00:00Z</updated>
-    <category term="openai" label="OpenAI"/>
-    <summary>OpenAI, blog.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI: Released GPT-Image-2.6 Sunburst and GPT-Image-2.6 Flare for image generation and editing, with adjustable complexity, SVG generation, and animated GIF generation.</title>
-    <link rel="alternate" href="https://developers.openai.com/api/docs/changelog"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/openai-api-fdcd96b5be73</id>
-    <updated>2026-11-04T12:00:00Z</updated>
-    <category term="openai" label="OpenAI"/>
-    <summary>OpenAI, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Google: Voice remixing for Gemini 3.8 TTS</title>
-    <link rel="alternate" href="https://ai.google.dev/gemini-api/docs/changelog#11-04-2026"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-api-180262539951</id>
-    <updated>2026-11-04T12:00:00Z</updated>
-    <category term="google" label="Google"/>
-    <summary>Google, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic: We’ve added error codes to the SDK so you can handle one cause of an error without parsing the response body.</title>
-    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-7d8ec258a237</id>
-    <updated>2026-11-04T12:00:00Z</updated>
-    <category term="anthropic" label="Anthropic"/>
-    <summary>Anthropic, notas de la API.</summary>
   </entry>
 </feed>

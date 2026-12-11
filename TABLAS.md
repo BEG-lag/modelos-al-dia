@@ -1,7 +1,7 @@
 <!-- Archivo generado por `modelos-al-dia build`. No se edita a mano. -->
 # Tablas comparativas
 
-Datos al **9 de diciembre de 2026**. Versión interactiva: <https://beg-lag.github.io/modelos-al-dia/>.
+Datos al **11 de diciembre de 2026**. Versión interactiva: <https://beg-lag.github.io/modelos-al-dia/>.
 Precios de API en USD por millón de tokens (entrada/salida). Cada dato liga a su fuente.
 Etiquetas: [ESTIMADO], [SUPUESTO] y [BRECHA DE DATO] marcan lo que no está confirmado.
 
@@ -108,8 +108,8 @@ Etiquetas: [ESTIMADO], [SUPUESTO] y [BRECHA DE DATO] marcan lo que no está conf
 
 | Producto | Dónde corre | Modelos | Precio | MCP | Subagentes | Tareas en la nube | Abre PR | Revisa código | Prueba en navegador | Hooks y extensiones | Memoria del proyecto | SDK |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [**Claude Code**](https://code.claude.com/docs/en/overview)<br>Anthropic<br>`v2.1.341` | cli, ide, escritorio, web, movil, nube, slack | Claude Opus 5.5, Claude Sonnet 5.5, Claude Haiku 5.5, Claude Fable 5.2 | Incluido en Pro (20 USD/mes mensual o 17 USD/mes anual), Max (desde 100 USD/mes), Team y Enterprise; o pago por uso con API. Fable 5.2 puede cobrarse aparte con créditos de uso. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| [**Codex**](https://learn.chatgpt.com/docs/pricing)<br>OpenAI<br>`rust-v0.175.0` | cli, ide, escritorio, web, movil, nube, slack | GPT-6.2 Sol, GPT-6.2 Astra, GPT-6.1 Terra, GPT-6.1 Sol, GPT-6 Luna | Incluido en ChatGPT Free y Go (8 USD) con límites y solo GPT-6 Luna; Plus 20 USD; Pro desde 100 USD (100, 200 y 500); Business 20 USD/usuario anual (25 mensual); Enterprise y Edu a cotizar; o pago por uso con API key (sin funciones de nube). | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| [**Claude Code**](https://code.claude.com/docs/en/overview)<br>Anthropic<br>`v2.1.345` | cli, ide, escritorio, web, movil, nube, slack | Claude Opus 5.5, Claude Sonnet 5.5, Claude Haiku 5.5, Claude Fable 5.2 | Incluido en Pro (20 USD/mes mensual o 17 USD/mes anual), Max (desde 100 USD/mes), Team y Enterprise; o pago por uso con API. Fable 5.2 puede cobrarse aparte con créditos de uso. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| [**Codex**](https://learn.chatgpt.com/docs/pricing)<br>OpenAI<br>`rust-v0.177.1` | cli, ide, escritorio, web, movil, nube, slack | GPT-6.2 Sol, GPT-6.2 Astra, GPT-6.1 Terra, GPT-6.1 Sol, GPT-6 Luna | Incluido en ChatGPT Free y Go (8 USD) con límites y solo GPT-6 Luna; Plus 20 USD; Pro desde 100 USD (100, 200 y 500); Business 20 USD/usuario anual (25 mensual); Enterprise y Edu a cotizar; o pago por uso con API key (sin funciones de nube). | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | [**Google Antigravity**](https://antigravity.google/docs/models)<br>Google | escritorio, ide, cli, web | Gemini 4 Neon, Gemini 4 Argon, Gemini 4 Hydrogen, Gemini 4 Carbon, Orchestrator, Gemini 3.8 Flash, Claude Opus 5.5, Claude Sonnet 5.5, GPT-OSS-120b | Sin costo para desarrolladores con Gemini 3.8 Flash y modelos legados; Google AI Pro (20 USD) con cuota de entrada; AI Ultra de 100 USD (5x Pro) y de 200 USD (20x Pro); empresas vía Gemini Enterprise Agent Platform. | ✅ | ✅ | 🟡 | ❓ | 🟡 | ✅ | ✅ | 🟡 | ✅ |
 | [**Gemini CLI**](https://github.com/google-gemini/gemini-cli)<br>Google<br>`v0.73.0` | cli, ide | Gemini 3.1 Pro, Gemini 3 Flash, Gemini 2.5 Pro, Gemini 2.5 Flash | Ya no hay acceso gratuito ni con Google AI Pro o Ultra (pasaron a Antigravity CLI el 18 de junio de 2026). Se usa con licencias Gemini Code Assist Standard o Enterprise, Code Assist for GitHub, o llaves de pago de API o Vertex AI. | ✅ | 🟡 | ⚪ | ❓ | ❓ | ❓ | ✅ | ✅ | 🟡 |
 | [**Jules**](https://jules.google/docs/changelog/)<br>Google | web, nube, cli | Gemini 3.1 Pro, Gemini 3 Flash | En cierre: solo lectura desde el 11 de noviembre de 2026 y se apaga el 31 de diciembre de 2026. Antes tenía nivel gratuito y cuotas mayores en Google AI Pro y Ultra. | ✅ | ❓ | ✅ | ✅ | ❓ | ❓ | ⚪ | ✅ | 🟡 |
@@ -203,6 +203,15 @@ Fuente: [models.dev](https://models.dev) y [OpenRouter](https://openrouter.ai/mo
 
 | Fecha | Proveedor | Origen | Nota |
 |---|---|---|---|
+| 10 dic 2026 | Google | Blog | [Get more done in Chrome with 3 updates to skills](https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/) |
+| 10 dic 2026 | Google | Blog | [Hand off more to-dos with new connected apps in Gemini.](https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/) |
+| 10 dic 2026 | Google | Blog | [Accurate, robust transcription for real-world audio](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/) |
+| 10 dic 2026 | Google | API | [Gemini Omni 1.1 Flash deprecation](https://ai.google.dev/gemini-api/docs/changelog#12-10-2026) |
+| 10 dic 2026 | Google | API | [Gemini Transcribe Live 1 (gemini-transcribe-live-1)](https://ai.google.dev/gemini-api/docs/changelog#12-10-2026) |
+| 10 dic 2026 | Google | API | [Gemini Transcribe 1 (gemini-transcribe-1)](https://ai.google.dev/gemini-api/docs/changelog#12-10-2026) |
+| 10 dic 2026 | Anthropic | Blog | [Updating the alignment and AI R&D risk assessments from our August Risk Report](https://www.anthropic.com/news/risk-report-updates) |
+| 10 dic 2026 | Anthropic | API | [You can now use the Admin API to manage the project tags that classify your Claude Enterprise organization’s usage and cost.](https://platform.claude.com/docs/en/release-notes/overview) |
+| 10 dic 2026 | Anthropic | API | [The API emits anthropic.messages.create spans for the requests in a Message Batch when it processes them.](https://platform.claude.com/docs/en/release-notes/overview) |
 | 9 dic 2026 | Google | Blog | [7 ways to take the stress out of wedding planning with Gemini](https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/) |
 | 9 dic 2026 | Google | Blog | [Try your Google AI Ultra plan in eligible coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/) |
 | 9 dic 2026 | Anthropic | API | [Security posture is out of beta for Claude Enterprise organizations.](https://platform.claude.com/docs/en/release-notes/overview) |
@@ -210,6 +219,7 @@ Fuente: [models.dev](https://models.dev) y [OpenRouter](https://openrouter.ai/mo
 | 9 dic 2026 | Anthropic | API | [You can now pause an agent in self-hosted Claude Managed Agents.](https://platform.claude.com/docs/en/release-notes/overview) |
 | 9 dic 2026 | Anthropic | API | [We’ve launched async tools on the Messages API.](https://platform.claude.com/docs/en/release-notes/overview) |
 | 9 dic 2026 | Anthropic | API | [We’ve launched async tools in beta for Claude Managed Agents.](https://platform.claude.com/docs/en/release-notes/overview) |
+| 9 dic 2026 | Anthropic | API | [Security center is out of beta for Claude Enterprise organizations.](https://platform.claude.com/docs/en/release-notes/overview) |
 | 9 dic 2026 | Anthropic | API | [We’ve added workload authorization grants in beta to self-hosted Claude Managed Agents, as part of agent identity.](https://platform.claude.com/docs/en/release-notes/overview) |
 | 9 dic 2026 | Anthropic | API | [You can now read and replace the IP allowlist of your Claude Console or Claude Enterprise (claude.ai) organization with the Admin API.](https://platform.claude.com/docs/en/release-notes/overview) |
 | 9 dic 2026 | Anthropic | API | [A Compliance Access Key with the read:complianceorgdata scope can now read your organization’s connectors and connector requests through the Admin API’s Connectors API.](https://platform.claude.com/docs/en/release-notes/overview) |
@@ -319,22 +329,3 @@ Fuente: [models.dev](https://models.dev) y [OpenRouter](https://openrouter.ai/mo
 | 12 nov 2026 | Anthropic | API | [We’ve launched self-hosted Claude Managed Agents.](https://platform.claude.com/docs/en/release-notes/overview) |
 | 11 nov 2026 | Google | Blog | [Talk it through with Gemini, now on Apple CarPlay](https://blog.google/innovation-and-ai/products/gemini-app/gemini-on-apple-carplay/) |
 | 11 nov 2026 | Google | API | [Gemini Decision 1 and the Decisions API](https://ai.google.dev/gemini-api/docs/changelog#11-11-2026) |
-| 10 nov 2026 | OpenAI | Blog | [Introducing Businesses in ChatGPT](https://openai.com/index/introducing-businesses-chatgpt) |
-| 10 nov 2026 | Google | Blog | [Gemini Intelligence: New features, on more devices](https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/) |
-| 10 nov 2026 | Google | Blog | [Introducing the Multimodal Knowledge Agent benchmark](https://blog.google/innovation-and-ai/models-and-research/gemini-models/multimodal-knowledge-agent-benchmark/) |
-| 10 nov 2026 | Google | API | [Gemini 4 Carbon (gemini-4-carbon) generally available (GA)](https://ai.google.dev/gemini-api/docs/changelog#11-10-2026) |
-| 10 nov 2026 | Anthropic | Blog | [Anthropic launches roadshow for proposed initial public offering](https://www.anthropic.com/news/roadshow-launch) |
-| 9 nov 2026 | OpenAI | Blog | [ChatGPT Enterprise now available in AWS Marketplace](https://openai.com/index/chatgpt-enterprise-aws-marketplace) |
-| 9 nov 2026 | Anthropic | API | [We’ve launched fast mode for Claude Fable 5.2 in Messages API requests on the Claude API.](https://platform.claude.com/docs/en/release-notes/overview) |
-| 9 nov 2026 | Anthropic | API | [With the advisor tool, which is in beta, a Claude Fable 5.2 or Claude Mythos 5.2 executor accepts only Claude Fable 5.2 or Claude Mythos 5.2 as its advisor.](https://platform.claude.com/docs/en/release-notes/overview) |
-| 9 nov 2026 | Anthropic | API | [Four changes from Claude Fable 5.1 can break code on these models.](https://platform.claude.com/docs/en/release-notes/overview) |
-| 9 nov 2026 | Anthropic | API | [Claude Fable 5.2 and Claude Mythos 5.2 enforce the prefix check for every account, whatever its age.](https://platform.claude.com/docs/en/release-notes/overview) |
-| 9 nov 2026 | Anthropic | API | [Both models require 30-day data retention, like Claude Fable 5.1 and Claude Mythos 5.1.](https://platform.claude.com/docs/en/release-notes/overview) |
-| 9 nov 2026 | Anthropic | API | [We’ve launched Claude Fable 5.2 (claude-fable-5-2), built for demanding reasoning and long-horizon agentic work.](https://platform.claude.com/docs/en/release-notes/overview) |
-| 9 nov 2026 | Anthropic | API | [Thinking blocks that Claude Fable 5.2 and Claude Mythos 5.2 produce work only in the account that produced them, or in an account linked to it.](https://platform.claude.com/docs/en/release-notes/overview) |
-| 9 nov 2026 | Anthropic | API | [Thinking blocks from both models work only in the account that produced them or in an account linked to it.](https://platform.claude.com/docs/en/release-notes/overview) |
-| 9 nov 2026 | Anthropic | API | [Claude Fable 5.2 and Claude Mythos 5.2 support computer use through the computertoolset20260801 toolset.](https://platform.claude.com/docs/en/release-notes/overview) |
-| 9 nov 2026 | Anthropic | API | [Dreams (research preview) now supports Claude Fable 5.2.](https://platform.claude.com/docs/en/release-notes/overview) |
-| 9 nov 2026 | Anthropic | API | [We’ve launched Claude Fable 5.2 (claude-fable-5-2) and Claude Mythos 5.2 (claude-mythos-5-2), built for demanding reasoning and long-horizon agentic work.](https://platform.claude.com/docs/en/release-notes/overview) |
-| 9 nov 2026 | Anthropic | API | [No other model reads thinking blocks from Claude Fable 5.2 or Claude Mythos 5.2.](https://platform.claude.com/docs/en/release-notes/overview) |
-| 9 nov 2026 | Anthropic | API | [Claude Fable 5.2 and Claude Mythos 5.2 read other models’ thinking blocks on the Claude API and Claude Models on Google Cloud (Google managed).](https://platform.claude.com/docs/en/release-notes/overview) |
