@@ -1,6 +1,33 @@
 [
  {
   "antes": null,
+  "despues": "GPT-6 Luna Healthcare",
+  "fecha": "2026-12-12",
+  "id": "gpt-6-luna-healthcare",
+  "nombre": "GPT-6 Luna Healthcare",
+  "proveedor": "openai",
+  "tipo": "nuevo"
+ },
+ {
+  "antes": null,
+  "despues": "GPT-6.1 Terra Healthcare",
+  "fecha": "2026-12-12",
+  "id": "gpt-6.1-terra-healthcare",
+  "nombre": "GPT-6.1 Terra Healthcare",
+  "proveedor": "openai",
+  "tipo": "nuevo"
+ },
+ {
+  "antes": null,
+  "despues": "GPT-6.3 Astra Healthcare",
+  "fecha": "2026-12-12",
+  "id": "gpt-6.3-astra-healthcare",
+  "nombre": "GPT-6.3 Astra Healthcare",
+  "proveedor": "openai",
+  "tipo": "nuevo"
+ },
+ {
+  "antes": null,
   "despues": "GPT-6.3 Astra",
   "fecha": "2026-12-12",
   "id": "gpt-6.3-astra",

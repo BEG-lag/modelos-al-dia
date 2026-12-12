@@ -1901,6 +1901,64 @@
    "conocimiento": "2026-05-18",
    "contexto": 1050000,
    "entrada": [
+    "image",
+    "pdf",
+    "text"
+   ],
+   "estado": "vigente",
+   "familia": "gpt-luna",
+   "fuente": "models.dev",
+   "herramientas": true,
+   "id": "gpt-6-luna-healthcare",
+   "lanzamiento": "2026-12-11",
+   "nombre": "GPT-6 Luna Healthcare",
+   "openrouter": null,
+   "pesos_abiertos": false,
+   "precio_cache": 0.01,
+   "precio_entrada": 0.1,
+   "precio_salida": 0.5,
+   "proveedor": "openai",
+   "razonamiento": true,
+   "salida": [
+    "text"
+   ],
+   "salida_max": 128000,
+   "tipo": "texto"
+  },
+  {
+   "alias": [],
+   "conocimiento": "2026-06-01",
+   "contexto": 1050000,
+   "entrada": [
+    "image",
+    "pdf",
+    "text"
+   ],
+   "estado": "vigente",
+   "familia": "gpt-terra",
+   "fuente": "models.dev",
+   "herramientas": true,
+   "id": "gpt-6.1-terra-healthcare",
+   "lanzamiento": "2026-12-11",
+   "nombre": "GPT-6.1 Terra Healthcare",
+   "openrouter": null,
+   "pesos_abiertos": false,
+   "precio_cache": 0.05,
+   "precio_entrada": 1.0,
+   "precio_salida": 5.0,
+   "proveedor": "openai",
+   "razonamiento": true,
+   "salida": [
+    "text"
+   ],
+   "salida_max": 128000,
+   "tipo": "texto"
+  },
+  {
+   "alias": [],
+   "conocimiento": "2026-05-18",
+   "contexto": 1050000,
+   "entrada": [
     "audio",
     "image",
     "pdf",
@@ -1914,6 +1972,36 @@
    "lanzamiento": "2026-12-11",
    "nombre": "GPT-6.3 Astra",
    "openrouter": "openai/gpt-6.3-astra",
+   "pesos_abiertos": false,
+   "precio_cache": 0.4,
+   "precio_entrada": 8.0,
+   "precio_salida": 40.0,
+   "proveedor": "openai",
+   "razonamiento": true,
+   "salida": [
+    "text"
+   ],
+   "salida_max": 128000,
+   "tipo": "texto"
+  },
+  {
+   "alias": [],
+   "conocimiento": "2026-05-18",
+   "contexto": 1050000,
+   "entrada": [
+    "audio",
+    "image",
+    "pdf",
+    "text"
+   ],
+   "estado": "vigente",
+   "familia": "gpt-astra",
+   "fuente": "models.dev",
+   "herramientas": true,
+   "id": "gpt-6.3-astra-healthcare",
+   "lanzamiento": "2026-12-11",
+   "nombre": "GPT-6.3 Astra Healthcare",
+   "openrouter": null,
    "pesos_abiertos": false,
    "precio_cache": 0.4,
    "precio_entrada": 8.0,

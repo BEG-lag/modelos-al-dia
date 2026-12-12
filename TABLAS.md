@@ -9,7 +9,7 @@ Etiquetas: [ESTIMADO], [SUPUESTO] y [BRECHA DE DATO] marcan lo que no está conf
 
 | App | Modelo insignia | Planes | Modelos vigentes (API) | Verificado |
 |---|---|---|---|---|
-| **ChatGPT** (OpenAI Group PBC) | [**GPT-6.2 Astra**](https://developers.openai.com/api/docs/models/gpt-6.2-astra)<br>1.05M ctx · $8.00/$40.00 | Gratis; de $8 a $500/mes | 51 | 23 nov 2026 |
+| **ChatGPT** (OpenAI Group PBC) | [**GPT-6.2 Astra**](https://developers.openai.com/api/docs/models/gpt-6.2-astra)<br>1.05M ctx · $8.00/$40.00 | Gratis; de $8 a $500/mes | 54 | 23 nov 2026 |
 | **Claude** (Anthropic PBC) | [**Claude Fable 5.2**](https://platform.claude.com/docs/en/about-claude/models/overview)<br>1M ctx · $8.00/$40.00 | Gratis; de $20 a $200/mes | 18 | 23 nov 2026 |
 | **Gemini** (Google (Google DeepMind)) | [**Gemini 4 Carbon**](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/)<br>1.05M ctx · $2.00/$10.00 | Gratis; de $4.99 a $199.99/mes | 33 | 23 nov 2026 |
 | **Grok** (SpaceXSI (SpaceX Super Intelligence LLC, antes xAI)) | [**Grok 4.7** [SUPUESTO]](https://docs.x.ai/docs/models/grok-4.7)<br>500K ctx · $2.00/$6.00 | Gratis; de $8 a $300/mes | 13 | 23 nov 2026 |
@@ -127,7 +127,10 @@ Etiquetas: [ESTIMADO], [SUPUESTO] y [BRECHA DE DATO] marcan lo que no está conf
 
 | Modelo | Lanzamiento | Contexto | Salida máx. | $ entrada | $ salida | Entrada |
 |---|---|---|---|---|---|---|
+| `gpt-6-luna-healthcare` | 11 dic 2026 | 1.05M | 128K | $0.10 | $0.50 | imagen, PDF, texto |
+| `gpt-6.1-terra-healthcare` | 11 dic 2026 | 1.05M | 128K | $1.00 | $5.00 | imagen, PDF, texto |
 | `gpt-6.3-astra` | 11 dic 2026 | 1.05M | 128K | $8.00 | $40.00 | audio, imagen, PDF, texto |
+| `gpt-6.3-astra-healthcare` | 11 dic 2026 | 1.05M | 128K | $8.00 | $40.00 | audio, imagen, PDF, texto |
 | `gpt-6-astra-healthcare` | 24 nov 2026 | 1.05M | 128K | $10.00 | $50.00 | imagen, PDF, texto |
 | `gpt-6.1-sol-healthcare` | 24 nov 2026 | 1.05M | 128K | $2.00 | $10.00 | imagen, PDF, texto |
 | `gpt-6.2-astra-healthcare` | 24 nov 2026 | 1.05M | 128K | $8.00 | $40.00 | imagen, PDF, texto |
@@ -139,9 +142,6 @@ Etiquetas: [ESTIMADO], [SUPUESTO] y [BRECHA DE DATO] marcan lo que no está conf
 | `gpt-5.6-cyber` | 29 oct 2026 | 400K | 128K | gratis | $100.00 | imagen, texto |
 | `gpt-6.1-terra` | 26 oct 2026 | 1.05M | 128K | $1.00 | $5.00 | imagen, PDF, texto |
 | `gpt-6.1-terra-pro` | 26 oct 2026 | 1.05M | 128K | gratis | gratis | imagen, PDF, texto |
-| `gpt-6.1-sol` | 29 sep 2026 | 1.05M | 128K | $2.00 | $10.00 | imagen, PDF, texto |
-| `gpt-6.1-sol-pro` | 29 sep 2026 | 1.05M | 128K | gratis | gratis | imagen, PDF, texto |
-| `gpt-6-luna` | 22 sep 2026 | 1.05M | 128K | $0.10 | $0.50 | imagen, PDF, texto |
 
 ### Anthropic
 
