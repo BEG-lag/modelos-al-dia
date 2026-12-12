@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11",
+ "actualizado": "2026-12-12",
  "modelos": [
   {
    "alias": [],
@@ -1894,6 +1894,36 @@
     "text"
    ],
    "salida_max": 2048,
+   "tipo": "texto"
+  },
+  {
+   "alias": [],
+   "conocimiento": "2026-05-18",
+   "contexto": 1050000,
+   "entrada": [
+    "audio",
+    "image",
+    "pdf",
+    "text"
+   ],
+   "estado": "vigente",
+   "familia": "gpt-astra",
+   "fuente": "models.dev",
+   "herramientas": true,
+   "id": "gpt-6.3-astra",
+   "lanzamiento": "2026-12-11",
+   "nombre": "GPT-6.3 Astra",
+   "openrouter": "openai/gpt-6.3-astra",
+   "pesos_abiertos": false,
+   "precio_cache": 0.4,
+   "precio_entrada": 8.0,
+   "precio_salida": 40.0,
+   "proveedor": "openai",
+   "razonamiento": true,
+   "salida": [
+    "text"
+   ],
+   "salida_max": 128000,
    "tipo": "texto"
   },
   {

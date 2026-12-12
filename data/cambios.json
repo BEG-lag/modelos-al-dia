@@ -1,5 +1,14 @@
 [
  {
+  "antes": null,
+  "despues": "GPT-6.3 Astra",
+  "fecha": "2026-12-12",
+  "id": "gpt-6.3-astra",
+  "nombre": "GPT-6.3 Astra",
+  "proveedor": "openai",
+  "tipo": "nuevo"
+ },
+ {
   "antes": "GPT-5 Image",
   "despues": null,
   "fecha": "2026-12-11",

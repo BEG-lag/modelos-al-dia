@@ -1,7 +1,7 @@
 <!-- Archivo generado por `modelos-al-dia build`. No se edita a mano. -->
 # Tablas comparativas
 
-Datos al **11 de diciembre de 2026**. Versión interactiva: <https://beg-lag.github.io/modelos-al-dia/>.
+Datos al **12 de diciembre de 2026**. Versión interactiva: <https://beg-lag.github.io/modelos-al-dia/>.
 Precios de API en USD por millón de tokens (entrada/salida). Cada dato liga a su fuente.
 Etiquetas: [ESTIMADO], [SUPUESTO] y [BRECHA DE DATO] marcan lo que no está confirmado.
 
@@ -9,7 +9,7 @@ Etiquetas: [ESTIMADO], [SUPUESTO] y [BRECHA DE DATO] marcan lo que no está conf
 
 | App | Modelo insignia | Planes | Modelos vigentes (API) | Verificado |
 |---|---|---|---|---|
-| **ChatGPT** (OpenAI Group PBC) | [**GPT-6.2 Astra**](https://developers.openai.com/api/docs/models/gpt-6.2-astra)<br>1.05M ctx · $8.00/$40.00 | Gratis; de $8 a $500/mes | 50 | 23 nov 2026 |
+| **ChatGPT** (OpenAI Group PBC) | [**GPT-6.2 Astra**](https://developers.openai.com/api/docs/models/gpt-6.2-astra)<br>1.05M ctx · $8.00/$40.00 | Gratis; de $8 a $500/mes | 51 | 23 nov 2026 |
 | **Claude** (Anthropic PBC) | [**Claude Fable 5.2**](https://platform.claude.com/docs/en/about-claude/models/overview)<br>1M ctx · $8.00/$40.00 | Gratis; de $20 a $200/mes | 18 | 23 nov 2026 |
 | **Gemini** (Google (Google DeepMind)) | [**Gemini 4 Carbon**](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/)<br>1.05M ctx · $2.00/$10.00 | Gratis; de $4.99 a $199.99/mes | 33 | 23 nov 2026 |
 | **Grok** (SpaceXSI (SpaceX Super Intelligence LLC, antes xAI)) | [**Grok 4.7** [SUPUESTO]](https://docs.x.ai/docs/models/grok-4.7)<br>500K ctx · $2.00/$6.00 | Gratis; de $8 a $300/mes | 13 | 23 nov 2026 |
@@ -108,8 +108,8 @@ Etiquetas: [ESTIMADO], [SUPUESTO] y [BRECHA DE DATO] marcan lo que no está conf
 
 | Producto | Dónde corre | Modelos | Precio | MCP | Subagentes | Tareas en la nube | Abre PR | Revisa código | Prueba en navegador | Hooks y extensiones | Memoria del proyecto | SDK |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [**Claude Code**](https://code.claude.com/docs/en/overview)<br>Anthropic<br>`v2.1.345` | cli, ide, escritorio, web, movil, nube, slack | Claude Opus 5.5, Claude Sonnet 5.5, Claude Haiku 5.5, Claude Fable 5.2 | Incluido en Pro (20 USD/mes mensual o 17 USD/mes anual), Max (desde 100 USD/mes), Team y Enterprise; o pago por uso con API. Fable 5.2 puede cobrarse aparte con créditos de uso. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| [**Codex**](https://learn.chatgpt.com/docs/pricing)<br>OpenAI<br>`rust-v0.177.1` | cli, ide, escritorio, web, movil, nube, slack | GPT-6.2 Sol, GPT-6.2 Astra, GPT-6.1 Terra, GPT-6.1 Sol, GPT-6 Luna | Incluido en ChatGPT Free y Go (8 USD) con límites y solo GPT-6 Luna; Plus 20 USD; Pro desde 100 USD (100, 200 y 500); Business 20 USD/usuario anual (25 mensual); Enterprise y Edu a cotizar; o pago por uso con API key (sin funciones de nube). | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| [**Claude Code**](https://code.claude.com/docs/en/overview)<br>Anthropic<br>`v2.1.346` | cli, ide, escritorio, web, movil, nube, slack | Claude Opus 5.5, Claude Sonnet 5.5, Claude Haiku 5.5, Claude Fable 5.2 | Incluido en Pro (20 USD/mes mensual o 17 USD/mes anual), Max (desde 100 USD/mes), Team y Enterprise; o pago por uso con API. Fable 5.2 puede cobrarse aparte con créditos de uso. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| [**Codex**](https://learn.chatgpt.com/docs/pricing)<br>OpenAI<br>`rust-v0.177.3` | cli, ide, escritorio, web, movil, nube, slack | GPT-6.2 Sol, GPT-6.2 Astra, GPT-6.1 Terra, GPT-6.1 Sol, GPT-6 Luna | Incluido en ChatGPT Free y Go (8 USD) con límites y solo GPT-6 Luna; Plus 20 USD; Pro desde 100 USD (100, 200 y 500); Business 20 USD/usuario anual (25 mensual); Enterprise y Edu a cotizar; o pago por uso con API key (sin funciones de nube). | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | [**Google Antigravity**](https://antigravity.google/docs/models)<br>Google | escritorio, ide, cli, web | Gemini 4 Neon, Gemini 4 Argon, Gemini 4 Hydrogen, Gemini 4 Carbon, Orchestrator, Gemini 3.8 Flash, Claude Opus 5.5, Claude Sonnet 5.5, GPT-OSS-120b | Sin costo para desarrolladores con Gemini 3.8 Flash y modelos legados; Google AI Pro (20 USD) con cuota de entrada; AI Ultra de 100 USD (5x Pro) y de 200 USD (20x Pro); empresas vía Gemini Enterprise Agent Platform. | ✅ | ✅ | 🟡 | ❓ | 🟡 | ✅ | ✅ | 🟡 | ✅ |
 | [**Gemini CLI**](https://github.com/google-gemini/gemini-cli)<br>Google<br>`v0.73.0` | cli, ide | Gemini 3.1 Pro, Gemini 3 Flash, Gemini 2.5 Pro, Gemini 2.5 Flash | Ya no hay acceso gratuito ni con Google AI Pro o Ultra (pasaron a Antigravity CLI el 18 de junio de 2026). Se usa con licencias Gemini Code Assist Standard o Enterprise, Code Assist for GitHub, o llaves de pago de API o Vertex AI. | ✅ | 🟡 | ⚪ | ❓ | ❓ | ❓ | ✅ | ✅ | 🟡 |
 | [**Jules**](https://jules.google/docs/changelog/)<br>Google | web, nube, cli | Gemini 3.1 Pro, Gemini 3 Flash | En cierre: solo lectura desde el 11 de noviembre de 2026 y se apaga el 31 de diciembre de 2026. Antes tenía nivel gratuito y cuotas mayores en Google AI Pro y Ultra. | ✅ | ❓ | ✅ | ✅ | ❓ | ❓ | ⚪ | ✅ | 🟡 |
@@ -119,7 +119,7 @@ Etiquetas: [ESTIMADO], [SUPUESTO] y [BRECHA DE DATO] marcan lo que no está conf
 | [**Devin (Devin Desktop, antes Windsurf)**](https://devin.ai/pricing)<br>Cognition | ide, escritorio, cli, web, nube, slack | SWE-2, SWE-2 Flash, Claude Fable 5.1, modelos de OpenAI, Anthropic, Google y abiertos | Free 0 USD; Pro 20 USD (incluye Devin Cloud y uso de tu plan de ChatGPT); Max 200 USD; Teams 80 USD; Enterprise a cotizar. | ✅ | ✅ | ✅ | ✅ | ✅ | ❓ | 🟡 | ❓ | 🟡 |
 | [**Kiro**](https://kiro.dev/pricing/)<br>Amazon Web Services | ide, cli, web, nube | Auto, Claude Opus 5.5, Claude Sonnet 5.5, GPT-5.6 Sol, Grok 4.7, Kimi K3, Qwen3 Coder Next | Free 0 USD (50 créditos); Pro 20 USD (1,000); Pro+ 40 USD (2,000); Pro Max 100 USD (5,000); Power 200 USD (10,000); Teams 20 USD por asiento; crédito extra 0.04 USD. | ✅ | ✅ | ✅ | ✅ | 🟡 | ❓ | ✅ | ✅ | ❓ |
 | [**Cline**](https://github.com/cline/cline)<br>Cline Bot Inc.<br>`v4.1.28` | ide, cli, escritorio | cualquier modelo vía tu propia API key o el proveedor Cline | Gratis para individuos (Apache 2.0); se paga solo la inferencia (BYOK o proveedor Cline). Enterprise a cotizar (incluye plugin de JetBrains). | ✅ | ✅ | ❓ | ❓ | ❓ | ❓ | ✅ | ❓ | ✅ |
-| [**OpenCode**](https://opencode.ai/) [ESTIMADO]<br>Anomaly (antes SST)<br>`v2.5.1` | cli, escritorio, movil | más de 200 proveedores vía Models.dev, incluidos modelos locales y suscripciones de ChatGPT o Copilot | Gratis (MIT) con modelos gratuitos sin cuenta; OpenCode Go desde 10 USD/mes con modelos seleccionados; o tus propias llaves y suscripciones. | ✅ | ✅ | ⚪ | ❓ | ❓ | ❓ | ✅ | ❓ | ✅ |
+| [**OpenCode**](https://opencode.ai/) [ESTIMADO]<br>Anomaly (antes SST)<br>`process-daemon-v0.6.1` | cli, escritorio, movil | más de 200 proveedores vía Models.dev, incluidos modelos locales y suscripciones de ChatGPT o Copilot | Gratis (MIT) con modelos gratuitos sin cuenta; OpenCode Go desde 10 USD/mes con modelos seleccionados; o tus propias llaves y suscripciones. | ✅ | ✅ | ⚪ | ❓ | ❓ | ❓ | ✅ | ❓ | ✅ |
 
 ## 6. Catálogo de la API: modelos de texto vigentes
 
@@ -127,6 +127,7 @@ Etiquetas: [ESTIMADO], [SUPUESTO] y [BRECHA DE DATO] marcan lo que no está conf
 
 | Modelo | Lanzamiento | Contexto | Salida máx. | $ entrada | $ salida | Entrada |
 |---|---|---|---|---|---|---|
+| `gpt-6.3-astra` | 11 dic 2026 | 1.05M | 128K | $8.00 | $40.00 | audio, imagen, PDF, texto |
 | `gpt-6-astra-healthcare` | 24 nov 2026 | 1.05M | 128K | $10.00 | $50.00 | imagen, PDF, texto |
 | `gpt-6.1-sol-healthcare` | 24 nov 2026 | 1.05M | 128K | $2.00 | $10.00 | imagen, PDF, texto |
 | `gpt-6.2-astra-healthcare` | 24 nov 2026 | 1.05M | 128K | $8.00 | $40.00 | imagen, PDF, texto |
@@ -141,7 +142,6 @@ Etiquetas: [ESTIMADO], [SUPUESTO] y [BRECHA DE DATO] marcan lo que no está conf
 | `gpt-6.1-sol` | 29 sep 2026 | 1.05M | 128K | $2.00 | $10.00 | imagen, PDF, texto |
 | `gpt-6.1-sol-pro` | 29 sep 2026 | 1.05M | 128K | gratis | gratis | imagen, PDF, texto |
 | `gpt-6-luna` | 22 sep 2026 | 1.05M | 128K | $0.10 | $0.50 | imagen, PDF, texto |
-| `gpt-6-luna-pro` | 22 sep 2026 | 1.05M | 128K | gratis | gratis | imagen, PDF, texto |
 
 ### Anthropic
 
@@ -203,7 +203,15 @@ Fuente: [models.dev](https://models.dev) y [OpenRouter](https://openrouter.ai/mo
 
 | Fecha | Proveedor | Origen | Nota |
 |---|---|---|---|
+| 11 dic 2026 | OpenAI | Blog | [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) |
+| 11 dic 2026 | OpenAI | API | [Persistent reasoning is now in beta in the Responses API.](https://developers.openai.com/api/docs/changelog) |
+| 11 dic 2026 | OpenAI | API | [Eligible customers can now use Healthcare model configurations for GPT-6.3 Astra, GPT-6.1 Terra, and GPT-6 Luna in the Responses API.](https://developers.openai.com/api/docs/changelog) |
+| 11 dic 2026 | OpenAI | API | [If your organization has access to text watermarking, you can now use an Admin API key to read and update which models watermark their output.](https://developers.openai.com/api/docs/changelog) |
+| 11 dic 2026 | OpenAI | API | [GPT-6.3 Astra is available in the Responses API and Chat Completions for complex coding, visual design, and research.](https://developers.openai.com/api/docs/changelog) |
+| 11 dic 2026 | OpenAI | API | [Use the video understanding tool (videoread) in the Responses API to let GPT-6.3 Astra choose which parts of a video to inspect.](https://developers.openai.com/api/docs/changelog) |
+| 11 dic 2026 | Google | Blog | [14 of the top Nano Banana trends of 2026](https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/) |
 | 11 dic 2026 | Google | API | [Upcoming Gemini 4 prompt caching updates and pricing changes (effective January 12, 2027): Starting January 12, 2027, cache writes on all Gemini 4 models cost 1.25x your service tier's base input rate.](https://ai.google.dev/gemini-api/docs/changelog#12-11-2026) |
+| 11 dic 2026 | Anthropic | API | [The Compliance API can delete projects in the new projects experience and their files.](https://platform.claude.com/docs/en/release-notes/overview) |
 | 10 dic 2026 | Google | Blog | [Get more done in Chrome with 3 updates to skills](https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/) |
 | 10 dic 2026 | Google | Blog | [Hand off more to-dos with new connected apps in Gemini.](https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/) |
 | 10 dic 2026 | Google | Blog | [Accurate, robust transcription for real-world audio](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/) |
@@ -328,5 +336,3 @@ Fuente: [models.dev](https://models.dev) y [OpenRouter](https://openrouter.ai/mo
 | 12 nov 2026 | Google | Blog | [Gemini 4 Hydrogen: everyday coding and agentic workflows for developers](https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-hydrogen/) |
 | 12 nov 2026 | Google | API | [Gemini 4 Hydrogen (gemini-4-hydrogen) generally available (GA)](https://ai.google.dev/gemini-api/docs/changelog#11-12-2026) |
 | 12 nov 2026 | Anthropic | API | [We’ve launched self-hosted Claude Managed Agents.](https://platform.claude.com/docs/en/release-notes/overview) |
-| 11 nov 2026 | Google | Blog | [Talk it through with Gemini, now on Apple CarPlay](https://blog.google/innovation-and-ai/products/gemini-app/gemini-on-apple-carplay/) |
-| 11 nov 2026 | Google | API | [Gemini Decision 1 and the Decisions API](https://ai.google.dev/gemini-api/docs/changelog#11-11-2026) |

@@ -1,5 +1,94 @@
 [
  {
+  "etiquetas": [
+   "Product"
+  ],
+  "fecha": "2026-12-11",
+  "fuente": "openai-blog",
+  "id": "openai-blog-148e026259fe",
+  "origen": "blog",
+  "precision": "dia",
+  "proveedor": "openai",
+  "titulo": "Introducing GPT‑6.3 Astra",
+  "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+ },
+ {
+  "etiquetas": [
+   "gpt-6.3-astra"
+  ],
+  "fecha": "2026-12-11",
+  "fuente": "openai-api",
+  "id": "openai-api-ebdb548c3c39",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "openai",
+  "titulo": "Persistent reasoning is now in beta in the Responses API.",
+  "url": "https://developers.openai.com/api/docs/changelog"
+ },
+ {
+  "etiquetas": [
+   "gpt-6-luna-healthcare",
+   "gpt-6.1-terra-healthcare",
+   "gpt-6.3-astra-healthcare"
+  ],
+  "fecha": "2026-12-11",
+  "fuente": "openai-api",
+  "id": "openai-api-8d4076877cda",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "openai",
+  "titulo": "Eligible customers can now use Healthcare model configurations for GPT-6.3 Astra, GPT-6.1 Terra, and GPT-6 Luna in the Responses API.",
+  "url": "https://developers.openai.com/api/docs/changelog"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-11",
+  "fuente": "openai-api",
+  "id": "openai-api-67c09a8c6639",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "openai",
+  "titulo": "If your organization has access to text watermarking, you can now use an Admin API key to read and update which models watermark their output.",
+  "url": "https://developers.openai.com/api/docs/changelog"
+ },
+ {
+  "etiquetas": [
+   "gpt-6.3-astra"
+  ],
+  "fecha": "2026-12-11",
+  "fuente": "openai-api",
+  "id": "openai-api-5628c3ba8c2b",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "openai",
+  "titulo": "GPT-6.3 Astra is available in the Responses API and Chat Completions for complex coding, visual design, and research.",
+  "url": "https://developers.openai.com/api/docs/changelog"
+ },
+ {
+  "etiquetas": [
+   "gpt-6.3-astra"
+  ],
+  "fecha": "2026-12-11",
+  "fuente": "openai-api",
+  "id": "openai-api-2a56b5eb2d45",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "openai",
+  "titulo": "Use the video understanding tool (videoread) in the Responses API to let GPT-6.3 Astra choose which parts of a video to inspect.",
+  "url": "https://developers.openai.com/api/docs/changelog"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-11",
+  "fuente": "google-blog",
+  "id": "google-blog-53d37c91d970",
+  "origen": "blog",
+  "precision": "dia",
+  "proveedor": "google",
+  "titulo": "14 of the top Nano Banana trends of 2026",
+  "url": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/"
+ },
+ {
   "etiquetas": [],
   "fecha": "2026-12-11",
   "fuente": "google-api",
@@ -9,6 +98,17 @@
   "proveedor": "google",
   "titulo": "Upcoming Gemini 4 prompt caching updates and pricing changes (effective January 12, 2027): Starting January 12, 2027, cache writes on all Gemini 4 models cost 1.25x your service tier's base input rate.",
   "url": "https://ai.google.dev/gemini-api/docs/changelog#12-11-2026"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-11",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-c440cd2d6fdd",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "The Compliance API can delete projects in the new projects experience and their files.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
  },
  {
   "etiquetas": [],

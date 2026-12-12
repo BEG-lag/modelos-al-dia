@@ -9,12 +9,76 @@
   <author><name>Benjamín Esponda García</name><uri>https://pivotek.mx</uri></author>
   <generator uri="https://github.com/BEG-lag/modelos-al-dia">modelos-al-dia</generator>
   <entry>
+    <title>OpenAI: Introducing GPT‑6.3 Astra</title>
+    <link rel="alternate" href="https://openai.com/index/introducing-gpt-6-3-astra"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/openai-blog-148e026259fe</id>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <category term="openai" label="OpenAI"/>
+    <summary>OpenAI, blog.</summary>
+  </entry>
+  <entry>
+    <title>OpenAI: Persistent reasoning is now in beta in the Responses API.</title>
+    <link rel="alternate" href="https://developers.openai.com/api/docs/changelog"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/openai-api-ebdb548c3c39</id>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <category term="openai" label="OpenAI"/>
+    <summary>OpenAI, notas de la API.</summary>
+  </entry>
+  <entry>
+    <title>OpenAI: Eligible customers can now use Healthcare model configurations for GPT-6.3 Astra, GPT-6.1 Terra, and GPT-6 Luna in the Responses API.</title>
+    <link rel="alternate" href="https://developers.openai.com/api/docs/changelog"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/openai-api-8d4076877cda</id>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <category term="openai" label="OpenAI"/>
+    <summary>OpenAI, notas de la API.</summary>
+  </entry>
+  <entry>
+    <title>OpenAI: If your organization has access to text watermarking, you can now use an Admin API key to read and update which models watermark their output.</title>
+    <link rel="alternate" href="https://developers.openai.com/api/docs/changelog"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/openai-api-67c09a8c6639</id>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <category term="openai" label="OpenAI"/>
+    <summary>OpenAI, notas de la API.</summary>
+  </entry>
+  <entry>
+    <title>OpenAI: GPT-6.3 Astra is available in the Responses API and Chat Completions for complex coding, visual design, and research.</title>
+    <link rel="alternate" href="https://developers.openai.com/api/docs/changelog"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/openai-api-5628c3ba8c2b</id>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <category term="openai" label="OpenAI"/>
+    <summary>OpenAI, notas de la API.</summary>
+  </entry>
+  <entry>
+    <title>OpenAI: Use the video understanding tool (videoread) in the Responses API to let GPT-6.3 Astra choose which parts of a video to inspect.</title>
+    <link rel="alternate" href="https://developers.openai.com/api/docs/changelog"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/openai-api-2a56b5eb2d45</id>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <category term="openai" label="OpenAI"/>
+    <summary>OpenAI, notas de la API.</summary>
+  </entry>
+  <entry>
+    <title>Google: 14 of the top Nano Banana trends of 2026</title>
+    <link rel="alternate" href="https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-blog-53d37c91d970</id>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <category term="google" label="Google"/>
+    <summary>Google, blog.</summary>
+  </entry>
+  <entry>
     <title>Google: Upcoming Gemini 4 prompt caching updates and pricing changes (effective January 12, 2027): Starting January 12, 2027, cache writes on all Gemini 4 models cost 1.25x your service tier's base input rate.</title>
     <link rel="alternate" href="https://ai.google.dev/gemini-api/docs/changelog#12-11-2026"/>
     <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-api-d2e831fdb17b</id>
     <updated>2026-12-11T12:00:00Z</updated>
     <category term="google" label="Google"/>
     <summary>Google, notas de la API.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic: The Compliance API can delete projects in the new projects experience and their files.</title>
+    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-c440cd2d6fdd</id>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <category term="anthropic" label="Anthropic"/>
+    <summary>Anthropic, notas de la API.</summary>
   </entry>
   <entry>
     <title>Google: Get more done in Chrome with 3 updates to skills</title>
@@ -1143,69 +1207,5 @@
     <updated>2026-11-09T12:00:00Z</updated>
     <category term="anthropic" label="Anthropic"/>
     <summary>Anthropic, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic: Dreams (research preview) now supports Claude Fable 5.2.</title>
-    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-655f95a616ec</id>
-    <updated>2026-11-09T12:00:00Z</updated>
-    <category term="anthropic" label="Anthropic"/>
-    <summary>Anthropic, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic: We’ve launched Claude Fable 5.2 (claude-fable-5-2) and Claude Mythos 5.2 (claude-mythos-5-2), built for demanding reasoning and long-horizon agentic work.</title>
-    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-41d82f3e6445</id>
-    <updated>2026-11-09T12:00:00Z</updated>
-    <category term="anthropic" label="Anthropic"/>
-    <summary>Anthropic, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic: No other model reads thinking blocks from Claude Fable 5.2 or Claude Mythos 5.2.</title>
-    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-22031538b7a2</id>
-    <updated>2026-11-09T12:00:00Z</updated>
-    <category term="anthropic" label="Anthropic"/>
-    <summary>Anthropic, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic: Claude Fable 5.2 and Claude Mythos 5.2 read other models’ thinking blocks on the Claude API and Claude Models on Google Cloud (Google managed).</title>
-    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-106b109e1fb1</id>
-    <updated>2026-11-09T12:00:00Z</updated>
-    <category term="anthropic" label="Anthropic"/>
-    <summary>Anthropic, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Google: Gemini Embedding 2 Preview deprecation</title>
-    <link rel="alternate" href="https://ai.google.dev/gemini-api/docs/changelog#11-06-2026"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-api-682070fdf178</id>
-    <updated>2026-11-06T12:00:00Z</updated>
-    <category term="google" label="Google"/>
-    <summary>Google, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI: GPT‑6 Cyber: Advancing the frontier of aligned cybersecurity agents</title>
-    <link rel="alternate" href="https://openai.com/index/introducing-gpt-6-cyber"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/openai-blog-f59cf8970897</id>
-    <updated>2026-11-05T12:00:00Z</updated>
-    <category term="openai" label="OpenAI"/>
-    <summary>OpenAI, blog.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI: Use GPT-6 Cyber to investigate vulnerabilities, reproduce them in an authorized test environment, and verify fixes.</title>
-    <link rel="alternate" href="https://developers.openai.com/api/docs/changelog"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/openai-api-1b0fb17c6952</id>
-    <updated>2026-11-05T12:00:00Z</updated>
-    <category term="openai" label="OpenAI"/>
-    <summary>OpenAI, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Google: Gemini Omni 1.1 Flash automatic routing notice</title>
-    <link rel="alternate" href="https://ai.google.dev/gemini-api/docs/changelog#11-05-2026"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-api-ffc1827bd231</id>
-    <updated>2026-11-05T12:00:00Z</updated>
-    <category term="google" label="Google"/>
-    <summary>Google, notas de la API.</summary>
   </entry>
 </feed>
