@@ -3341,48 +3341,21 @@
    "contexto": 400000,
    "entrada": [
     "image",
+    "pdf",
     "text"
    ],
-   "estado": "obsoleto",
-   "familia": "gpt-pro",
-   "fuente": "models.dev",
-   "herramientas": true,
-   "id": "gpt-5-pro",
-   "lanzamiento": "2025-10-06",
-   "nombre": "GPT-5 Pro",
-   "openrouter": null,
-   "pesos_abiertos": false,
-   "precio_cache": null,
-   "precio_entrada": 15.0,
-   "precio_salida": 120.0,
-   "proveedor": "openai",
-   "razonamiento": true,
-   "salida": [
-    "text"
-   ],
-   "salida_max": 272000,
-   "tipo": "texto"
-  },
-  {
-   "alias": [],
-   "conocimiento": "2024-09-30",
-   "contexto": 400000,
-   "entrada": [
-    "image",
-    "text"
-   ],
-   "estado": "obsoleto",
-   "familia": "gpt",
-   "fuente": "models.dev",
+   "estado": "vigente",
+   "familia": "",
+   "fuente": "openrouter",
    "herramientas": true,
    "id": "gpt-5",
    "lanzamiento": "2025-08-07",
    "nombre": "GPT-5",
    "openrouter": "openai/gpt-5",
    "pesos_abiertos": false,
-   "precio_cache": 0.125,
-   "precio_entrada": 1.25,
-   "precio_salida": 10.0,
+   "precio_cache": 0.0,
+   "precio_entrada": 0.0,
+   "precio_salida": 0.0,
    "proveedor": "openai",
    "razonamiento": true,
    "salida": [
@@ -3397,26 +3370,27 @@
    "contexto": 400000,
    "entrada": [
     "image",
+    "pdf",
     "text"
    ],
-   "estado": "obsoleto",
-   "familia": "gpt-mini",
-   "fuente": "models.dev",
+   "estado": "vigente",
+   "familia": "",
+   "fuente": "openrouter",
    "herramientas": true,
    "id": "gpt-5-mini",
    "lanzamiento": "2025-08-07",
    "nombre": "GPT-5 Mini",
    "openrouter": "openai/gpt-5-mini",
    "pesos_abiertos": false,
-   "precio_cache": 0.025,
-   "precio_entrada": 0.25,
-   "precio_salida": 2.0,
+   "precio_cache": 0.0,
+   "precio_entrada": 0.0,
+   "precio_salida": 0.0,
    "proveedor": "openai",
    "razonamiento": true,
    "salida": [
     "text"
    ],
-   "salida_max": 128000,
+   "salida_max": 360000,
    "tipo": "texto"
   },
   {
@@ -3425,26 +3399,27 @@
    "contexto": 400000,
    "entrada": [
     "image",
+    "pdf",
     "text"
    ],
-   "estado": "obsoleto",
-   "familia": "gpt-nano",
-   "fuente": "models.dev",
+   "estado": "vigente",
+   "familia": "",
+   "fuente": "openrouter",
    "herramientas": true,
    "id": "gpt-5-nano",
    "lanzamiento": "2025-08-07",
    "nombre": "GPT-5 Nano",
    "openrouter": "openai/gpt-5-nano",
    "pesos_abiertos": false,
-   "precio_cache": 0.005,
-   "precio_entrada": 0.05,
-   "precio_salida": 0.4,
+   "precio_cache": 0.0,
+   "precio_entrada": 0.0,
+   "precio_salida": 0.0,
    "proveedor": "openai",
    "razonamiento": true,
    "salida": [
     "text"
    ],
-   "salida_max": 128000,
+   "salida_max": 360000,
    "tipo": "texto"
   },
   {
@@ -3499,63 +3474,6 @@
     "text"
    ],
    "salida_max": 117964,
-   "tipo": "texto"
-  },
-  {
-   "alias": [],
-   "conocimiento": "2024-06",
-   "contexto": 200000,
-   "entrada": [
-    "image",
-    "text"
-   ],
-   "estado": "obsoleto",
-   "familia": "o-pro",
-   "fuente": "models.dev",
-   "herramientas": true,
-   "id": "o3-pro",
-   "lanzamiento": "2025-06-10",
-   "nombre": "o3-pro",
-   "openrouter": null,
-   "pesos_abiertos": false,
-   "precio_cache": null,
-   "precio_entrada": 20.0,
-   "precio_salida": 80.0,
-   "proveedor": "openai",
-   "razonamiento": true,
-   "salida": [
-    "text"
-   ],
-   "salida_max": 100000,
-   "tipo": "texto"
-  },
-  {
-   "alias": [],
-   "conocimiento": "2024-06",
-   "contexto": 200000,
-   "entrada": [
-    "image",
-    "pdf",
-    "text"
-   ],
-   "estado": "obsoleto",
-   "familia": "o",
-   "fuente": "models.dev",
-   "herramientas": true,
-   "id": "o3",
-   "lanzamiento": "2025-04-16",
-   "nombre": "o3",
-   "openrouter": null,
-   "pesos_abiertos": false,
-   "precio_cache": 0.5,
-   "precio_entrada": 2.0,
-   "precio_salida": 8.0,
-   "proveedor": "openai",
-   "razonamiento": true,
-   "salida": [
-    "text"
-   ],
-   "salida_max": 100000,
    "tipo": "texto"
   },
   {

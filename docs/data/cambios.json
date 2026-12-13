@@ -1,5 +1,131 @@
 [
  {
+  "antes": "GPT-5 Pro",
+  "despues": null,
+  "fecha": "2026-12-12",
+  "id": "gpt-5-pro",
+  "nombre": "GPT-5 Pro",
+  "proveedor": "openai",
+  "tipo": "retirado"
+ },
+ {
+  "antes": "o3",
+  "despues": null,
+  "fecha": "2026-12-12",
+  "id": "o3",
+  "nombre": "o3",
+  "proveedor": "openai",
+  "tipo": "retirado"
+ },
+ {
+  "antes": "o3-pro",
+  "despues": null,
+  "fecha": "2026-12-12",
+  "id": "o3-pro",
+  "nombre": "o3-pro",
+  "proveedor": "openai",
+  "tipo": "retirado"
+ },
+ {
+  "antes": 1.25,
+  "despues": 0.0,
+  "fecha": "2026-12-12",
+  "id": "gpt-5",
+  "nombre": "GPT-5",
+  "proveedor": "openai",
+  "tipo": "precio_entrada"
+ },
+ {
+  "antes": 10.0,
+  "despues": 0.0,
+  "fecha": "2026-12-12",
+  "id": "gpt-5",
+  "nombre": "GPT-5",
+  "proveedor": "openai",
+  "tipo": "precio_salida"
+ },
+ {
+  "antes": "obsoleto",
+  "despues": "vigente",
+  "fecha": "2026-12-12",
+  "id": "gpt-5",
+  "nombre": "GPT-5",
+  "proveedor": "openai",
+  "tipo": "estado"
+ },
+ {
+  "antes": 0.25,
+  "despues": 0.0,
+  "fecha": "2026-12-12",
+  "id": "gpt-5-mini",
+  "nombre": "GPT-5 Mini",
+  "proveedor": "openai",
+  "tipo": "precio_entrada"
+ },
+ {
+  "antes": 2.0,
+  "despues": 0.0,
+  "fecha": "2026-12-12",
+  "id": "gpt-5-mini",
+  "nombre": "GPT-5 Mini",
+  "proveedor": "openai",
+  "tipo": "precio_salida"
+ },
+ {
+  "antes": 128000,
+  "despues": 360000,
+  "fecha": "2026-12-12",
+  "id": "gpt-5-mini",
+  "nombre": "GPT-5 Mini",
+  "proveedor": "openai",
+  "tipo": "salida_max"
+ },
+ {
+  "antes": "obsoleto",
+  "despues": "vigente",
+  "fecha": "2026-12-12",
+  "id": "gpt-5-mini",
+  "nombre": "GPT-5 Mini",
+  "proveedor": "openai",
+  "tipo": "estado"
+ },
+ {
+  "antes": 0.05,
+  "despues": 0.0,
+  "fecha": "2026-12-12",
+  "id": "gpt-5-nano",
+  "nombre": "GPT-5 Nano",
+  "proveedor": "openai",
+  "tipo": "precio_entrada"
+ },
+ {
+  "antes": 0.4,
+  "despues": 0.0,
+  "fecha": "2026-12-12",
+  "id": "gpt-5-nano",
+  "nombre": "GPT-5 Nano",
+  "proveedor": "openai",
+  "tipo": "precio_salida"
+ },
+ {
+  "antes": 128000,
+  "despues": 360000,
+  "fecha": "2026-12-12",
+  "id": "gpt-5-nano",
+  "nombre": "GPT-5 Nano",
+  "proveedor": "openai",
+  "tipo": "salida_max"
+ },
+ {
+  "antes": "obsoleto",
+  "despues": "vigente",
+  "fecha": "2026-12-12",
+  "id": "gpt-5-nano",
+  "nombre": "GPT-5 Nano",
+  "proveedor": "openai",
+  "tipo": "estado"
+ },
+ {
   "antes": null,
   "despues": "GPT-6 Luna Healthcare",
   "fecha": "2026-12-12",
