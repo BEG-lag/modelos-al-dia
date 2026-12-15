@@ -5,9 +5,57 @@
   <link rel="self" type="application/atom+xml" href="https://beg-lag.github.io/modelos-al-dia/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://beg-lag.github.io/modelos-al-dia/"/>
   <id>https://beg-lag.github.io/modelos-al-dia/feed.xml</id>
-  <updated>2026-12-14T12:00:00Z</updated>
+  <updated>2026-12-15T12:00:00Z</updated>
   <author><name>Benjamín Esponda García</name><uri>https://pivotek.mx</uri></author>
   <generator uri="https://github.com/BEG-lag/modelos-al-dia">modelos-al-dia</generator>
+  <entry>
+    <title>Google: How scientists really use AI, according to new data</title>
+    <link rel="alternate" href="https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-blog-aca0d03199ae</id>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <category term="google" label="Google"/>
+    <summary>Google, blog.</summary>
+  </entry>
+  <entry>
+    <title>Google: How Gemini 4 is helping scientists accelerate their research</title>
+    <link rel="alternate" href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-blog-a8f06f8d584f</id>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <category term="google" label="Google"/>
+    <summary>Google, blog.</summary>
+  </entry>
+  <entry>
+    <title>Google: A more helpful creative agent in Google Flow</title>
+    <link rel="alternate" href="https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-blog-1c08950e5092</id>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <category term="google" label="Google"/>
+    <summary>Google, blog.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic: Disrupting a deceptive recruitment operation</title>
+    <link rel="alternate" href="https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-blog-595c1eab7a58</id>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <category term="anthropic" label="Anthropic"/>
+    <summary>Anthropic, blog.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic: The latest Terraform provider release includes breaking changes: some arguments and attributes are now objects.</title>
+    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-26881f03b4f4</id>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <category term="anthropic" label="Anthropic"/>
+    <summary>Anthropic, notas de la API.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic: The Claude API has started to reject more calls from Claude Managed Agents cloud sandboxes with limited network access, such as calls with another organization’s API key or token.</title>
+    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-08735d336ca2</id>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <category term="anthropic" label="Anthropic"/>
+    <summary>Anthropic, notas de la API.</summary>
+  </entry>
   <entry>
     <title>OpenAI: Meet Skydive</title>
     <link rel="alternate" href="https://openai.com/index/meet-skydive"/>
@@ -1159,53 +1207,5 @@
     <updated>2026-11-10T12:00:00Z</updated>
     <category term="google" label="Google"/>
     <summary>Google, blog.</summary>
-  </entry>
-  <entry>
-    <title>Google: Gemini 4 Carbon (gemini-4-carbon) generally available (GA)</title>
-    <link rel="alternate" href="https://ai.google.dev/gemini-api/docs/changelog#11-10-2026"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-api-2f915f3e25b8</id>
-    <updated>2026-11-10T12:00:00Z</updated>
-    <category term="google" label="Google"/>
-    <summary>Google, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic: Anthropic launches roadshow for proposed initial public offering</title>
-    <link rel="alternate" href="https://www.anthropic.com/news/roadshow-launch"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-blog-eae72e07578b</id>
-    <updated>2026-11-10T12:00:00Z</updated>
-    <category term="anthropic" label="Anthropic"/>
-    <summary>Anthropic, blog.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI: ChatGPT Enterprise now available in AWS Marketplace</title>
-    <link rel="alternate" href="https://openai.com/index/chatgpt-enterprise-aws-marketplace"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/openai-blog-c95926ffe7ad</id>
-    <updated>2026-11-09T12:00:00Z</updated>
-    <category term="openai" label="OpenAI"/>
-    <summary>OpenAI, blog.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic: We’ve launched fast mode for Claude Fable 5.2 in Messages API requests on the Claude API.</title>
-    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-fc2c5b1d2df1</id>
-    <updated>2026-11-09T12:00:00Z</updated>
-    <category term="anthropic" label="Anthropic"/>
-    <summary>Anthropic, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic: With the advisor tool, which is in beta, a Claude Fable 5.2 or Claude Mythos 5.2 executor accepts only Claude Fable 5.2 or Claude Mythos 5.2 as its advisor.</title>
-    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-ec0413eceb00</id>
-    <updated>2026-11-09T12:00:00Z</updated>
-    <category term="anthropic" label="Anthropic"/>
-    <summary>Anthropic, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic: Four changes from Claude Fable 5.1 can break code on these models.</title>
-    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-eb81d0c18e30</id>
-    <updated>2026-11-09T12:00:00Z</updated>
-    <category term="anthropic" label="Anthropic"/>
-    <summary>Anthropic, notas de la API.</summary>
   </entry>
 </feed>

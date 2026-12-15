@@ -1,5 +1,71 @@
 [
  {
+  "etiquetas": [],
+  "fecha": "2026-12-15",
+  "fuente": "google-blog",
+  "id": "google-blog-aca0d03199ae",
+  "origen": "blog",
+  "precision": "dia",
+  "proveedor": "google",
+  "titulo": "How scientists really use AI, according to new data",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-15",
+  "fuente": "google-blog",
+  "id": "google-blog-a8f06f8d584f",
+  "origen": "blog",
+  "precision": "dia",
+  "proveedor": "google",
+  "titulo": "How Gemini 4 is helping scientists accelerate their research",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-15",
+  "fuente": "google-blog",
+  "id": "google-blog-1c08950e5092",
+  "origen": "blog",
+  "precision": "dia",
+  "proveedor": "google",
+  "titulo": "A more helpful creative agent in Google Flow",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-15",
+  "fuente": "anthropic-blog",
+  "id": "anthropic-blog-595c1eab7a58",
+  "origen": "blog",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "Disrupting a deceptive recruitment operation",
+  "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-15",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-26881f03b4f4",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "The latest Terraform provider release includes breaking changes: some arguments and attributes are now objects.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-15",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-08735d336ca2",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "The Claude API has started to reject more calls from Claude Managed Agents cloud sandboxes with limited network access, such as calls with another organization’s API key or token.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
   "etiquetas": [
    "Product"
   ],
