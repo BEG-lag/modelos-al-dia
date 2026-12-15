@@ -1,7 +1,7 @@
 <!-- Archivo generado por `modelos-al-dia build`. No se edita a mano. -->
 # Tablas comparativas
 
-Datos al **12 de diciembre de 2026**. Versión interactiva: <https://beg-lag.github.io/modelos-al-dia/>.
+Datos al **14 de diciembre de 2026**. Versión interactiva: <https://beg-lag.github.io/modelos-al-dia/>.
 Precios de API en USD por millón de tokens (entrada/salida). Cada dato liga a su fuente.
 Etiquetas: [ESTIMADO], [SUPUESTO] y [BRECHA DE DATO] marcan lo que no está confirmado.
 
@@ -108,7 +108,7 @@ Etiquetas: [ESTIMADO], [SUPUESTO] y [BRECHA DE DATO] marcan lo que no está conf
 
 | Producto | Dónde corre | Modelos | Precio | MCP | Subagentes | Tareas en la nube | Abre PR | Revisa código | Prueba en navegador | Hooks y extensiones | Memoria del proyecto | SDK |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [**Claude Code**](https://code.claude.com/docs/en/overview)<br>Anthropic<br>`v2.1.346` | cli, ide, escritorio, web, movil, nube, slack | Claude Opus 5.5, Claude Sonnet 5.5, Claude Haiku 5.5, Claude Fable 5.2 | Incluido en Pro (20 USD/mes mensual o 17 USD/mes anual), Max (desde 100 USD/mes), Team y Enterprise; o pago por uso con API. Fable 5.2 puede cobrarse aparte con créditos de uso. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| [**Claude Code**](https://code.claude.com/docs/en/overview)<br>Anthropic<br>`v2.1.347` | cli, ide, escritorio, web, movil, nube, slack | Claude Opus 5.5, Claude Sonnet 5.5, Claude Haiku 5.5, Claude Fable 5.2 | Incluido en Pro (20 USD/mes mensual o 17 USD/mes anual), Max (desde 100 USD/mes), Team y Enterprise; o pago por uso con API. Fable 5.2 puede cobrarse aparte con créditos de uso. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | [**Codex**](https://learn.chatgpt.com/docs/pricing)<br>OpenAI<br>`rust-v0.177.4` | cli, ide, escritorio, web, movil, nube, slack | GPT-6.2 Sol, GPT-6.2 Astra, GPT-6.1 Terra, GPT-6.1 Sol, GPT-6 Luna | Incluido en ChatGPT Free y Go (8 USD) con límites y solo GPT-6 Luna; Plus 20 USD; Pro desde 100 USD (100, 200 y 500); Business 20 USD/usuario anual (25 mensual); Enterprise y Edu a cotizar; o pago por uso con API key (sin funciones de nube). | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | [**Google Antigravity**](https://antigravity.google/docs/models)<br>Google | escritorio, ide, cli, web | Gemini 4 Neon, Gemini 4 Argon, Gemini 4 Hydrogen, Gemini 4 Carbon, Orchestrator, Gemini 3.8 Flash, Claude Opus 5.5, Claude Sonnet 5.5, GPT-OSS-120b | Sin costo para desarrolladores con Gemini 3.8 Flash y modelos legados; Google AI Pro (20 USD) con cuota de entrada; AI Ultra de 100 USD (5x Pro) y de 200 USD (20x Pro); empresas vía Gemini Enterprise Agent Platform. | ✅ | ✅ | 🟡 | ❓ | 🟡 | ✅ | ✅ | 🟡 | ✅ |
 | [**Gemini CLI**](https://github.com/google-gemini/gemini-cli)<br>Google<br>`v0.73.0` | cli, ide | Gemini 3.1 Pro, Gemini 3 Flash, Gemini 2.5 Pro, Gemini 2.5 Flash | Ya no hay acceso gratuito ni con Google AI Pro o Ultra (pasaron a Antigravity CLI el 18 de junio de 2026). Se usa con licencias Gemini Code Assist Standard o Enterprise, Code Assist for GitHub, o llaves de pago de API o Vertex AI. | ✅ | 🟡 | ⚪ | ❓ | ❓ | ❓ | ✅ | ✅ | 🟡 |
@@ -203,6 +203,10 @@ Fuente: [models.dev](https://models.dev) y [OpenRouter](https://openrouter.ai/mo
 
 | Fecha | Proveedor | Origen | Nota |
 |---|---|---|---|
+| 14 dic 2026 | OpenAI | Blog | [Meet Skydive](https://openai.com/index/meet-skydive) |
+| 14 dic 2026 | Google | Blog | [The biggest upgrade to Gemini Live yet](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/) |
+| 14 dic 2026 | Google | Blog | [Meet the new Gemini agent, built to stay steps ahead](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/) |
+| 14 dic 2026 | Anthropic | API | [The Plugins API is out of beta and no longer requires the ce-plugins-2026-09-01 beta header.](https://platform.claude.com/docs/en/release-notes/overview) |
 | 11 dic 2026 | OpenAI | Blog | [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) |
 | 11 dic 2026 | OpenAI | API | [Persistent reasoning is now in beta in the Responses API.](https://developers.openai.com/api/docs/changelog) |
 | 11 dic 2026 | OpenAI | API | [Eligible customers can now use Healthcare model configurations for GPT-6.3 Astra, GPT-6.1 Terra, and GPT-6 Luna in the Responses API.](https://developers.openai.com/api/docs/changelog) |
@@ -221,6 +225,7 @@ Fuente: [models.dev](https://models.dev) y [OpenRouter](https://openrouter.ai/mo
 | 10 dic 2026 | Anthropic | Blog | [Updating the alignment and AI R&D risk assessments from our August Risk Report](https://www.anthropic.com/news/risk-report-updates) |
 | 10 dic 2026 | Anthropic | API | [You can now use the Admin API to manage the project tags that classify your Claude Enterprise organization’s usage and cost.](https://platform.claude.com/docs/en/release-notes/overview) |
 | 10 dic 2026 | Anthropic | API | [The API emits anthropic.messages.create spans for the requests in a Message Batch when it processes them.](https://platform.claude.com/docs/en/release-notes/overview) |
+| 10 dic 2026 | Anthropic | API | [You can now break down usage and cost by claude.ai project and project tag in the Usage and Cost Analytics API.](https://platform.claude.com/docs/en/release-notes/overview) |
 | 9 dic 2026 | Google | Blog | [7 ways to take the stress out of wedding planning with Gemini](https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/) |
 | 9 dic 2026 | Google | Blog | [Try your Google AI Ultra plan in eligible coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/) |
 | 9 dic 2026 | Anthropic | API | [Security posture is out of beta for Claude Enterprise organizations.](https://platform.claude.com/docs/en/release-notes/overview) |
@@ -263,6 +268,7 @@ Fuente: [models.dev](https://models.dev) y [OpenRouter](https://openrouter.ai/mo
 | 2 dic 2026 | Google | API | [Gemini 4 Live (gemini-4-live)](https://ai.google.dev/gemini-api/docs/changelog#12-02-2026) |
 | 2 dic 2026 | Google | API | [Gemini 4 Live Translate (gemini-4-live-translate)](https://ai.google.dev/gemini-api/docs/changelog#12-02-2026) |
 | 2 dic 2026 | Anthropic | Blog | [Joint statement on transition to post-quantum cryptography](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography) |
+| dic 2026 | xAI | API | [Ramp limits](https://docs.x.ai/docs/release-notes) |
 | 1 dic 2026 | Google | Blog | [Ask Family Link makes managing parental controls easier](https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/) |
 | 1 dic 2026 | Google | API | [Gemini 4 Carbon and Gemini 4 Argon standard pricing](https://ai.google.dev/gemini-api/docs/changelog#12-01-2026) |
 | 1 dic 2026 | Google | API | [Gemini 2.5 Flash deprecation and automatic routing](https://ai.google.dev/gemini-api/docs/changelog#12-01-2026) |
@@ -327,12 +333,3 @@ Fuente: [models.dev](https://models.dev) y [OpenRouter](https://openrouter.ai/mo
 | 16 nov 2026 | Google | Blog | [Regional voices are rolling out in the Gemini app.](https://blog.google/innovation-and-ai/products/gemini-app/regional-voices/) |
 | 16 nov 2026 | Anthropic | API | [We’ve added two event types to organization webhooks, which are in beta.](https://platform.claude.com/docs/en/release-notes/overview) |
 | 16 nov 2026 | Anthropic | API | [Text generated by Claude Opus 4.6, Claude Opus 4.5, Claude Sonnet 4.5, and Claude Haiku 4.5 carries Anthropic’s text watermark on supported platforms.](https://platform.claude.com/docs/en/release-notes/overview) |
-| 13 nov 2026 | OpenAI | Blog | [Introducing ChatGPT Wallet](https://openai.com/index/introducing-chatgpt-wallet) |
-| 13 nov 2026 | Google | Blog | [Connect Google Wallet to Gemini for personal finance insights](https://blog.google/innovation-and-ai/products/gemini-app/google-wallet-gemini-app/) |
-| 13 nov 2026 | Anthropic | API | [The Compliance API Activity Feed no longer records activities that belong to a member’s account for every member.](https://platform.claude.com/docs/en/release-notes/overview) |
-| 12 nov 2026 | Google | Blog | [Google Search gets a major upgrade with Gemini 4 Hydrogen](https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/) |
-| 12 nov 2026 | Google | Blog | [Get quick answers from Gemini on any website.](https://blog.google/innovation-and-ai/products/gemini-app/research-with-gemini-in-chrome/) |
-| 12 nov 2026 | Google | Blog | [Introducing Gemini 4 Hydrogen](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/) |
-| 12 nov 2026 | Google | Blog | [Gemini 4 Hydrogen: everyday coding and agentic workflows for developers](https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-hydrogen/) |
-| 12 nov 2026 | Google | API | [Gemini 4 Hydrogen (gemini-4-hydrogen) generally available (GA)](https://ai.google.dev/gemini-api/docs/changelog#11-12-2026) |
-| 12 nov 2026 | Anthropic | API | [We’ve launched self-hosted Claude Managed Agents.](https://platform.claude.com/docs/en/release-notes/overview) |

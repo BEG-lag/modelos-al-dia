@@ -3,6 +3,52 @@
   "etiquetas": [
    "Product"
   ],
+  "fecha": "2026-12-14",
+  "fuente": "openai-blog",
+  "id": "openai-blog-12e6359298e1",
+  "origen": "blog",
+  "precision": "dia",
+  "proveedor": "openai",
+  "titulo": "Meet Skydive",
+  "url": "https://openai.com/index/meet-skydive"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-14",
+  "fuente": "google-blog",
+  "id": "google-blog-6ea5080a313f",
+  "origen": "blog",
+  "precision": "dia",
+  "proveedor": "google",
+  "titulo": "The biggest upgrade to Gemini Live yet",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-14",
+  "fuente": "google-blog",
+  "id": "google-blog-1060a003b308",
+  "origen": "blog",
+  "precision": "dia",
+  "proveedor": "google",
+  "titulo": "Meet the new Gemini agent, built to stay steps ahead",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-14",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-e8c589960f01",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "The Plugins API is out of beta and no longer requires the ce-plugins-2026-09-01 beta header.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [
+   "Product"
+  ],
   "fecha": "2026-12-11",
   "fuente": "openai-blog",
   "id": "openai-blog-148e026259fe",
@@ -216,6 +262,17 @@
   "precision": "dia",
   "proveedor": "anthropic",
   "titulo": "The API emits anthropic.messages.create spans for the requests in a Message Batch when it processes them.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-10",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-128115a3b719",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "You can now break down usage and cost by claude.ai project and project tag in the Usage and Cost Analytics API.",
   "url": "https://platform.claude.com/docs/en/release-notes/overview"
  },
  {
@@ -696,6 +753,17 @@
   "proveedor": "anthropic",
   "titulo": "Joint statement on transition to post-quantum cryptography",
   "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-01",
+  "fuente": "xai-api",
+  "id": "xai-api-fb7dfeddd936",
+  "origen": "api",
+  "precision": "mes",
+  "proveedor": "xai",
+  "titulo": "Ramp limits",
+  "url": "https://docs.x.ai/docs/release-notes"
  },
  {
   "etiquetas": [],

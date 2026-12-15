@@ -5,9 +5,41 @@
   <link rel="self" type="application/atom+xml" href="https://beg-lag.github.io/modelos-al-dia/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://beg-lag.github.io/modelos-al-dia/"/>
   <id>https://beg-lag.github.io/modelos-al-dia/feed.xml</id>
-  <updated>2026-12-11T12:00:00Z</updated>
+  <updated>2026-12-14T12:00:00Z</updated>
   <author><name>Benjamín Esponda García</name><uri>https://pivotek.mx</uri></author>
   <generator uri="https://github.com/BEG-lag/modelos-al-dia">modelos-al-dia</generator>
+  <entry>
+    <title>OpenAI: Meet Skydive</title>
+    <link rel="alternate" href="https://openai.com/index/meet-skydive"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/openai-blog-12e6359298e1</id>
+    <updated>2026-12-14T12:00:00Z</updated>
+    <category term="openai" label="OpenAI"/>
+    <summary>OpenAI, blog.</summary>
+  </entry>
+  <entry>
+    <title>Google: The biggest upgrade to Gemini Live yet</title>
+    <link rel="alternate" href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-blog-6ea5080a313f</id>
+    <updated>2026-12-14T12:00:00Z</updated>
+    <category term="google" label="Google"/>
+    <summary>Google, blog.</summary>
+  </entry>
+  <entry>
+    <title>Google: Meet the new Gemini agent, built to stay steps ahead</title>
+    <link rel="alternate" href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-blog-1060a003b308</id>
+    <updated>2026-12-14T12:00:00Z</updated>
+    <category term="google" label="Google"/>
+    <summary>Google, blog.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic: The Plugins API is out of beta and no longer requires the ce-plugins-2026-09-01 beta header.</title>
+    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-e8c589960f01</id>
+    <updated>2026-12-14T12:00:00Z</updated>
+    <category term="anthropic" label="Anthropic"/>
+    <summary>Anthropic, notas de la API.</summary>
+  </entry>
   <entry>
     <title>OpenAI: Introducing GPT‑6.3 Astra</title>
     <link rel="alternate" href="https://openai.com/index/introducing-gpt-6-3-astra"/>
@@ -148,6 +180,14 @@
     <title>Anthropic: The API emits anthropic.messages.create spans for the requests in a Message Batch when it processes them.</title>
     <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
     <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-1990f963b069</id>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <category term="anthropic" label="Anthropic"/>
+    <summary>Anthropic, notas de la API.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic: You can now break down usage and cost by claude.ai project and project tag in the Usage and Cost Analytics API.</title>
+    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-128115a3b719</id>
     <updated>2026-12-10T12:00:00Z</updated>
     <category term="anthropic" label="Anthropic"/>
     <summary>Anthropic, notas de la API.</summary>
@@ -487,6 +527,14 @@
     <updated>2026-12-02T12:00:00Z</updated>
     <category term="anthropic" label="Anthropic"/>
     <summary>Anthropic, blog.</summary>
+  </entry>
+  <entry>
+    <title>xAI: Ramp limits</title>
+    <link rel="alternate" href="https://docs.x.ai/docs/release-notes"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/xai-api-fb7dfeddd936</id>
+    <updated>2026-12-01T12:00:00Z</updated>
+    <category term="xai" label="xAI"/>
+    <summary>xAI, notas de la API.</summary>
   </entry>
   <entry>
     <title>Google: Ask Family Link makes managing parental controls easier</title>
@@ -1156,54 +1204,6 @@
     <title>Anthropic: Four changes from Claude Fable 5.1 can break code on these models.</title>
     <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
     <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-eb81d0c18e30</id>
-    <updated>2026-11-09T12:00:00Z</updated>
-    <category term="anthropic" label="Anthropic"/>
-    <summary>Anthropic, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic: Claude Fable 5.2 and Claude Mythos 5.2 enforce the prefix check for every account, whatever its age.</title>
-    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-ce32aa8d689f</id>
-    <updated>2026-11-09T12:00:00Z</updated>
-    <category term="anthropic" label="Anthropic"/>
-    <summary>Anthropic, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic: Both models require 30-day data retention, like Claude Fable 5.1 and Claude Mythos 5.1.</title>
-    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-bba2dca7eac3</id>
-    <updated>2026-11-09T12:00:00Z</updated>
-    <category term="anthropic" label="Anthropic"/>
-    <summary>Anthropic, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic: We’ve launched Claude Fable 5.2 (claude-fable-5-2), built for demanding reasoning and long-horizon agentic work.</title>
-    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-bab409d5cc1a</id>
-    <updated>2026-11-09T12:00:00Z</updated>
-    <category term="anthropic" label="Anthropic"/>
-    <summary>Anthropic, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic: Thinking blocks that Claude Fable 5.2 and Claude Mythos 5.2 produce work only in the account that produced them, or in an account linked to it.</title>
-    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-a3b7e092c27d</id>
-    <updated>2026-11-09T12:00:00Z</updated>
-    <category term="anthropic" label="Anthropic"/>
-    <summary>Anthropic, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic: Thinking blocks from both models work only in the account that produced them or in an account linked to it.</title>
-    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-7c6e8c41fac0</id>
-    <updated>2026-11-09T12:00:00Z</updated>
-    <category term="anthropic" label="Anthropic"/>
-    <summary>Anthropic, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic: Claude Fable 5.2 and Claude Mythos 5.2 support computer use through the computertoolset20260801 toolset.</title>
-    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-727df0011c08</id>
     <updated>2026-11-09T12:00:00Z</updated>
     <category term="anthropic" label="Anthropic"/>
     <summary>Anthropic, notas de la API.</summary>
