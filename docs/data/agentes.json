@@ -1,6 +1,16 @@
 {
  "claude-code": [
   {
+   "fecha": "2026-12-16",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
+   "version": "v2.1.350"
+  },
+  {
+   "fecha": "2026-12-16",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+   "version": "v2.1.349"
+  },
+  {
    "fecha": "2026-12-15",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
    "version": "v2.1.348"
@@ -117,6 +127,56 @@
   }
  ],
  "cline": [
+  {
+   "fecha": "2026-12-16",
+   "url": "https://github.com/cline/cline/releases/tag/v4.1.30",
+   "version": "v4.1.30"
+  },
+  {
+   "fecha": "2026-12-16",
+   "url": "https://github.com/cline/cline/releases/tag/v4.1.29",
+   "version": "v4.1.29"
+  },
+  {
+   "fecha": "2026-12-16",
+   "url": "https://github.com/cline/cline/releases/tag/sdk%2Fui%2Fv0.2.3",
+   "version": "sdk%2Fui%2Fv0.2.3"
+  },
+  {
+   "fecha": "2026-12-16",
+   "url": "https://github.com/cline/cline/releases/tag/sdk%2Fshared%2Fv0.2.3",
+   "version": "sdk%2Fshared%2Fv0.2.3"
+  },
+  {
+   "fecha": "2026-12-16",
+   "url": "https://github.com/cline/cline/releases/tag/sdk%2Fsdk%2Fv0.2.3",
+   "version": "sdk%2Fsdk%2Fv0.2.3"
+  },
+  {
+   "fecha": "2026-12-16",
+   "url": "https://github.com/cline/cline/releases/tag/sdk%2Fllms%2Fv0.2.3",
+   "version": "sdk%2Fllms%2Fv0.2.3"
+  },
+  {
+   "fecha": "2026-12-16",
+   "url": "https://github.com/cline/cline/releases/tag/sdk%2Fcore%2Fv0.2.3",
+   "version": "sdk%2Fcore%2Fv0.2.3"
+  },
+  {
+   "fecha": "2026-12-16",
+   "url": "https://github.com/cline/cline/releases/tag/sdk%2Fagents%2Fv0.2.3",
+   "version": "sdk%2Fagents%2Fv0.2.3"
+  },
+  {
+   "fecha": "2026-12-16",
+   "url": "https://github.com/cline/cline/releases/tag/desktop-v0.0.52",
+   "version": "desktop-v0.0.52"
+  },
+  {
+   "fecha": "2026-12-16",
+   "url": "https://github.com/cline/cline/releases/tag/cli-v3.0.77",
+   "version": "cli-v3.0.77"
+  },
   {
    "fecha": "2026-11-26",
    "url": "https://github.com/cline/cline/releases/tag/v4.1.28",

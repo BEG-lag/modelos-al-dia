@@ -9,9 +9,65 @@
   <author><name>Benjamín Esponda García</name><uri>https://pivotek.mx</uri></author>
   <generator uri="https://github.com/BEG-lag/modelos-al-dia">modelos-al-dia</generator>
   <entry>
+    <title>Google: Advancing frontier cyber defense with Gemini Titanium</title>
+    <link rel="alternate" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-blog-9a521672b424</id>
+    <updated>2026-12-16T12:00:00Z</updated>
+    <category term="google" label="Google"/>
+    <summary>Google, blog.</summary>
+  </entry>
+  <entry>
+    <title>Google: Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1</title>
+    <link rel="alternate" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-blog-134dbbb3583c</id>
+    <updated>2026-12-16T12:00:00Z</updated>
+    <category term="google" label="Google"/>
+    <summary>Google, blog.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic: Advancing the Model Hardware Standard with Arm</title>
+    <link rel="alternate" href="https://www.anthropic.com/news/model-hardware-standard-arm"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-blog-e8b6cd469944</id>
+    <updated>2026-12-16T12:00:00Z</updated>
+    <category term="anthropic" label="Anthropic"/>
+    <summary>Anthropic, blog.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic: OpenTelemetry export is out of beta, and the telemetry destinations API no longer requires the telemetry-destinations-2026-08-11 beta header.</title>
+    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-eeefbeb6c9ca</id>
+    <updated>2026-12-16T12:00:00Z</updated>
+    <category term="anthropic" label="Anthropic"/>
+    <summary>Anthropic, notas de la API.</summary>
+  </entry>
+  <entry>
     <title>Anthropic: API tracing now covers the advisor tool’s calls to its model.</title>
     <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
     <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-c702be00258a</id>
+    <updated>2026-12-16T12:00:00Z</updated>
+    <category term="anthropic" label="Anthropic"/>
+    <summary>Anthropic, notas de la API.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic: We’ve launched the Rust SDK in public beta.</title>
+    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-bcc87d51d194</id>
+    <updated>2026-12-16T12:00:00Z</updated>
+    <category term="anthropic" label="Anthropic"/>
+    <summary>Anthropic, notas de la API.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic: In the Compliance API Activity Feed, platformtelemetrydestinationcreated and platformtelemetrydestinationupdated activities now record only the scheme, host, and any port of each destination URL, such as…</title>
+    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-949568e9c0da</id>
+    <updated>2026-12-16T12:00:00Z</updated>
+    <category term="anthropic" label="Anthropic"/>
+    <summary>Anthropic, notas de la API.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic: You can now create an app for signing in with Claude in the Claude Console without requesting access.</title>
+    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-7e5842027f4f</id>
     <updated>2026-12-16T12:00:00Z</updated>
     <category term="anthropic" label="Anthropic"/>
     <summary>Anthropic, notas de la API.</summary>
@@ -23,6 +79,30 @@
     <updated>2026-12-16T12:00:00Z</updated>
     <category term="anthropic" label="Anthropic"/>
     <summary>Anthropic, notas de la API.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic: We’ve launched support for signing in with Claude in beta.</title>
+    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-00c34f59704a</id>
+    <updated>2026-12-16T12:00:00Z</updated>
+    <category term="anthropic" label="Anthropic"/>
+    <summary>Anthropic, notas de la API.</summary>
+  </entry>
+  <entry>
+    <title>OpenAI: Use an Admin API key to list the webhook event types available to your organization, create an endpoint, and send a test event.</title>
+    <link rel="alternate" href="https://developers.openai.com/api/docs/changelog"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/openai-api-1d6a55724377</id>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <category term="openai" label="OpenAI"/>
+    <summary>OpenAI, notas de la API.</summary>
+  </entry>
+  <entry>
+    <title>OpenAI: The self-serve fine-tuning API shut down.</title>
+    <link rel="alternate" href="https://developers.openai.com/api/docs/changelog"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/openai-api-124313704d0a</id>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <category term="openai" label="OpenAI"/>
+    <summary>OpenAI, notas de la API.</summary>
   </entry>
   <entry>
     <title>Google: Gemini Decision 2: A frontier decision model</title>
@@ -119,6 +199,14 @@
     <updated>2026-12-14T12:00:00Z</updated>
     <category term="openai" label="OpenAI"/>
     <summary>OpenAI, blog.</summary>
+  </entry>
+  <entry>
+    <title>OpenAI: In the Agents API public beta, you can set an outcome to have a separate evaluator check the agent’s work.</title>
+    <link rel="alternate" href="https://developers.openai.com/api/docs/changelog"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/openai-api-a275319e91c8</id>
+    <updated>2026-12-14T12:00:00Z</updated>
+    <category term="openai" label="OpenAI"/>
+    <summary>OpenAI, notas de la API.</summary>
   </entry>
   <entry>
     <title>Google: The biggest upgrade to Gemini Live yet</title>
@@ -1119,93 +1207,5 @@
     <updated>2026-11-16T12:00:00Z</updated>
     <category term="openai" label="OpenAI"/>
     <summary>OpenAI, blog.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI: Approved organizations can use the OpenAI CSAM Image Classifier at no cost to help prioritize images for human review.</title>
-    <link rel="alternate" href="https://developers.openai.com/api/docs/changelog"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/openai-api-758bccf9db31</id>
-    <updated>2026-11-16T12:00:00Z</updated>
-    <category term="openai" label="OpenAI"/>
-    <summary>OpenAI, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Google: Regional voices are rolling out in the Gemini app.</title>
-    <link rel="alternate" href="https://blog.google/innovation-and-ai/products/gemini-app/regional-voices/"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-blog-3da42be2a698</id>
-    <updated>2026-11-16T12:00:00Z</updated>
-    <category term="google" label="Google"/>
-    <summary>Google, blog.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic: We’ve added two event types to organization webhooks, which are in beta.</title>
-    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-c4d3b3577c0b</id>
-    <updated>2026-11-16T12:00:00Z</updated>
-    <category term="anthropic" label="Anthropic"/>
-    <summary>Anthropic, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic: Text generated by Claude Opus 4.6, Claude Opus 4.5, Claude Sonnet 4.5, and Claude Haiku 4.5 carries Anthropic’s text watermark on supported platforms.</title>
-    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-be7d629131af</id>
-    <updated>2026-11-16T12:00:00Z</updated>
-    <category term="anthropic" label="Anthropic"/>
-    <summary>Anthropic, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI: Introducing ChatGPT Wallet</title>
-    <link rel="alternate" href="https://openai.com/index/introducing-chatgpt-wallet"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/openai-blog-41ea7476fa70</id>
-    <updated>2026-11-13T12:00:00Z</updated>
-    <category term="openai" label="OpenAI"/>
-    <summary>OpenAI, blog.</summary>
-  </entry>
-  <entry>
-    <title>Google: Connect Google Wallet to Gemini for personal finance insights</title>
-    <link rel="alternate" href="https://blog.google/innovation-and-ai/products/gemini-app/google-wallet-gemini-app/"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-blog-4c7d36dff36a</id>
-    <updated>2026-11-13T12:00:00Z</updated>
-    <category term="google" label="Google"/>
-    <summary>Google, blog.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic: The Compliance API Activity Feed no longer records activities that belong to a member’s account for every member.</title>
-    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-14787367941c</id>
-    <updated>2026-11-13T12:00:00Z</updated>
-    <category term="anthropic" label="Anthropic"/>
-    <summary>Anthropic, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Google: Google Search gets a major upgrade with Gemini 4 Hydrogen</title>
-    <link rel="alternate" href="https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-blog-f494629fe368</id>
-    <updated>2026-11-12T12:00:00Z</updated>
-    <category term="google" label="Google"/>
-    <summary>Google, blog.</summary>
-  </entry>
-  <entry>
-    <title>Google: Get quick answers from Gemini on any website.</title>
-    <link rel="alternate" href="https://blog.google/innovation-and-ai/products/gemini-app/research-with-gemini-in-chrome/"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-blog-9f93447d8657</id>
-    <updated>2026-11-12T12:00:00Z</updated>
-    <category term="google" label="Google"/>
-    <summary>Google, blog.</summary>
-  </entry>
-  <entry>
-    <title>Google: Introducing Gemini 4 Hydrogen</title>
-    <link rel="alternate" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-blog-94dca35b6a11</id>
-    <updated>2026-11-12T12:00:00Z</updated>
-    <category term="google" label="Google"/>
-    <summary>Google, blog.</summary>
-  </entry>
-  <entry>
-    <title>Google: Gemini 4 Hydrogen: everyday coding and agentic workflows for developers</title>
-    <link rel="alternate" href="https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-hydrogen/"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-blog-743c664cf4a4</id>
-    <updated>2026-11-12T12:00:00Z</updated>
-    <category term="google" label="Google"/>
-    <summary>Google, blog.</summary>
   </entry>
 </feed>
