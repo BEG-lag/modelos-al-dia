@@ -5,9 +5,33 @@
   <link rel="self" type="application/atom+xml" href="https://beg-lag.github.io/modelos-al-dia/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://beg-lag.github.io/modelos-al-dia/"/>
   <id>https://beg-lag.github.io/modelos-al-dia/feed.xml</id>
-  <updated>2026-12-15T12:00:00Z</updated>
+  <updated>2026-12-16T12:00:00Z</updated>
   <author><name>Benjamín Esponda García</name><uri>https://pivotek.mx</uri></author>
   <generator uri="https://github.com/BEG-lag/modelos-al-dia">modelos-al-dia</generator>
+  <entry>
+    <title>Anthropic: API tracing now covers the advisor tool’s calls to its model.</title>
+    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-c702be00258a</id>
+    <updated>2026-12-16T12:00:00Z</updated>
+    <category term="anthropic" label="Anthropic"/>
+    <summary>Anthropic, notas de la API.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic: API tracing now covers compactions in Managed Agents sessions.</title>
+    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-2d258e21fda9</id>
+    <updated>2026-12-16T12:00:00Z</updated>
+    <category term="anthropic" label="Anthropic"/>
+    <summary>Anthropic, notas de la API.</summary>
+  </entry>
+  <entry>
+    <title>Google: Gemini Decision 2: A frontier decision model</title>
+    <link rel="alternate" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-blog-c16b01dfdaa2</id>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <category term="google" label="Google"/>
+    <summary>Google, blog.</summary>
+  </entry>
   <entry>
     <title>Google: How scientists really use AI, according to new data</title>
     <link rel="alternate" href="https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"/>
@@ -33,6 +57,14 @@
     <summary>Google, blog.</summary>
   </entry>
   <entry>
+    <title>Anthropic: Policy principles for embedding independent evaluators in frontier AI companies</title>
+    <link rel="alternate" href="https://www.anthropic.com/news/policy-principles-embedded-evaluators"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-blog-c878457012a3</id>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <category term="anthropic" label="Anthropic"/>
+    <summary>Anthropic, blog.</summary>
+  </entry>
+  <entry>
     <title>Anthropic: Disrupting a deceptive recruitment operation</title>
     <link rel="alternate" href="https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"/>
     <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-blog-595c1eab7a58</id>
@@ -41,9 +73,33 @@
     <summary>Anthropic, blog.</summary>
   </entry>
   <entry>
+    <title>Anthropic: API tracing is now available on Claude Models on Google Cloud (Anthropic managed).</title>
+    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-a5f2ce7e6380</id>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <category term="anthropic" label="Anthropic"/>
+    <summary>Anthropic, notas de la API.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic: API tracing now covers requests to the OpenAI-compatible endpoint, POST /v1/chat/completions, with an anthropic.chat.completions.create span.</title>
+    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-2cbe7caec90a</id>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <category term="anthropic" label="Anthropic"/>
+    <summary>Anthropic, notas de la API.</summary>
+  </entry>
+  <entry>
     <title>Anthropic: The latest Terraform provider release includes breaking changes: some arguments and attributes are now objects.</title>
     <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
     <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-26881f03b4f4</id>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <category term="anthropic" label="Anthropic"/>
+    <summary>Anthropic, notas de la API.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic: API tracing now covers the requests and notifications that the API sends to your MCP servers, such as initialize, tools/list, and tools/call.</title>
+    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-265e55cc5d4f</id>
     <updated>2026-12-15T12:00:00Z</updated>
     <category term="anthropic" label="Anthropic"/>
     <summary>Anthropic, notas de la API.</summary>
@@ -1149,62 +1205,6 @@
     <link rel="alternate" href="https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-hydrogen/"/>
     <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-blog-743c664cf4a4</id>
     <updated>2026-11-12T12:00:00Z</updated>
-    <category term="google" label="Google"/>
-    <summary>Google, blog.</summary>
-  </entry>
-  <entry>
-    <title>Google: Gemini 4 Hydrogen (gemini-4-hydrogen) generally available (GA)</title>
-    <link rel="alternate" href="https://ai.google.dev/gemini-api/docs/changelog#11-12-2026"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-api-0d057b512240</id>
-    <updated>2026-11-12T12:00:00Z</updated>
-    <category term="google" label="Google"/>
-    <summary>Google, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic: We’ve launched self-hosted Claude Managed Agents.</title>
-    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-e1ed49ddc217</id>
-    <updated>2026-11-12T12:00:00Z</updated>
-    <category term="anthropic" label="Anthropic"/>
-    <summary>Anthropic, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Google: Talk it through with Gemini, now on Apple CarPlay</title>
-    <link rel="alternate" href="https://blog.google/innovation-and-ai/products/gemini-app/gemini-on-apple-carplay/"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-blog-f4f6a9de046c</id>
-    <updated>2026-11-11T12:00:00Z</updated>
-    <category term="google" label="Google"/>
-    <summary>Google, blog.</summary>
-  </entry>
-  <entry>
-    <title>Google: Gemini Decision 1 and the Decisions API</title>
-    <link rel="alternate" href="https://ai.google.dev/gemini-api/docs/changelog#11-11-2026"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-api-5b8cd101d1ac</id>
-    <updated>2026-11-11T12:00:00Z</updated>
-    <category term="google" label="Google"/>
-    <summary>Google, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI: Introducing Businesses in ChatGPT</title>
-    <link rel="alternate" href="https://openai.com/index/introducing-businesses-chatgpt"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/openai-blog-23ce93daf107</id>
-    <updated>2026-11-10T12:00:00Z</updated>
-    <category term="openai" label="OpenAI"/>
-    <summary>OpenAI, blog.</summary>
-  </entry>
-  <entry>
-    <title>Google: Gemini Intelligence: New features, on more devices</title>
-    <link rel="alternate" href="https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-blog-f06428fe8c6d</id>
-    <updated>2026-11-10T12:00:00Z</updated>
-    <category term="google" label="Google"/>
-    <summary>Google, blog.</summary>
-  </entry>
-  <entry>
-    <title>Google: Introducing the Multimodal Knowledge Agent benchmark</title>
-    <link rel="alternate" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/multimodal-knowledge-agent-benchmark/"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-blog-ea74ac8e35a3</id>
-    <updated>2026-11-10T12:00:00Z</updated>
     <category term="google" label="Google"/>
     <summary>Google, blog.</summary>
   </entry>

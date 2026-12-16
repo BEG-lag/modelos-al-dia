@@ -1,6 +1,39 @@
 [
  {
   "etiquetas": [],
+  "fecha": "2026-12-16",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-c702be00258a",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "API tracing now covers the advisor tool’s calls to its model.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-16",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-2d258e21fda9",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "API tracing now covers compactions in Managed Agents sessions.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-15",
+  "fuente": "google-blog",
+  "id": "google-blog-c16b01dfdaa2",
+  "origen": "blog",
+  "precision": "dia",
+  "proveedor": "google",
+  "titulo": "Gemini Decision 2: A frontier decision model",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+ },
+ {
+  "etiquetas": [],
   "fecha": "2026-12-15",
   "fuente": "google-blog",
   "id": "google-blog-aca0d03199ae",
@@ -36,6 +69,17 @@
   "etiquetas": [],
   "fecha": "2026-12-15",
   "fuente": "anthropic-blog",
+  "id": "anthropic-blog-c878457012a3",
+  "origen": "blog",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "Policy principles for embedding independent evaluators in frontier AI companies",
+  "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-15",
+  "fuente": "anthropic-blog",
   "id": "anthropic-blog-595c1eab7a58",
   "origen": "blog",
   "precision": "dia",
@@ -47,11 +91,44 @@
   "etiquetas": [],
   "fecha": "2026-12-15",
   "fuente": "anthropic-api",
+  "id": "anthropic-api-a5f2ce7e6380",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "API tracing is now available on Claude Models on Google Cloud (Anthropic managed).",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-15",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-2cbe7caec90a",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "API tracing now covers requests to the OpenAI-compatible endpoint, POST /v1/chat/completions, with an anthropic.chat.completions.create span.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-15",
+  "fuente": "anthropic-api",
   "id": "anthropic-api-26881f03b4f4",
   "origen": "api",
   "precision": "dia",
   "proveedor": "anthropic",
   "titulo": "The latest Terraform provider release includes breaking changes: some arguments and attributes are now objects.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-15",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-265e55cc5d4f",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "API tracing now covers the requests and notifications that the API sends to your MCP servers, such as initialize, tools/list, and tools/call.",
   "url": "https://platform.claude.com/docs/en/release-notes/overview"
  },
  {

@@ -1,5 +1,14 @@
 [
  {
+  "antes": null,
+  "despues": "Lyria 4",
+  "fecha": "2026-12-16",
+  "id": "lyria-4",
+  "nombre": "Lyria 4",
+  "proveedor": "google",
+  "tipo": "nuevo"
+ },
+ {
   "antes": "GPT-5 Pro",
   "despues": null,
   "fecha": "2026-12-12",

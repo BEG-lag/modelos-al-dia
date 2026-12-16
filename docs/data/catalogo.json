@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12",
+ "actualizado": "2026-12-16",
  "modelos": [
   {
    "alias": [],
@@ -555,6 +555,35 @@
    ],
    "salida_max": 32000,
    "tipo": "texto"
+  },
+  {
+   "alias": [],
+   "conocimiento": null,
+   "contexto": 1048576,
+   "entrada": [
+    "audio",
+    "text"
+   ],
+   "estado": "vigente",
+   "familia": "",
+   "fuente": "openrouter",
+   "herramientas": false,
+   "id": "lyria-4",
+   "lanzamiento": "2026-12-15",
+   "nombre": "Lyria 4",
+   "openrouter": "google/lyria-4",
+   "pesos_abiertos": false,
+   "precio_cache": null,
+   "precio_entrada": 0.0,
+   "precio_salida": 0.0,
+   "proveedor": "google",
+   "razonamiento": false,
+   "salida": [
+    "audio",
+    "text"
+   ],
+   "salida_max": 65536,
+   "tipo": "audio"
   },
   {
    "alias": [],
