@@ -49,6 +49,14 @@
     <summary>Anthropic, notas de la API.</summary>
   </entry>
   <entry>
+    <title>Anthropic: The Usage and Cost Analytics API can now break down usage and cost by tag, such as a cost code, across projects and the chats and sessions outside them.</title>
+    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-c1b60c9dfa93</id>
+    <updated>2026-12-16T12:00:00Z</updated>
+    <category term="anthropic" label="Anthropic"/>
+    <summary>Anthropic, notas de la API.</summary>
+  </entry>
+  <entry>
     <title>Anthropic: We’ve launched the Rust SDK in public beta.</title>
     <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
     <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-bcc87d51d194</id>
@@ -657,6 +665,14 @@
     <summary>Anthropic, notas de la API.</summary>
   </entry>
   <entry>
+    <title>Anthropic: The Claude Tag API can now read and replace the GitHub repositories and the plugins in an Access bundle.</title>
+    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-d2b7f0036780</id>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <category term="anthropic" label="Anthropic"/>
+    <summary>Anthropic, notas de la API.</summary>
+  </entry>
+  <entry>
     <title>Anthropic: We’ve launched the Terraform provider in beta, so you can manage Claude Platform resources as code.</title>
     <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
     <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-1bc4ba951611</id>
@@ -1191,21 +1207,5 @@
     <updated>2026-11-17T12:00:00Z</updated>
     <category term="anthropic" label="Anthropic"/>
     <summary>Anthropic, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI: More ways to move care forward with ChatGPT for Healthcare</title>
-    <link rel="alternate" href="https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/openai-blog-55e5002f7d05</id>
-    <updated>2026-11-16T12:00:00Z</updated>
-    <category term="openai" label="OpenAI"/>
-    <summary>OpenAI, blog.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI: Advancing computer-use agents for healthcare teams</title>
-    <link rel="alternate" href="https://openai.com/index/advancing-computer-use-for-healthcare-teams"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/openai-blog-35dacac86111</id>
-    <updated>2026-11-16T12:00:00Z</updated>
-    <category term="openai" label="OpenAI"/>
-    <summary>OpenAI, blog.</summary>
   </entry>
 </feed>

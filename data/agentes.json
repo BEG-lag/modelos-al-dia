@@ -2,6 +2,11 @@
  "claude-code": [
   {
    "fecha": "2026-12-16",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
+   "version": "v2.1.351"
+  },
+  {
+   "fecha": "2026-12-16",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
    "version": "v2.1.350"
   },
@@ -379,6 +384,11 @@
  ],
  "grok-build": [],
  "opencode": [
+  {
+   "fecha": "2026-12-17",
+   "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.0",
+   "version": "v2.6.0"
+  },
   {
    "fecha": "2026-12-11",
    "url": "https://github.com/anomalyco/opencode/releases/tag/process-daemon-v0.6.1",

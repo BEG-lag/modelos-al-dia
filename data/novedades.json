@@ -58,6 +58,17 @@
   "etiquetas": [],
   "fecha": "2026-12-16",
   "fuente": "anthropic-api",
+  "id": "anthropic-api-c1b60c9dfa93",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "The Usage and Cost Analytics API can now break down usage and cost by tag, such as a cost code, across projects and the chats and sessions outside them.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-16",
+  "fuente": "anthropic-api",
   "id": "anthropic-api-bcc87d51d194",
   "origen": "api",
   "precision": "dia",
@@ -922,6 +933,17 @@
   "precision": "dia",
   "proveedor": "anthropic",
   "titulo": "The Compliance API’s remote session list can now return only the sessions with activity since a given time: use orderby=updatedat with updatedat.gte or updatedat.gt.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-03",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-d2b7f0036780",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "The Claude Tag API can now read and replace the GitHub repositories and the plugins in an Access bundle.",
   "url": "https://platform.claude.com/docs/en/release-notes/overview"
  },
  {
