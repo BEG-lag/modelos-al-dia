@@ -1,6 +1,28 @@
 [
  {
   "etiquetas": [],
+  "fecha": "2026-12-17",
+  "fuente": "google-blog",
+  "id": "google-blog-996037fc8c12",
+  "origen": "blog",
+  "precision": "dia",
+  "proveedor": "google",
+  "titulo": "A new fund to help scientists validate AI-generated ideas",
+  "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-17",
+  "fuente": "google-blog",
+  "id": "google-blog-200f3a83be24",
+  "origen": "blog",
+  "precision": "dia",
+  "proveedor": "google",
+  "titulo": "What artists taught us about creative tools in 2026",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
+ },
+ {
+  "etiquetas": [],
   "fecha": "2026-12-16",
   "fuente": "google-blog",
   "id": "google-blog-9a521672b424",

@@ -386,6 +386,16 @@
  "opencode": [
   {
    "fecha": "2026-12-17",
+   "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.2",
+   "version": "v2.6.2"
+  },
+  {
+   "fecha": "2026-12-17",
+   "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.1",
+   "version": "v2.6.1"
+  },
+  {
+   "fecha": "2026-12-17",
    "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.0",
    "version": "v2.6.0"
   },
