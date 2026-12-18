@@ -1,6 +1,69 @@
 [
  {
   "antes": null,
+  "despues": "Gemini Helium",
+  "fecha": "2026-12-18",
+  "id": "gemini-helium",
+  "nombre": "Gemini Helium",
+  "proveedor": "google",
+  "tipo": "nuevo"
+ },
+ {
+  "antes": "obsoleto",
+  "despues": "vigente",
+  "fecha": "2026-12-18",
+  "id": "gemini-2.5-flash-image",
+  "nombre": "Nano Banana",
+  "proveedor": "google",
+  "tipo": "estado"
+ },
+ {
+  "antes": "obsoleto",
+  "despues": "vigente",
+  "fecha": "2026-12-18",
+  "id": "gemini-2.5-flash-preview-tts",
+  "nombre": "Gemini 2.5 Flash Preview TTS",
+  "proveedor": "google",
+  "tipo": "estado"
+ },
+ {
+  "antes": "obsoleto",
+  "despues": "vigente",
+  "fecha": "2026-12-18",
+  "id": "gemini-2.5-pro-preview-tts",
+  "nombre": "Gemini 2.5 Pro Preview TTS",
+  "proveedor": "google",
+  "tipo": "estado"
+ },
+ {
+  "antes": "obsoleto",
+  "despues": "vigente",
+  "fecha": "2026-12-18",
+  "id": "gemini-3.1-flash-lite",
+  "nombre": "Gemini 3.1 Flash Lite",
+  "proveedor": "google",
+  "tipo": "estado"
+ },
+ {
+  "antes": "obsoleto",
+  "despues": "vigente",
+  "fecha": "2026-12-18",
+  "id": "gemini-3.1-flash-tts-preview",
+  "nombre": "Gemini 3.1 Flash TTS Preview",
+  "proveedor": "google",
+  "tipo": "estado"
+ },
+ {
+  "antes": "obsoleto",
+  "despues": "vigente",
+  "fecha": "2026-12-18",
+  "id": "gemini-embedding-001",
+  "nombre": "Gemini Embedding 001",
+  "proveedor": "google",
+  "tipo": "estado"
+ },
+ {
+  "antes": null,
   "despues": "Lyria 4",
   "fecha": "2026-12-16",
   "id": "lyria-4",

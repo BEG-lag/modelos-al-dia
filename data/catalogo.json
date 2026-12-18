@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16",
+ "actualizado": "2026-12-18",
  "modelos": [
   {
    "alias": [],
@@ -562,6 +562,37 @@
    "contexto": 1048576,
    "entrada": [
     "audio",
+    "image",
+    "pdf",
+    "text",
+    "video"
+   ],
+   "estado": "vigente",
+   "familia": "gemini",
+   "fuente": "models.dev",
+   "herramientas": true,
+   "id": "gemini-helium",
+   "lanzamiento": "2026-12-18",
+   "nombre": "Gemini Helium",
+   "openrouter": "google/gemini-helium",
+   "pesos_abiertos": false,
+   "precio_cache": 0.075,
+   "precio_entrada": 1.5,
+   "precio_salida": 7.5,
+   "proveedor": "google",
+   "razonamiento": true,
+   "salida": [
+    "text"
+   ],
+   "salida_max": 65536,
+   "tipo": "texto"
+  },
+  {
+   "alias": [],
+   "conocimiento": null,
+   "contexto": 1048576,
+   "entrada": [
+    "audio",
     "text"
    ],
    "estado": "vigente",
@@ -1112,7 +1143,7 @@
     "text",
     "video"
    ],
-   "estado": "obsoleto",
+   "estado": "vigente",
    "familia": "gemini-flash-lite",
    "fuente": "models.dev",
    "herramientas": true,
@@ -1234,7 +1265,7 @@
    "entrada": [
     "text"
    ],
-   "estado": "obsoleto",
+   "estado": "vigente",
    "familia": "gemini-tts-flash",
    "fuente": "models.dev",
    "herramientas": false,
@@ -1589,7 +1620,7 @@
     "image",
     "text"
    ],
-   "estado": "obsoleto",
+   "estado": "vigente",
    "familia": "nano-banana",
    "fuente": "models.dev",
    "herramientas": false,
@@ -1648,7 +1679,7 @@
    "entrada": [
     "text"
    ],
-   "estado": "obsoleto",
+   "estado": "vigente",
    "familia": "gemini-embedding",
    "fuente": "models.dev",
    "herramientas": false,
@@ -1767,7 +1798,7 @@
    "entrada": [
     "text"
    ],
-   "estado": "obsoleto",
+   "estado": "vigente",
    "familia": "gemini-tts-flash",
    "fuente": "models.dev",
    "herramientas": false,
@@ -1794,7 +1825,7 @@
    "entrada": [
     "text"
    ],
-   "estado": "obsoleto",
+   "estado": "vigente",
    "familia": "gemini-tts-pro",
    "fuente": "models.dev",
    "herramientas": false,

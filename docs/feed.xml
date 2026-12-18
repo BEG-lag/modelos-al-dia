@@ -5,9 +5,49 @@
   <link rel="self" type="application/atom+xml" href="https://beg-lag.github.io/modelos-al-dia/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://beg-lag.github.io/modelos-al-dia/"/>
   <id>https://beg-lag.github.io/modelos-al-dia/feed.xml</id>
-  <updated>2026-12-17T12:00:00Z</updated>
+  <updated>2026-12-18T12:00:00Z</updated>
   <author><name>Benjamín Esponda García</name><uri>https://pivotek.mx</uri></author>
   <generator uri="https://github.com/BEG-lag/modelos-al-dia">modelos-al-dia</generator>
+  <entry>
+    <title>OpenAI: Market beyond your means</title>
+    <link rel="alternate" href="https://openai.com/index/market-beyond-your-means"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/openai-blog-eb4f94bfe5f4</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <category term="openai" label="OpenAI"/>
+    <summary>OpenAI, blog.</summary>
+  </entry>
+  <entry>
+    <title>OpenAI: Introducing GPT-Live-1.2 with full-duplex video</title>
+    <link rel="alternate" href="https://openai.com/index/introducing-gpt-live-1-2"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/openai-blog-336e7615173c</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <category term="openai" label="OpenAI"/>
+    <summary>OpenAI, blog.</summary>
+  </entry>
+  <entry>
+    <title>OpenAI: GPT-Live-1.2 accepts live video input during a voice conversation.</title>
+    <link rel="alternate" href="https://developers.openai.com/api/docs/changelog"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/openai-api-d4df058765da</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <category term="openai" label="OpenAI"/>
+    <summary>OpenAI, notas de la API.</summary>
+  </entry>
+  <entry>
+    <title>Google: Introducing Gemini Helium</title>
+    <link rel="alternate" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-blog-6f40384ba39b</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <category term="google" label="Google"/>
+    <summary>Google, blog.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic: The TLS certificates for the Claude API, Claude Console, and claude.ai are changing to P-384 keys.</title>
+    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-6bd426978cc5</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <category term="anthropic" label="Anthropic"/>
+    <summary>Anthropic, notas de la API.</summary>
+  </entry>
   <entry>
     <title>Google: A new fund to help scientists validate AI-generated ideas</title>
     <link rel="alternate" href="https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/"/>
@@ -1167,45 +1207,5 @@
     <updated>2026-11-18T12:00:00Z</updated>
     <category term="google" label="Google"/>
     <summary>Google, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic: Anthropic prices initial public offering</title>
-    <link rel="alternate" href="https://www.anthropic.com/news/anthropic-prices-initial-public-offering"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-blog-6c30aa9401f6</id>
-    <updated>2026-11-18T12:00:00Z</updated>
-    <category term="anthropic" label="Anthropic"/>
-    <summary>Anthropic, blog.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI: Introducing GPT-6.2 Astra and Sol</title>
-    <link rel="alternate" href="https://openai.com/index/introducing-gpt-6-2-astra-sol"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/openai-blog-67a0553f2077</id>
-    <updated>2026-11-17T12:00:00Z</updated>
-    <category term="openai" label="OpenAI"/>
-    <summary>OpenAI, blog.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI: Introducing ChatGPT for Sales</title>
-    <link rel="alternate" href="https://openai.com/index/introducing-chatgpt-for-sales"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/openai-blog-53b6cbad59c6</id>
-    <updated>2026-11-17T12:00:00Z</updated>
-    <category term="openai" label="OpenAI"/>
-    <summary>OpenAI, blog.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI: Use GPT-6.2 Astra for demanding reasoning and coding tasks, or GPT-6.2 Sol for everyday coding and agent workflows.</title>
-    <link rel="alternate" href="https://developers.openai.com/api/docs/changelog"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/openai-api-9f7535f58483</id>
-    <updated>2026-11-17T12:00:00Z</updated>
-    <category term="openai" label="OpenAI"/>
-    <summary>OpenAI, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI: Choose a two-hour or eight-hour background completion window in the Responses API public beta.</title>
-    <link rel="alternate" href="https://developers.openai.com/api/docs/changelog"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/openai-api-5194fbd5d686</id>
-    <updated>2026-11-17T12:00:00Z</updated>
-    <category term="openai" label="OpenAI"/>
-    <summary>OpenAI, notas de la API.</summary>
   </entry>
 </feed>

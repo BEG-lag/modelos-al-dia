@@ -1,5 +1,66 @@
 [
  {
+  "etiquetas": [
+   "Product"
+  ],
+  "fecha": "2026-12-18",
+  "fuente": "openai-blog",
+  "id": "openai-blog-eb4f94bfe5f4",
+  "origen": "blog",
+  "precision": "dia",
+  "proveedor": "openai",
+  "titulo": "Market beyond your means",
+  "url": "https://openai.com/index/market-beyond-your-means"
+ },
+ {
+  "etiquetas": [
+   "Release"
+  ],
+  "fecha": "2026-12-18",
+  "fuente": "openai-blog",
+  "id": "openai-blog-336e7615173c",
+  "origen": "blog",
+  "precision": "dia",
+  "proveedor": "openai",
+  "titulo": "Introducing GPT-Live-1.2 with full-duplex video",
+  "url": "https://openai.com/index/introducing-gpt-live-1-2"
+ },
+ {
+  "etiquetas": [
+   "gpt-live-1.2"
+  ],
+  "fecha": "2026-12-18",
+  "fuente": "openai-api",
+  "id": "openai-api-d4df058765da",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "openai",
+  "titulo": "GPT-Live-1.2 accepts live video input during a voice conversation.",
+  "url": "https://developers.openai.com/api/docs/changelog"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-18",
+  "fuente": "google-blog",
+  "id": "google-blog-6f40384ba39b",
+  "origen": "blog",
+  "precision": "dia",
+  "proveedor": "google",
+  "titulo": "Introducing Gemini Helium",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-18",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-6bd426978cc5",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "The TLS certificates for the Claude API, Claude Console, and claude.ai are changing to P-384 keys.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
   "etiquetas": [],
   "fecha": "2026-12-17",
   "fuente": "google-blog",
