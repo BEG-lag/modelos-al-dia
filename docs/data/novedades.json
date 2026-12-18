@@ -23,6 +23,17 @@
  },
  {
   "etiquetas": [],
+  "fecha": "2026-12-17",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-a8d5094306fe",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "Approved companies can now offer Enterprise Frontier Safeguards (EFS) to their own eligible customers.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [],
   "fecha": "2026-12-16",
   "fuente": "google-blog",
   "id": "google-blog-9a521672b424",
@@ -1296,6 +1307,17 @@
   "proveedor": "google",
   "titulo": "See what 5 builders are making with Gemini 4 Neon",
   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-neon-builders/"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-11-24",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-d34ca7cebd20",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "We’ve added the data controls API, in beta.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
  },
  {
   "etiquetas": [],

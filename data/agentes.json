@@ -1,6 +1,11 @@
 {
  "claude-code": [
   {
+   "fecha": "2026-12-17",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+   "version": "v2.1.352"
+  },
+  {
    "fecha": "2026-12-16",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
    "version": "v2.1.351"
@@ -275,6 +280,11 @@
  ],
  "codex": [
   {
+   "fecha": "2026-12-17",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+   "version": "rust-v0.179.0"
+  },
+  {
    "fecha": "2026-12-15",
    "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
    "version": "rust-v0.178.0"
@@ -337,6 +347,11 @@
  ],
  "gemini-cli": [
   {
+   "fecha": "2026-12-17",
+   "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1",
+   "version": "v0.74.1"
+  },
+  {
    "fecha": "2026-12-15",
    "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0",
    "version": "v0.74.0"
@@ -384,6 +399,11 @@
  ],
  "grok-build": [],
  "opencode": [
+  {
+   "fecha": "2026-12-17",
+   "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.3",
+   "version": "v2.6.3"
+  },
   {
    "fecha": "2026-12-17",
    "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.2",

@@ -25,6 +25,14 @@
     <summary>Google, blog.</summary>
   </entry>
   <entry>
+    <title>Anthropic: Approved companies can now offer Enterprise Frontier Safeguards (EFS) to their own eligible customers.</title>
+    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-a8d5094306fe</id>
+    <updated>2026-12-17T12:00:00Z</updated>
+    <category term="anthropic" label="Anthropic"/>
+    <summary>Anthropic, notas de la API.</summary>
+  </entry>
+  <entry>
     <title>Google: Advancing frontier cyber defense with Gemini Titanium</title>
     <link rel="alternate" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"/>
     <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-blog-9a521672b424</id>
@@ -905,6 +913,14 @@
     <summary>Google, blog.</summary>
   </entry>
   <entry>
+    <title>Anthropic: We’ve added the data controls API, in beta.</title>
+    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-d34ca7cebd20</id>
+    <updated>2026-11-24T12:00:00Z</updated>
+    <category term="anthropic" label="Anthropic"/>
+    <summary>Anthropic, notas de la API.</summary>
+  </entry>
+  <entry>
     <title>Google: Here are 4 things you didn’t know you could do with Gemini Canvas.</title>
     <link rel="alternate" href="https://blog.google/innovation-and-ai/products/gemini-app/gemini-canvas-tasks/"/>
     <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-blog-b36cb14e1c60</id>
@@ -1191,21 +1207,5 @@
     <updated>2026-11-17T12:00:00Z</updated>
     <category term="openai" label="OpenAI"/>
     <summary>OpenAI, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Google: Put Gemini to work for you</title>
-    <link rel="alternate" href="https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-blog-496ac5811bef</id>
-    <updated>2026-11-17T12:00:00Z</updated>
-    <category term="google" label="Google"/>
-    <summary>Google, blog.</summary>
-  </entry>
-  <entry>
-    <title>Google: See what 5 builders are making with Gemini 4 Carbon</title>
-    <link rel="alternate" href="https://blog.google/products-and-platforms/products/gemini/gemini-4-carbon-builders/"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-blog-2f6e5d81b3b1</id>
-    <updated>2026-11-17T12:00:00Z</updated>
-    <category term="google" label="Google"/>
-    <summary>Google, blog.</summary>
   </entry>
 </feed>
