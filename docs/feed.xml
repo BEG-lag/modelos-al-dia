@@ -41,6 +41,30 @@
     <summary>Google, blog.</summary>
   </entry>
   <entry>
+    <title>Anthropic: Expanding our safeguards on AI research</title>
+    <link rel="alternate" href="https://www.anthropic.com/news/expanding-safeguards-ai-research"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-blog-8f1e4c45ffcd</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <category term="anthropic" label="Anthropic"/>
+    <summary>Anthropic, blog.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic: Git-synced updates to organization-owned plugins can now wait for their content scan while members keep the version they have.</title>
+    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-adadb26e9bf7</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <category term="anthropic" label="Anthropic"/>
+    <summary>Anthropic, notas de la API.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic: We’ve launched images from MCP tools in beta for the MCP connector.</title>
+    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-ac8f07d23e28</id>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <category term="anthropic" label="Anthropic"/>
+    <summary>Anthropic, notas de la API.</summary>
+  </entry>
+  <entry>
     <title>Anthropic: The TLS certificates for the Claude API, Claude Console, and claude.ai are changing to P-384 keys.</title>
     <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
     <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-6bd426978cc5</id>
@@ -1183,29 +1207,5 @@
     <updated>2026-11-18T12:00:00Z</updated>
     <category term="google" label="Google"/>
     <summary>Google, blog.</summary>
-  </entry>
-  <entry>
-    <title>Google: The Gemini app is now available on lower-memory Android devices.</title>
-    <link rel="alternate" href="https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-blog-1337d889910b</id>
-    <updated>2026-11-18T12:00:00Z</updated>
-    <category term="google" label="Google"/>
-    <summary>Google, blog.</summary>
-  </entry>
-  <entry>
-    <title>Google: Gemini 4 Neon (gemini-4-neon) generally available (GA)</title>
-    <link rel="alternate" href="https://ai.google.dev/gemini-api/docs/changelog#11-18-2026"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-api-47f7bde8bdcd</id>
-    <updated>2026-11-18T12:00:00Z</updated>
-    <category term="google" label="Google"/>
-    <summary>Google, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Google: Multimodal file processing and slicing</title>
-    <link rel="alternate" href="https://ai.google.dev/gemini-api/docs/changelog#11-18-2026"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/google-api-268721334ff5</id>
-    <updated>2026-11-18T12:00:00Z</updated>
-    <category term="google" label="Google"/>
-    <summary>Google, notas de la API.</summary>
   </entry>
 </feed>

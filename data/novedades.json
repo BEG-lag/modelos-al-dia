@@ -52,6 +52,39 @@
  {
   "etiquetas": [],
   "fecha": "2026-12-18",
+  "fuente": "anthropic-blog",
+  "id": "anthropic-blog-8f1e4c45ffcd",
+  "origen": "blog",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "Expanding our safeguards on AI research",
+  "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-18",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-adadb26e9bf7",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "Git-synced updates to organization-owned plugins can now wait for their content scan while members keep the version they have.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-18",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-ac8f07d23e28",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "We’ve launched images from MCP tools in beta for the MCP connector.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-18",
   "fuente": "anthropic-api",
   "id": "anthropic-api-6bd426978cc5",
   "origen": "api",
