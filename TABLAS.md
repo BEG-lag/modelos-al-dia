@@ -1,7 +1,7 @@
 <!-- Archivo generado por `modelos-al-dia build`. No se edita a mano. -->
 # Tablas comparativas
 
-Datos al **18 de diciembre de 2026**. Versión interactiva: <https://beg-lag.github.io/modelos-al-dia/>.
+Datos al **19 de diciembre de 2026**. Versión interactiva: <https://beg-lag.github.io/modelos-al-dia/>.
 Precios de API en USD por millón de tokens (entrada/salida). Cada dato liga a su fuente.
 Etiquetas: [ESTIMADO], [SUPUESTO] y [BRECHA DE DATO] marcan lo que no está confirmado.
 
@@ -11,7 +11,7 @@ Etiquetas: [ESTIMADO], [SUPUESTO] y [BRECHA DE DATO] marcan lo que no está conf
 |---|---|---|---|---|
 | **ChatGPT** (OpenAI Group PBC) | [**GPT-6.2 Astra**](https://developers.openai.com/api/docs/models/gpt-6.2-astra)<br>1.05M ctx · $8.00/$40.00 | Gratis; de $8 a $500/mes | 57 | 23 nov 2026 |
 | **Claude** (Anthropic PBC) | [**Claude Fable 5.2**](https://platform.claude.com/docs/en/about-claude/models/overview)<br>1M ctx · $8.00/$40.00 | Gratis; de $20 a $200/mes | 18 | 23 nov 2026 |
-| **Gemini** (Google (Google DeepMind)) | [**Gemini 4 Carbon**](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/)<br>1.05M ctx · $2.00/$10.00 | Gratis; de $4.99 a $199.99/mes | 41 | 23 nov 2026 |
+| **Gemini** (Google (Google DeepMind)) | [**Gemini 4 Carbon**](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/)<br>1.05M ctx · $2.00/$10.00 | Gratis; de $4.99 a $199.99/mes | 40 | 23 nov 2026 |
 | **Grok** (SpaceXSI (SpaceX Super Intelligence LLC, antes xAI)) | [**Grok 4.7** [SUPUESTO]](https://docs.x.ai/docs/models/grok-4.7)<br>500K ctx · $2.00/$6.00 | Gratis; de $8 a $300/mes | 13 | 23 nov 2026 |
 
 ## 2. Comparativa por categoría
@@ -171,9 +171,9 @@ Etiquetas: [ESTIMADO], [SUPUESTO] y [BRECHA DE DATO] marcan lo que no está conf
 | `gemini-4-neon` | 18 nov 2026 | 1.05M | 66K | $3.00 | $15.00 | audio, imagen, PDF, texto, video |
 | `gemini-4-hydrogen` | 12 nov 2026 | 1.05M | 66K | $1.50 | $7.50 | audio, imagen, PDF, texto, video |
 | `gemini-4-carbon` | 10 nov 2026 | 1.05M | 33K | $4.00 | $20.00 | audio, imagen, PDF, texto, video |
-| `gemini-3.8-flash` | 2 sep 2026 | 1.05M | 66K | $0.75 | $3.75 | audio, imagen, PDF, texto, video |
+| `gemini-3.8-flash` | 2 sep 2026 | 1.05M | 66K | $1.50 | $7.50 | audio, imagen, PDF, texto, video |
 | `gemini-3.5-flash-lite` | 21 jul 2026 | 1.05M | 66K | $0.30 | $2.50 | audio, imagen, PDF, texto, video |
-| `gemini-3.6-flash` | 21 jul 2026 | 1.05M | 66K | $0.75 | $3.75 | audio, imagen, PDF, texto, video |
+| `gemini-3.6-flash` | 21 jul 2026 | 1.05M | 66K | $1.50 | $7.50 | audio, imagen, PDF, texto, video |
 | `gemini-3.1-flash-lite` | 7 may 2026 | 1.05M | 66K | $0.25 | $1.50 | audio, imagen, PDF, texto, video |
 | `gemma-4-26b-a4b-it` | 2 abr 2026 | 262K | 33K | gratis | gratis | imagen, texto |
 | `gemma-4-31b-it` | 2 abr 2026 | 262K | 33K | gratis | gratis | imagen, texto |
@@ -351,9 +351,3 @@ Fuente: [models.dev](https://models.dev) y [OpenRouter](https://openrouter.ai/mo
 | 19 nov 2026 | Google | Blog | [ICYMI: Transfer your history from other AI apps into Gemini.](https://blog.google/innovation-and-ai/products/gemini-app/switch-ai-assistants-transfer-history/) |
 | 19 nov 2026 | Google | API | [Genie 4 (genie-4) generally available (GA)](https://ai.google.dev/gemini-api/docs/changelog#11-19-2026) |
 | 19 nov 2026 | Google | API | [Tool retrieval (Preview)](https://ai.google.dev/gemini-api/docs/changelog#11-19-2026) |
-| 18 nov 2026 | Google | Blog | [Genie 4 is now available](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/) |
-| 18 nov 2026 | Google | Blog | [Introducing Gemini 4 Neon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/) |
-| 18 nov 2026 | Google | Blog | [The Gemini app is now available on lower-memory Android devices.](https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/) |
-| 18 nov 2026 | Google | API | [Gemini 4 Neon (gemini-4-neon) generally available (GA)](https://ai.google.dev/gemini-api/docs/changelog#11-18-2026) |
-| 18 nov 2026 | Google | API | [Multimodal file processing and slicing](https://ai.google.dev/gemini-api/docs/changelog#11-18-2026) |
-| 18 nov 2026 | Anthropic | Blog | [Anthropic prices initial public offering](https://www.anthropic.com/news/anthropic-prices-initial-public-offering) |

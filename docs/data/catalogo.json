@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18",
+ "actualizado": "2026-12-19",
  "modelos": [
   {
    "alias": [],
@@ -878,9 +878,9 @@
    "nombre": "Gemini 3.8 Flash",
    "openrouter": "google/gemini-3.8-flash",
    "pesos_abiertos": false,
-   "precio_cache": 0.075,
-   "precio_entrada": 0.75,
-   "precio_salida": 3.75,
+   "precio_cache": 0.15,
+   "precio_entrada": 1.5,
+   "precio_salida": 7.5,
    "proveedor": "google",
    "razonamiento": true,
    "salida": [
@@ -909,9 +909,9 @@
    "nombre": "Gemini 3.7 Flash",
    "openrouter": "google/gemini-3.7-flash",
    "pesos_abiertos": false,
-   "precio_cache": 0.075,
-   "precio_entrada": 0.75,
-   "precio_salida": 3.75,
+   "precio_cache": 0.15,
+   "precio_entrada": 1.5,
+   "precio_salida": 7.5,
    "proveedor": "google",
    "razonamiento": true,
    "salida": [
@@ -971,9 +971,9 @@
    "nombre": "Gemini 3.6 Flash",
    "openrouter": "google/gemini-3.6-flash",
    "pesos_abiertos": false,
-   "precio_cache": 0.075,
-   "precio_entrada": 0.75,
-   "precio_salida": 3.75,
+   "precio_cache": 0.15,
+   "precio_entrada": 1.5,
+   "precio_salida": 7.5,
    "proveedor": "google",
    "razonamiento": true,
    "salida": [
@@ -1278,7 +1278,7 @@
    "precio_entrada": 1.0,
    "precio_salida": 20.0,
    "proveedor": "google",
-   "razonamiento": true,
+   "razonamiento": false,
    "salida": [
     "audio"
    ],
@@ -1315,7 +1315,7 @@
   },
   {
    "alias": [],
-   "conocimiento": null,
+   "conocimiento": "2025-01",
    "contexto": 262144,
    "entrada": [
     "image",
@@ -1620,7 +1620,7 @@
     "image",
     "text"
    ],
-   "estado": "vigente",
+   "estado": "obsoleto",
    "familia": "nano-banana",
    "fuente": "models.dev",
    "herramientas": false,
@@ -1750,9 +1750,9 @@
    "nombre": "Gemini 2.5 Pro",
    "openrouter": null,
    "pesos_abiertos": false,
-   "precio_cache": 0.075,
-   "precio_entrada": 0.75,
-   "precio_salida": 3.75,
+   "precio_cache": 0.15,
+   "precio_entrada": 1.5,
+   "precio_salida": 7.5,
    "proveedor": "google",
    "razonamiento": true,
    "salida": [
@@ -1918,7 +1918,7 @@
    "nombre": "Gemma 3 27B",
    "openrouter": "google/gemma-3-27b-it",
    "pesos_abiertos": true,
-   "precio_cache": 0.0,
+   "precio_cache": null,
    "precio_entrada": 0.0,
    "precio_salida": 0.0,
    "proveedor": "google",
@@ -1926,7 +1926,7 @@
    "salida": [
     "text"
    ],
-   "salida_max": 117964,
+   "salida_max": 16384,
    "tipo": "texto"
   },
   {
