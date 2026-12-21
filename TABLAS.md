@@ -1,7 +1,7 @@
 <!-- Archivo generado por `modelos-al-dia build`. No se edita a mano. -->
 # Tablas comparativas
 
-Datos al **20 de diciembre de 2026**. Versión interactiva: <https://beg-lag.github.io/modelos-al-dia/>.
+Datos al **21 de diciembre de 2026**. Versión interactiva: <https://beg-lag.github.io/modelos-al-dia/>.
 Precios de API en USD por millón de tokens (entrada/salida). Cada dato liga a su fuente.
 Etiquetas: [ESTIMADO], [SUPUESTO] y [BRECHA DE DATO] marcan lo que no está confirmado.
 
@@ -339,10 +339,3 @@ Fuente: [models.dev](https://models.dev) y [OpenRouter](https://openrouter.ai/mo
 | 23 nov 2026 | Anthropic | API | [The web search fix applies to data for November 17, 2026 (UTC), and later, so counts that you already pulled for those days can change.](https://platform.claude.com/docs/en/release-notes/overview) |
 | 23 nov 2026 | Anthropic | API | [The List User Activity endpoint will change in the same way when you filter by projectid. messagecount and distinctconversationcount can be higher, lastactivitydate can be later, and more users can appear.](https://platform.claude.com/docs/en/release-notes/overview) |
 | 21 nov 2026 | OpenAI | API | [Released OpenAI Ruby SDK 1.0 with stronger compatibility guarantees, improved Responses API types, support for named graders, and removal of retired APIs.](https://developers.openai.com/api/docs/changelog) |
-| 20 nov 2026 | Google | Blog | [Get your year-end tasks done with new Connected Apps.](https://blog.google/products-and-platforms/products/search/connected-apps-holiday-errands/) |
-| 20 nov 2026 | Anthropic | Blog | [Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement](https://www.anthropic.com/news/ipo-close) |
-| 20 nov 2026 | Anthropic | API | [In Get Connector Usage, individualauthdistinctusercount and managedauthdistinctusercount can leave out some users of chats that the change reached, so they can be lower.](https://platform.claude.com/docs/en/release-notes/overview) |
-| 20 nov 2026 | Anthropic | API | [The Claude Enterprise Analytics API has a new rule for when a chat in Chat and Cowork unified counts as a session.](https://platform.claude.com/docs/en/release-notes/overview) |
-| 20 nov 2026 | Anthropic | API | [Other counts from the connector, skill, and plugin usage endpoints can be higher or lower.](https://platform.claude.com/docs/en/release-notes/overview) |
-| 20 nov 2026 | Anthropic | API | [In List User Activity, these counts can change. chat and sessions are the objects in chatcoworkunifiedmetrics.](https://platform.claude.com/docs/en/release-notes/overview) |
-| 20 nov 2026 | Anthropic | API | [For chats that the change reached, the API does not get the names of some skills and plugins that Anthropic did not make, such as your own.](https://platform.claude.com/docs/en/release-notes/overview) |

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20",
+ "actualizado": "2026-12-21",
  "modelos": [
   {
    "alias": [],
@@ -1890,7 +1890,7 @@
    "nombre": "Gemma 3 4B",
    "openrouter": "google/gemma-3-4b-it",
    "pesos_abiertos": true,
-   "precio_cache": 0.0,
+   "precio_cache": null,
    "precio_entrada": 0.0,
    "precio_salida": 0.0,
    "proveedor": "google",
@@ -1898,7 +1898,7 @@
    "salida": [
     "text"
    ],
-   "salida_max": 117964,
+   "salida_max": 16384,
    "tipo": "texto"
   },
   {
@@ -1918,7 +1918,7 @@
    "nombre": "Gemma 3 27B",
    "openrouter": "google/gemma-3-27b-it",
    "pesos_abiertos": true,
-   "precio_cache": 0.0,
+   "precio_cache": null,
    "precio_entrada": 0.0,
    "precio_salida": 0.0,
    "proveedor": "google",
@@ -1926,7 +1926,7 @@
    "salida": [
     "text"
    ],
-   "salida_max": 117964,
+   "salida_max": 16384,
    "tipo": "texto"
   },
   {
