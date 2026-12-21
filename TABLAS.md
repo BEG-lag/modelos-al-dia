@@ -10,7 +10,7 @@ Etiquetas: [ESTIMADO], [SUPUESTO] y [BRECHA DE DATO] marcan lo que no está conf
 | App | Modelo insignia | Planes | Modelos vigentes (API) | Verificado |
 |---|---|---|---|---|
 | **ChatGPT** (OpenAI Group PBC) | [**GPT-6.2 Astra**](https://developers.openai.com/api/docs/models/gpt-6.2-astra)<br>1.05M ctx · $8.00/$40.00 | Gratis; de $8 a $500/mes | 57 | 23 nov 2026 |
-| **Claude** (Anthropic PBC) | [**Claude Fable 5.2**](https://platform.claude.com/docs/en/about-claude/models/overview)<br>1M ctx · $8.00/$40.00 | Gratis; de $20 a $200/mes | 18 | 23 nov 2026 |
+| **Claude** (Anthropic PBC) | [**Claude Fable 5.2**](https://platform.claude.com/docs/en/about-claude/models/overview)<br>1M ctx · $8.00/$40.00 | Gratis; de $20 a $200/mes | 20 | 23 nov 2026 |
 | **Gemini** (Google (Google DeepMind)) | [**Gemini 4 Carbon**](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/)<br>1.05M ctx · $2.00/$10.00 | Gratis; de $4.99 a $199.99/mes | 40 | 23 nov 2026 |
 | **Grok** (SpaceXSI (SpaceX Super Intelligence LLC, antes xAI)) | [**Grok 4.7** [SUPUESTO]](https://docs.x.ai/docs/models/grok-4.7)<br>500K ctx · $2.00/$6.00 | Gratis; de $8 a $300/mes | 13 | 23 nov 2026 |
 
@@ -108,7 +108,7 @@ Etiquetas: [ESTIMADO], [SUPUESTO] y [BRECHA DE DATO] marcan lo que no está conf
 
 | Producto | Dónde corre | Modelos | Precio | MCP | Subagentes | Tareas en la nube | Abre PR | Revisa código | Prueba en navegador | Hooks y extensiones | Memoria del proyecto | SDK |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [**Claude Code**](https://code.claude.com/docs/en/overview)<br>Anthropic<br>`v2.1.353` | cli, ide, escritorio, web, movil, nube, slack | Claude Opus 5.5, Claude Sonnet 5.5, Claude Haiku 5.5, Claude Fable 5.2 | Incluido en Pro (20 USD/mes mensual o 17 USD/mes anual), Max (desde 100 USD/mes), Team y Enterprise; o pago por uso con API. Fable 5.2 puede cobrarse aparte con créditos de uso. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| [**Claude Code**](https://code.claude.com/docs/en/overview)<br>Anthropic<br>`v2.1.354` | cli, ide, escritorio, web, movil, nube, slack | Claude Opus 5.5, Claude Sonnet 5.5, Claude Haiku 5.5, Claude Fable 5.2 | Incluido en Pro (20 USD/mes mensual o 17 USD/mes anual), Max (desde 100 USD/mes), Team y Enterprise; o pago por uso con API. Fable 5.2 puede cobrarse aparte con créditos de uso. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | [**Codex**](https://learn.chatgpt.com/docs/pricing)<br>OpenAI<br>`rust-v0.179.0` | cli, ide, escritorio, web, movil, nube, slack | GPT-6.2 Sol, GPT-6.2 Astra, GPT-6.1 Terra, GPT-6.1 Sol, GPT-6 Luna | Incluido en ChatGPT Free y Go (8 USD) con límites y solo GPT-6 Luna; Plus 20 USD; Pro desde 100 USD (100, 200 y 500); Business 20 USD/usuario anual (25 mensual); Enterprise y Edu a cotizar; o pago por uso con API key (sin funciones de nube). | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | [**Google Antigravity**](https://antigravity.google/docs/models)<br>Google | escritorio, ide, cli, web | Gemini 4 Neon, Gemini 4 Argon, Gemini 4 Hydrogen, Gemini 4 Carbon, Orchestrator, Gemini 3.8 Flash, Claude Opus 5.5, Claude Sonnet 5.5, GPT-OSS-120b | Sin costo para desarrolladores con Gemini 3.8 Flash y modelos legados; Google AI Pro (20 USD) con cuota de entrada; AI Ultra de 100 USD (5x Pro) y de 200 USD (20x Pro); empresas vía Gemini Enterprise Agent Platform. | ✅ | ✅ | 🟡 | ❓ | 🟡 | ✅ | ✅ | 🟡 | ✅ |
 | [**Gemini CLI**](https://github.com/google-gemini/gemini-cli)<br>Google<br>`v0.74.1` | cli, ide | Gemini 3.1 Pro, Gemini 3 Flash, Gemini 2.5 Pro, Gemini 2.5 Flash | Ya no hay acceso gratuito ni con Google AI Pro o Ultra (pasaron a Antigravity CLI el 18 de junio de 2026). Se usa con licencias Gemini Code Assist Standard o Enterprise, Code Assist for GitHub, o llaves de pago de API o Vertex AI. | ✅ | 🟡 | ⚪ | ❓ | ❓ | ❓ | ✅ | ✅ | 🟡 |
@@ -147,6 +147,8 @@ Etiquetas: [ESTIMADO], [SUPUESTO] y [BRECHA DE DATO] marcan lo que no está conf
 
 | Modelo | Lanzamiento | Contexto | Salida máx. | $ entrada | $ salida | Entrada |
 |---|---|---|---|---|---|---|
+| `claude-opus-5-6` | 21 dic 2026 | 1M | 128K | $4.00 | $20.00 | imagen, PDF, texto |
+| `claude-sonnet-5-6` | 21 dic 2026 | 1M | 128K | $2.00 | $10.00 | imagen, PDF, texto |
 | `claude-fable-5-2` | 9 nov 2026 | 1M | 128K | $8.00 | $40.00 | imagen, PDF, texto |
 | `claude-mythos-5.2` | 9 nov 2026 | 1M | 128K | gratis | gratis | imagen, PDF, texto |
 | `claude-mythos-5` | 29 oct 2026 | 1M | 128K | gratis | $100.00 | imagen, PDF, texto |
@@ -160,8 +162,6 @@ Etiquetas: [ESTIMADO], [SUPUESTO] y [BRECHA DE DATO] marcan lo que no está conf
 | `claude-fable-5` | 7 jun 2026 | 1M | 128K | $10.00 | $50.00 | imagen, PDF, texto |
 | `claude-opus-4-8` | 28 may 2026 | 1M | 128K | $5.00 | $25.00 | imagen, PDF, texto |
 | `claude-opus-4-7` | 14 abr 2026 | 1M | 128K | $5.00 | $25.00 | imagen, PDF, texto |
-| `claude-sonnet-4-6` | 17 feb 2026 | 1M | 128K | $3.00 | $15.00 | imagen, PDF, texto |
-| `claude-opus-4-6` | 4 feb 2026 | 1M | 128K | $5.00 | $25.00 | imagen, PDF, texto |
 
 ### Google
 
@@ -203,6 +203,21 @@ Fuente: [models.dev](https://models.dev) y [OpenRouter](https://openrouter.ai/mo
 
 | Fecha | Proveedor | Origen | Nota |
 |---|---|---|---|
+| 21 dic 2026 | OpenAI | Blog | [Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak](https://openai.com/index/introducing-gpt-6-2-cyber) |
+| 21 dic 2026 | OpenAI | Blog | [Introducing OpenAI Voyager](https://openai.com/index/voyager) |
+| 21 dic 2026 | Google | Blog | [70 of our most helpful tips and prompts of 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/) |
+| 21 dic 2026 | Anthropic | Blog | [Updating Claude’s constitution](https://www.anthropic.com/news/updating-claudes-constitution) |
+| 21 dic 2026 | Anthropic | API | [On Claude Models on Google Cloud (Anthropic managed), we’ve launched fast mode for Claude Opus 5.6.](https://platform.claude.com/docs/en/release-notes/overview) |
+| 21 dic 2026 | Anthropic | API | [On models later than Claude 5.5, a response with structured outputs or strict tool calls can stop with the new stop reason schemaenforcementfailed.](https://platform.claude.com/docs/en/release-notes/overview) |
+| 21 dic 2026 | Anthropic | API | [We’ve launched Claude Opus 5.6 (claude-opus-5-6), built for long-running agentic coding and knowledge work.](https://platform.claude.com/docs/en/release-notes/overview) |
+| 21 dic 2026 | Anthropic | API | [Claude Enterprise organizations can now use the Admin API to read which members took which Claude Academy courses and who completed them.](https://platform.claude.com/docs/en/release-notes/overview) |
+| 21 dic 2026 | Anthropic | API | [Code written for Claude Sonnet 5.5 can break on Claude Sonnet 5.6, for example, if it turns thinking off or edits a conversation’s system prompt, tools, or earlier messages.](https://platform.claude.com/docs/en/release-notes/overview) |
+| 21 dic 2026 | Anthropic | API | [We’ve launched Claude Sonnet 5.6 (claude-sonnet-5-6), built for well-scoped coding, agent, and enterprise workloads.](https://platform.claude.com/docs/en/release-notes/overview) |
+| 21 dic 2026 | Anthropic | API | [Claude Opus 5.6 requires 30-day data retention unless your organization is eligible to use it with zero data retention (ZDR).](https://platform.claude.com/docs/en/release-notes/overview) |
+| 21 dic 2026 | Anthropic | API | [We’ve launched thinking titles in beta on Claude 4 and later models.](https://platform.claude.com/docs/en/release-notes/overview) |
+| 21 dic 2026 | Anthropic | API | [On Claude Models on Google Cloud (Google managed), we’ve launched fast mode for Claude Opus 5.6.](https://platform.claude.com/docs/en/release-notes/overview) |
+| 21 dic 2026 | Anthropic | API | [Code written for Claude Opus 5.5 can break on Claude Opus 5.6, for example, if it edits a conversation’s system prompt, tools, or earlier messages.](https://platform.claude.com/docs/en/release-notes/overview) |
+| 21 dic 2026 | Anthropic | API | [On Claude Sonnet 5.6, thinking is always on and the default effort is medium.](https://platform.claude.com/docs/en/release-notes/overview) |
 | 18 dic 2026 | OpenAI | Blog | [Market beyond your means](https://openai.com/index/market-beyond-your-means) |
 | 18 dic 2026 | OpenAI | Blog | [Introducing GPT-Live-1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2) |
 | 18 dic 2026 | OpenAI | API | [GPT-Live-1.2 accepts live video input during a voice conversation.](https://developers.openai.com/api/docs/changelog) |

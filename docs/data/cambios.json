@@ -1,5 +1,23 @@
 [
  {
+  "antes": null,
+  "despues": "Claude Opus 5.6",
+  "fecha": "2026-12-21",
+  "id": "claude-opus-5-6",
+  "nombre": "Claude Opus 5.6",
+  "proveedor": "anthropic",
+  "tipo": "nuevo"
+ },
+ {
+  "antes": null,
+  "despues": "Claude Sonnet 5.6",
+  "fecha": "2026-12-21",
+  "id": "claude-sonnet-5-6",
+  "nombre": "Claude Sonnet 5.6",
+  "proveedor": "anthropic",
+  "tipo": "nuevo"
+ },
+ {
   "antes": 117964,
   "despues": 16384,
   "fecha": "2026-12-21",

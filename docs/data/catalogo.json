@@ -3,6 +3,64 @@
  "modelos": [
   {
    "alias": [],
+   "conocimiento": "2026-10",
+   "contexto": 1000000,
+   "entrada": [
+    "image",
+    "pdf",
+    "text"
+   ],
+   "estado": "vigente",
+   "familia": "claude-opus",
+   "fuente": "models.dev",
+   "herramientas": true,
+   "id": "claude-opus-5-6",
+   "lanzamiento": "2026-12-21",
+   "nombre": "Claude Opus 5.6",
+   "openrouter": "anthropic/claude-opus-5.6",
+   "pesos_abiertos": false,
+   "precio_cache": 0.2,
+   "precio_entrada": 4.0,
+   "precio_salida": 20.0,
+   "proveedor": "anthropic",
+   "razonamiento": true,
+   "salida": [
+    "text"
+   ],
+   "salida_max": 128000,
+   "tipo": "texto"
+  },
+  {
+   "alias": [],
+   "conocimiento": "2026-10",
+   "contexto": 1000000,
+   "entrada": [
+    "image",
+    "pdf",
+    "text"
+   ],
+   "estado": "vigente",
+   "familia": "claude-sonnet",
+   "fuente": "models.dev",
+   "herramientas": true,
+   "id": "claude-sonnet-5-6",
+   "lanzamiento": "2026-12-21",
+   "nombre": "Claude Sonnet 5.6",
+   "openrouter": "anthropic/claude-sonnet-5.6",
+   "pesos_abiertos": false,
+   "precio_cache": 0.1,
+   "precio_entrada": 2.0,
+   "precio_salida": 10.0,
+   "proveedor": "anthropic",
+   "razonamiento": true,
+   "salida": [
+    "text"
+   ],
+   "salida_max": 128000,
+   "tipo": "texto"
+  },
+  {
+   "alias": [],
    "conocimiento": "2026-06",
    "contexto": 1000000,
    "entrada": [
@@ -1287,7 +1345,7 @@
   },
   {
    "alias": [],
-   "conocimiento": null,
+   "conocimiento": "2025-01",
    "contexto": 262144,
    "entrada": [
     "image",
@@ -3911,7 +3969,7 @@
   },
   {
    "alias": [],
-   "conocimiento": null,
+   "conocimiento": "2026-01",
    "contexto": 500000,
    "entrada": [
     "image",

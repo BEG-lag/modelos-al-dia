@@ -3,6 +3,179 @@
   "etiquetas": [
    "Product"
   ],
+  "fecha": "2026-12-21",
+  "fuente": "openai-blog",
+  "id": "openai-blog-e4c3b995a998",
+  "origen": "blog",
+  "precision": "dia",
+  "proveedor": "openai",
+  "titulo": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+  "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+ },
+ {
+  "etiquetas": [
+   "Release"
+  ],
+  "fecha": "2026-12-21",
+  "fuente": "openai-blog",
+  "id": "openai-blog-c862114e719e",
+  "origen": "blog",
+  "precision": "dia",
+  "proveedor": "openai",
+  "titulo": "Introducing OpenAI Voyager",
+  "url": "https://openai.com/index/voyager"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-21",
+  "fuente": "google-blog",
+  "id": "google-blog-1939c09bde72",
+  "origen": "blog",
+  "precision": "dia",
+  "proveedor": "google",
+  "titulo": "70 of our most helpful tips and prompts of 2026",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-21",
+  "fuente": "anthropic-blog",
+  "id": "anthropic-blog-37abda3be3ee",
+  "origen": "blog",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "Updating Claude’s constitution",
+  "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-21",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-f956ceddc6b9",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "On Claude Models on Google Cloud (Anthropic managed), we’ve launched fast mode for Claude Opus 5.6.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-21",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-e01bbbf5089a",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "On models later than Claude 5.5, a response with structured outputs or strict tool calls can stop with the new stop reason schemaenforcementfailed.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [
+   "claude-opus-5-6"
+  ],
+  "fecha": "2026-12-21",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-c9436a8e02f2",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "We’ve launched Claude Opus 5.6 (claude-opus-5-6), built for long-running agentic coding and knowledge work.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-21",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-94bde691c779",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "Claude Enterprise organizations can now use the Admin API to read which members took which Claude Academy courses and who completed them.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-21",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-85639a20e1b8",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "Code written for Claude Sonnet 5.5 can break on Claude Sonnet 5.6, for example, if it turns thinking off or edits a conversation’s system prompt, tools, or earlier messages.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [
+   "claude-sonnet-5-6"
+  ],
+  "fecha": "2026-12-21",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-513de6ab97dc",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "We’ve launched Claude Sonnet 5.6 (claude-sonnet-5-6), built for well-scoped coding, agent, and enterprise workloads.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-21",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-341ab17ae4c8",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "Claude Opus 5.6 requires 30-day data retention unless your organization is eligible to use it with zero data retention (ZDR).",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-21",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-312a43f1a2ad",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "We’ve launched thinking titles in beta on Claude 4 and later models.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-21",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-258e12645de5",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "On Claude Models on Google Cloud (Google managed), we’ve launched fast mode for Claude Opus 5.6.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-21",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-05b7e45b867c",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "Code written for Claude Opus 5.5 can break on Claude Opus 5.6, for example, if it edits a conversation’s system prompt, tools, or earlier messages.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-21",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-031c0a99d91d",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "On Claude Sonnet 5.6, thinking is always on and the default effort is medium.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [
+   "Product"
+  ],
   "fecha": "2026-12-18",
   "fuente": "openai-blog",
   "id": "openai-blog-eb4f94bfe5f4",
