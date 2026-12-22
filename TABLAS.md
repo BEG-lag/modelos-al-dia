@@ -108,7 +108,7 @@ Etiquetas: [ESTIMADO], [SUPUESTO] y [BRECHA DE DATO] marcan lo que no está conf
 
 | Producto | Dónde corre | Modelos | Precio | MCP | Subagentes | Tareas en la nube | Abre PR | Revisa código | Prueba en navegador | Hooks y extensiones | Memoria del proyecto | SDK |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| [**Claude Code**](https://code.claude.com/docs/en/overview)<br>Anthropic<br>`v2.1.355` | cli, ide, escritorio, web, movil, nube, slack | Claude Opus 5.5, Claude Sonnet 5.5, Claude Haiku 5.5, Claude Fable 5.2 | Incluido en Pro (20 USD/mes mensual o 17 USD/mes anual), Max (desde 100 USD/mes), Team y Enterprise; o pago por uso con API. Fable 5.2 puede cobrarse aparte con créditos de uso. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| [**Claude Code**](https://code.claude.com/docs/en/overview)<br>Anthropic<br>`v2.1.356` | cli, ide, escritorio, web, movil, nube, slack | Claude Opus 5.5, Claude Sonnet 5.5, Claude Haiku 5.5, Claude Fable 5.2 | Incluido en Pro (20 USD/mes mensual o 17 USD/mes anual), Max (desde 100 USD/mes), Team y Enterprise; o pago por uso con API. Fable 5.2 puede cobrarse aparte con créditos de uso. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | [**Codex**](https://learn.chatgpt.com/docs/pricing)<br>OpenAI<br>`rust-v0.179.0` | cli, ide, escritorio, web, movil, nube, slack | GPT-6.2 Sol, GPT-6.2 Astra, GPT-6.1 Terra, GPT-6.1 Sol, GPT-6 Luna | Incluido en ChatGPT Free y Go (8 USD) con límites y solo GPT-6 Luna; Plus 20 USD; Pro desde 100 USD (100, 200 y 500); Business 20 USD/usuario anual (25 mensual); Enterprise y Edu a cotizar; o pago por uso con API key (sin funciones de nube). | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | [**Google Antigravity**](https://antigravity.google/docs/models)<br>Google | escritorio, ide, cli, web | Gemini 4 Neon, Gemini 4 Argon, Gemini 4 Hydrogen, Gemini 4 Carbon, Orchestrator, Gemini 3.8 Flash, Claude Opus 5.5, Claude Sonnet 5.5, GPT-OSS-120b | Sin costo para desarrolladores con Gemini 3.8 Flash y modelos legados; Google AI Pro (20 USD) con cuota de entrada; AI Ultra de 100 USD (5x Pro) y de 200 USD (20x Pro); empresas vía Gemini Enterprise Agent Platform. | ✅ | ✅ | 🟡 | ❓ | 🟡 | ✅ | ✅ | 🟡 | ✅ |
 | [**Gemini CLI**](https://github.com/google-gemini/gemini-cli)<br>Google<br>`v0.74.1` | cli, ide | Gemini 3.1 Pro, Gemini 3 Flash, Gemini 2.5 Pro, Gemini 2.5 Flash | Ya no hay acceso gratuito ni con Google AI Pro o Ultra (pasaron a Antigravity CLI el 18 de junio de 2026). Se usa con licencias Gemini Code Assist Standard o Enterprise, Code Assist for GitHub, o llaves de pago de API o Vertex AI. | ✅ | 🟡 | ⚪ | ❓ | ❓ | ❓ | ✅ | ✅ | 🟡 |
@@ -203,6 +203,10 @@ Fuente: [models.dev](https://models.dev) y [OpenRouter](https://openrouter.ai/mo
 
 | Fecha | Proveedor | Origen | Nota |
 |---|---|---|---|
+| 22 dic 2026 | OpenAI | Blog | [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](https://openai.com/index/chatgpt-financial-services-updates) |
+| 22 dic 2026 | Google | Blog | [How we got Gemini back to the frontier](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/) |
+| 22 dic 2026 | Anthropic | API | [The Claude Tag API can now manage a Claude Tag Bundle’s service credentials and allowed or blocked domains.](https://platform.claude.com/docs/en/release-notes/overview) |
+| 22 dic 2026 | Anthropic | API | [We’ve launched Resumable Messages in beta with the resumption-2026-10-08 beta header.](https://platform.claude.com/docs/en/release-notes/overview) |
 | 21 dic 2026 | OpenAI | Blog | [Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak](https://openai.com/index/introducing-gpt-6-2-cyber) |
 | 21 dic 2026 | OpenAI | Blog | [Introducing OpenAI Voyager](https://openai.com/index/voyager) |
 | 21 dic 2026 | Google | Blog | [70 of our most helpful tips and prompts of 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/) |

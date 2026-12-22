@@ -1,5 +1,23 @@
 [
  {
+  "antes": 9.0,
+  "despues": 7.5,
+  "fecha": "2026-12-22",
+  "id": "gemini-3.5-flash",
+  "nombre": "Gemini 3.5 Flash",
+  "proveedor": "google",
+  "tipo": "precio_salida"
+ },
+ {
+  "antes": 16384,
+  "despues": 117964,
+  "fecha": "2026-12-22",
+  "id": "gemma-3-27b-it",
+  "nombre": "Gemma 3 27B",
+  "proveedor": "google",
+  "tipo": "salida_max"
+ },
+ {
   "antes": null,
   "despues": "GPT-6.2 Cyber",
   "fecha": "2026-12-22",

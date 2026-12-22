@@ -3,6 +3,52 @@
   "etiquetas": [
    "Product"
   ],
+  "fecha": "2026-12-22",
+  "fuente": "openai-blog",
+  "id": "openai-blog-8f69659a9a90",
+  "origen": "blog",
+  "precision": "dia",
+  "proveedor": "openai",
+  "titulo": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+  "url": "https://openai.com/index/chatgpt-financial-services-updates"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-22",
+  "fuente": "google-blog",
+  "id": "google-blog-1b868da0a88c",
+  "origen": "blog",
+  "precision": "dia",
+  "proveedor": "google",
+  "titulo": "How we got Gemini back to the frontier",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-22",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-d2bceb8bc321",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "The Claude Tag API can now manage a Claude Tag Bundle’s service credentials and allowed or blocked domains.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-22",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-62f3a752d190",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "We’ve launched Resumable Messages in beta with the resumption-2026-10-08 beta header.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [
+   "Product"
+  ],
   "fecha": "2026-12-21",
   "fuente": "openai-blog",
   "id": "openai-blog-e4c3b995a998",
