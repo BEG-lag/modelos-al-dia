@@ -33,6 +33,14 @@
     <summary>Google, blog.</summary>
   </entry>
   <entry>
+    <title>Anthropic: Piloting a speed limit on AI self-improvement</title>
+    <link rel="alternate" href="https://www.anthropic.com/news/piloting-a-speed-limit"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-blog-6965bc07565b</id>
+    <updated>2026-12-21T12:00:00Z</updated>
+    <category term="anthropic" label="Anthropic"/>
+    <summary>Anthropic, blog.</summary>
+  </entry>
+  <entry>
     <title>Anthropic: Updating Claude’s constitution</title>
     <link rel="alternate" href="https://www.anthropic.com/news/updating-claudes-constitution"/>
     <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-blog-37abda3be3ee</id>
@@ -1196,14 +1204,6 @@
     <title>Anthropic: The web search fix applies to data for November 17, 2026 (UTC), and later, so counts that you already pulled for those days can change.</title>
     <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
     <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-243ffcde56b0</id>
-    <updated>2026-11-23T12:00:00Z</updated>
-    <category term="anthropic" label="Anthropic"/>
-    <summary>Anthropic, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic: The List User Activity endpoint will change in the same way when you filter by projectid. messagecount and distinctconversationcount can be higher, lastactivitydate can be later, and more users can appear.</title>
-    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-190397f16e56</id>
     <updated>2026-11-23T12:00:00Z</updated>
     <category term="anthropic" label="Anthropic"/>
     <summary>Anthropic, notas de la API.</summary>

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21",
+ "actualizado": "2026-12-22",
  "modelos": [
   {
    "alias": [],
@@ -1948,7 +1948,7 @@
    "nombre": "Gemma 3 4B",
    "openrouter": "google/gemma-3-4b-it",
    "pesos_abiertos": true,
-   "precio_cache": null,
+   "precio_cache": 0.0,
    "precio_entrada": 0.0,
    "precio_salida": 0.0,
    "proveedor": "google",
@@ -1956,7 +1956,7 @@
    "salida": [
     "text"
    ],
-   "salida_max": 16384,
+   "salida_max": 117964,
    "tipo": "texto"
   },
   {
@@ -2012,6 +2012,33 @@
     "text"
    ],
    "salida_max": 2048,
+   "tipo": "texto"
+  },
+  {
+   "alias": [],
+   "conocimiento": null,
+   "contexto": 1050000,
+   "entrada": [
+    "text"
+   ],
+   "estado": "vigente",
+   "familia": "",
+   "fuente": "openrouter",
+   "herramientas": false,
+   "id": "gpt-6.2-cyber",
+   "lanzamiento": "2026-12-21",
+   "nombre": "GPT-6.2 Cyber",
+   "openrouter": "openai/gpt-6.2-cyber",
+   "pesos_abiertos": false,
+   "precio_cache": 0.0,
+   "precio_entrada": 0.0,
+   "precio_salida": 200.0,
+   "proveedor": "openai",
+   "razonamiento": true,
+   "salida": [
+    "text"
+   ],
+   "salida_max": 128000,
    "tipo": "texto"
   },
   {
@@ -3556,7 +3583,7 @@
    "nombre": "gpt-oss-120b",
    "openrouter": "openai/gpt-oss-120b",
    "pesos_abiertos": true,
-   "precio_cache": 0.0,
+   "precio_cache": null,
    "precio_entrada": 0.0,
    "precio_salida": 0.0,
    "proveedor": "openai",

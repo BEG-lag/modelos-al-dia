@@ -40,6 +40,17 @@
   "etiquetas": [],
   "fecha": "2026-12-21",
   "fuente": "anthropic-blog",
+  "id": "anthropic-blog-6965bc07565b",
+  "origen": "blog",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "Piloting a speed limit on AI self-improvement",
+  "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-21",
+  "fuente": "anthropic-blog",
   "id": "anthropic-blog-37abda3be3ee",
   "origen": "blog",
   "precision": "dia",
