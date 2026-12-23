@@ -33,9 +33,25 @@
     <summary>Anthropic, notas de la API.</summary>
   </entry>
   <entry>
+    <title>Anthropic: These reports now show some costs during the month instead of after it closes.</title>
+    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-a081449365b0</id>
+    <updated>2026-12-22T12:00:00Z</updated>
+    <category term="anthropic" label="Anthropic"/>
+    <summary>Anthropic, notas de la API.</summary>
+  </entry>
+  <entry>
     <title>Anthropic: We’ve launched Resumable Messages in beta with the resumption-2026-10-08 beta header.</title>
     <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
     <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-62f3a752d190</id>
+    <updated>2026-12-22T12:00:00Z</updated>
+    <category term="anthropic" label="Anthropic"/>
+    <summary>Anthropic, notas de la API.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic: Claude Enterprise cost and usage reports can now have null in model, product, and contextwindow.</title>
+    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-5bf868ba2217</id>
     <updated>2026-12-22T12:00:00Z</updated>
     <category term="anthropic" label="Anthropic"/>
     <summary>Anthropic, notas de la API.</summary>
@@ -140,6 +156,14 @@
     <title>Anthropic: We’ve launched thinking titles in beta on Claude 4 and later models.</title>
     <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
     <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-312a43f1a2ad</id>
+    <updated>2026-12-21T12:00:00Z</updated>
+    <category term="anthropic" label="Anthropic"/>
+    <summary>Anthropic, notas de la API.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic: In rare cases on models later than Claude 5.5, a response with structured outputs or strict tool calls can stop with the new stop reason schemaenforcementfailed.</title>
+    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
+    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-288cb09c4c1c</id>
     <updated>2026-12-21T12:00:00Z</updated>
     <category term="anthropic" label="Anthropic"/>
     <summary>Anthropic, notas de la API.</summary>
@@ -1180,30 +1204,6 @@
     <title>Anthropic: We’ve launched Enterprise Frontier Safeguards (EFS) in beta on Claude Platform, Claude Platform on AWS, and Claude Models on Google Cloud (Anthropic managed).</title>
     <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
     <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-b00a76eac456</id>
-    <updated>2026-11-23T12:00:00Z</updated>
-    <category term="anthropic" label="Anthropic"/>
-    <summary>Anthropic, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic: The project fix will apply to data for November 20, 2026 (UTC), and later, so counts that you already pulled for those days can change.</title>
-    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-96253fd3110e</id>
-    <updated>2026-11-23T12:00:00Z</updated>
-    <category term="anthropic" label="Anthropic"/>
-    <summary>Anthropic, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic: A fix is live for an undercount in the Get Connector Usage endpoint of the Claude Enterprise Analytics API.</title>
-    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-8cfe1a828329</id>
-    <updated>2026-11-23T12:00:00Z</updated>
-    <category term="anthropic" label="Anthropic"/>
-    <summary>Anthropic, notas de la API.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic: The connector fix applies to data for November 19, 2026 (UTC), and later, so counts that you already pulled for those days can change.</title>
-    <link rel="alternate" href="https://platform.claude.com/docs/en/release-notes/overview"/>
-    <id>tag:beg-lag.github.io,2026:modelos-al-dia/anthropic-api-6da6463a2204</id>
     <updated>2026-11-23T12:00:00Z</updated>
     <category term="anthropic" label="Anthropic"/>
     <summary>Anthropic, notas de la API.</summary>

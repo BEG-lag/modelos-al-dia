@@ -38,11 +38,33 @@
   "etiquetas": [],
   "fecha": "2026-12-22",
   "fuente": "anthropic-api",
+  "id": "anthropic-api-a081449365b0",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "These reports now show some costs during the month instead of after it closes.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-22",
+  "fuente": "anthropic-api",
   "id": "anthropic-api-62f3a752d190",
   "origen": "api",
   "precision": "dia",
   "proveedor": "anthropic",
   "titulo": "We’ve launched Resumable Messages in beta with the resumption-2026-10-08 beta header.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-22",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-5bf868ba2217",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "Claude Enterprise cost and usage reports can now have null in model, product, and contextwindow.",
   "url": "https://platform.claude.com/docs/en/release-notes/overview"
  },
  {
@@ -194,6 +216,17 @@
   "precision": "dia",
   "proveedor": "anthropic",
   "titulo": "We’ve launched thinking titles in beta on Claude 4 and later models.",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "etiquetas": [],
+  "fecha": "2026-12-21",
+  "fuente": "anthropic-api",
+  "id": "anthropic-api-288cb09c4c1c",
+  "origen": "api",
+  "precision": "dia",
+  "proveedor": "anthropic",
+  "titulo": "In rare cases on models later than Claude 5.5, a response with structured outputs or strict tool calls can stop with the new stop reason schemaenforcementfailed.",
   "url": "https://platform.claude.com/docs/en/release-notes/overview"
  },
  {
