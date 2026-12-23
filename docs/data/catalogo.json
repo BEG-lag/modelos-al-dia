@@ -616,7 +616,7 @@
   },
   {
    "alias": [],
-   "conocimiento": null,
+   "conocimiento": "2026-03",
    "contexto": 1048576,
    "entrada": [
     "audio",
@@ -918,7 +918,7 @@
   },
   {
    "alias": [],
-   "conocimiento": null,
+   "conocimiento": "2026-03",
    "contexto": 1048576,
    "entrada": [
     "audio",
@@ -1861,7 +1861,7 @@
    "fuente": "models.dev",
    "herramientas": false,
    "id": "gemini-2.5-flash-preview-tts",
-   "lanzamiento": "2025-05-01",
+   "lanzamiento": "2025-05-20",
    "nombre": "Gemini 2.5 Flash Preview TTS",
    "openrouter": null,
    "pesos_abiertos": false,
@@ -1888,7 +1888,7 @@
    "fuente": "models.dev",
    "herramientas": false,
    "id": "gemini-2.5-pro-preview-tts",
-   "lanzamiento": "2025-05-01",
+   "lanzamiento": "2025-05-20",
    "nombre": "Gemini 2.5 Pro Preview TTS",
    "openrouter": null,
    "pesos_abiertos": false,
@@ -1948,7 +1948,7 @@
    "nombre": "Gemma 3 4B",
    "openrouter": "google/gemma-3-4b-it",
    "pesos_abiertos": true,
-   "precio_cache": 0.0,
+   "precio_cache": null,
    "precio_entrada": 0.0,
    "precio_salida": 0.0,
    "proveedor": "google",
@@ -1956,7 +1956,7 @@
    "salida": [
     "text"
    ],
-   "salida_max": 117964,
+   "salida_max": 16384,
    "tipo": "texto"
   },
   {
