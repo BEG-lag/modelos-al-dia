@@ -1,7 +1,7 @@
 <!-- Archivo generado por `modelos-al-dia build`. No se edita a mano. -->
 # Tablas comparativas
 
-Datos al **23 de diciembre de 2026**. Versión interactiva: <https://beg-lag.github.io/modelos-al-dia/>.
+Datos al **24 de diciembre de 2026**. Versión interactiva: <https://beg-lag.github.io/modelos-al-dia/>.
 Precios de API en USD por millón de tokens (entrada/salida). Cada dato liga a su fuente.
 Etiquetas: [ESTIMADO], [SUPUESTO] y [BRECHA DE DATO] marcan lo que no está confirmado.
 
@@ -170,7 +170,7 @@ Etiquetas: [ESTIMADO], [SUPUESTO] y [BRECHA DE DATO] marcan lo que no está conf
 | `gemini-helium` | 18 dic 2026 | 1.05M | 66K | $1.50 | $7.50 | audio, imagen, PDF, texto, video |
 | `gemini-4-neon` | 18 nov 2026 | 1.05M | 66K | $3.00 | $15.00 | audio, imagen, PDF, texto, video |
 | `gemini-4-hydrogen` | 12 nov 2026 | 1.05M | 66K | $1.50 | $7.50 | audio, imagen, PDF, texto, video |
-| `gemini-4-carbon` | 10 nov 2026 | 1.05M | 33K | $4.00 | $20.00 | audio, imagen, PDF, texto, video |
+| `gemini-4-carbon` | 10 nov 2026 | 1.05M | 66K | $4.00 | $20.00 | audio, imagen, PDF, texto, video |
 | `gemini-3.8-flash` | 2 sep 2026 | 1.05M | 66K | $1.50 | $7.50 | audio, imagen, PDF, texto, video |
 | `gemini-3.5-flash-lite` | 21 jul 2026 | 1.05M | 66K | $0.30 | $2.50 | audio, imagen, PDF, texto, video |
 | `gemini-3.6-flash` | 21 jul 2026 | 1.05M | 66K | $1.50 | $7.50 | audio, imagen, PDF, texto, video |
@@ -348,16 +348,3 @@ Fuente: [models.dev](https://models.dev) y [OpenRouter](https://openrouter.ai/mo
 | 24 nov 2026 | Google | Blog | [How Gemini is changing the game for Golden State's organization and fans.](https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/) |
 | 24 nov 2026 | Google | Blog | [See what 5 builders are making with Gemini 4 Neon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-neon-builders/) |
 | 24 nov 2026 | Anthropic | API | [We’ve added the data controls API, in beta.](https://platform.claude.com/docs/en/release-notes/overview) |
-| 23 nov 2026 | Google | Blog | [Here are 4 things you didn’t know you could do with Gemini Canvas.](https://blog.google/innovation-and-ai/products/gemini-app/gemini-canvas-tasks/) |
-| 23 nov 2026 | Google | Blog | [See what 6 builders are making with Gemini 4 Hydrogen](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders/) |
-| 23 nov 2026 | Google | Blog | [A more tailored Google Search that’s uniquely yours](https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/) |
-| 23 nov 2026 | Anthropic | API | [We announced the deprecation of the Claude Opus 4.5 model (claude-opus-4-5-20251101 and claude-opus-4-5), with retirement on the Claude API scheduled for January 22, 2027.](https://platform.claude.com/docs/en/release-notes/overview) |
-| 23 nov 2026 | Anthropic | API | [We’ve launched Enterprise Frontier Safeguards (EFS) in beta on Claude Platform, Claude Platform on AWS, and Claude Models on Google Cloud (Anthropic managed).](https://platform.claude.com/docs/en/release-notes/overview) |
-| 23 nov 2026 | Anthropic | API | [The project fix will apply to data for November 20, 2026 (UTC), and later, so counts that you already pulled for those days can change.](https://platform.claude.com/docs/en/release-notes/overview) |
-| 23 nov 2026 | Anthropic | API | [A fix is live for an undercount in the Get Connector Usage endpoint of the Claude Enterprise Analytics API.](https://platform.claude.com/docs/en/release-notes/overview) |
-| 23 nov 2026 | Anthropic | API | [The connector fix applies to data for November 19, 2026 (UTC), and later, so counts that you already pulled for those days can change.](https://platform.claude.com/docs/en/release-notes/overview) |
-| 23 nov 2026 | Anthropic | API | [A fix is live for an undercount of web searches in the List User Activity endpoint of the Claude Enterprise Analytics API.](https://platform.claude.com/docs/en/release-notes/overview) |
-| 23 nov 2026 | Anthropic | API | [On November 24, 2026, a fix for an undercount of project activity in the Claude Enterprise Analytics API will go live.](https://platform.claude.com/docs/en/release-notes/overview) |
-| 23 nov 2026 | Anthropic | API | [We’ve added two event types to organization webhooks, which are in beta.](https://platform.claude.com/docs/en/release-notes/overview) |
-| 23 nov 2026 | Anthropic | API | [The web search fix applies to data for November 17, 2026 (UTC), and later, so counts that you already pulled for those days can change.](https://platform.claude.com/docs/en/release-notes/overview) |
-| 23 nov 2026 | Anthropic | API | [The List User Activity endpoint will change in the same way when you filter by projectid. messagecount and distinctconversationcount can be higher, lastactivitydate can be later, and more users can appear.](https://platform.claude.com/docs/en/release-notes/overview) |
