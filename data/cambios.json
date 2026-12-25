@@ -2,6 +2,15 @@
  {
   "antes": 32768,
   "despues": 65536,
+  "fecha": "2026-12-25",
+  "id": "gemini-4-argon",
+  "nombre": "Gemini 4 Argon",
+  "proveedor": "google",
+  "tipo": "salida_max"
+ },
+ {
+  "antes": 32768,
+  "despues": 65536,
   "fecha": "2026-12-24",
   "id": "gemini-4-carbon",
   "nombre": "Gemini 4 Carbon",

@@ -1,7 +1,7 @@
 <!-- Archivo generado por `modelos-al-dia build`. No se edita a mano. -->
 # Tablas comparativas
 
-Datos al **24 de diciembre de 2026**. Versión interactiva: <https://beg-lag.github.io/modelos-al-dia/>.
+Datos al **25 de diciembre de 2026**. Versión interactiva: <https://beg-lag.github.io/modelos-al-dia/>.
 Precios de API en USD por millón de tokens (entrada/salida). Cada dato liga a su fuente.
 Etiquetas: [ESTIMADO], [SUPUESTO] y [BRECHA DE DATO] marcan lo que no está confirmado.
 
@@ -343,8 +343,3 @@ Fuente: [models.dev](https://models.dev) y [OpenRouter](https://openrouter.ai/mo
 | 30 nov 2026 | Anthropic | API | [We’ve retired the Claude Sonnet 4.5 model (claude-sonnet-4-5-20250929 and claude-sonnet-4-5) on the Claude API.](https://platform.claude.com/docs/en/release-notes/overview) |
 | 30 nov 2026 | Anthropic | API | [In Claude Managed Agents, update each agent that sets speed: "fast" on Claude Opus 4.8 (see Update semantics).](https://platform.claude.com/docs/en/release-notes/overview) |
 | 30 nov 2026 | Anthropic | API | [If your fast mode requests can fall back to Claude Opus 4.8, check that model’s fallback entry.](https://platform.claude.com/docs/en/release-notes/overview) |
-| 24 nov 2026 | OpenAI | API | [Released Healthcare model configurations for the Responses API, pairing select OpenAI models with a harness tailored to clinical questions.](https://developers.openai.com/api/docs/changelog) |
-| 24 nov 2026 | OpenAI | API | [Updated the chat-latest snapshot, which points to the latest model available in ChatGPT for Plus, Pro, Business and Enterprise users.](https://developers.openai.com/api/docs/changelog) |
-| 24 nov 2026 | Google | Blog | [How Gemini is changing the game for Golden State's organization and fans.](https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/) |
-| 24 nov 2026 | Google | Blog | [See what 5 builders are making with Gemini 4 Neon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-neon-builders/) |
-| 24 nov 2026 | Anthropic | API | [We’ve added the data controls API, in beta.](https://platform.claude.com/docs/en/release-notes/overview) |

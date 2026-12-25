@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24",
+ "actualizado": "2026-12-25",
  "modelos": [
   {
    "alias": [],
@@ -884,7 +884,7 @@
    "salida": [
     "text"
    ],
-   "salida_max": 32768,
+   "salida_max": 65536,
    "tipo": "texto"
   },
   {
