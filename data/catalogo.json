@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27",
+ "actualizado": "2026-12-28",
  "modelos": [
   {
    "alias": [],
@@ -1490,66 +1490,6 @@
   },
   {
    "alias": [],
-   "conocimiento": null,
-   "contexto": 1048576,
-   "entrada": [
-    "audio",
-    "image",
-    "pdf",
-    "text",
-    "video"
-   ],
-   "estado": "vigente",
-   "familia": "",
-   "fuente": "openrouter",
-   "herramientas": true,
-   "id": "gemini-3.1-flash-lite-preview",
-   "lanzamiento": "2026-03-03",
-   "nombre": "Gemini 3.1 Flash Lite Preview",
-   "openrouter": "google/gemini-3.1-flash-lite-preview",
-   "pesos_abiertos": false,
-   "precio_cache": 0.0,
-   "precio_entrada": 0.0,
-   "precio_salida": 0.0,
-   "proveedor": "google",
-   "razonamiento": true,
-   "salida": [
-    "text"
-   ],
-   "salida_max": 65536,
-   "tipo": "texto"
-  },
-  {
-   "alias": [],
-   "conocimiento": null,
-   "contexto": 65536,
-   "entrada": [
-    "image",
-    "text"
-   ],
-   "estado": "vigente",
-   "familia": "",
-   "fuente": "openrouter",
-   "herramientas": false,
-   "id": "gemini-3.1-flash-image-preview",
-   "lanzamiento": "2026-02-26",
-   "nombre": "Nano Banana 2 (Gemini 3.1 Flash Image Preview)",
-   "openrouter": "google/gemini-3.1-flash-image-preview",
-   "pesos_abiertos": false,
-   "precio_cache": null,
-   "precio_entrada": 0.0,
-   "precio_salida": 0.0,
-   "proveedor": "google",
-   "razonamiento": true,
-   "salida": [
-    "image",
-    "text"
-   ],
-   "salida_max": 58982,
-   "tipo": "imagen"
-  },
-  {
-   "alias": [],
    "conocimiento": "2025-01",
    "contexto": 1048576,
    "entrada": [
@@ -1640,35 +1580,6 @@
    ],
    "salida_max": 65536,
    "tipo": "texto"
-  },
-  {
-   "alias": [],
-   "conocimiento": null,
-   "contexto": 65536,
-   "entrada": [
-    "image",
-    "text"
-   ],
-   "estado": "vigente",
-   "familia": "",
-   "fuente": "openrouter",
-   "herramientas": false,
-   "id": "gemini-3-pro-image-preview",
-   "lanzamiento": "2025-11-20",
-   "nombre": "Nano Banana Pro (Gemini 3 Pro Image Preview)",
-   "openrouter": "google/gemini-3-pro-image-preview",
-   "pesos_abiertos": false,
-   "precio_cache": 0.0,
-   "precio_entrada": 0.0,
-   "precio_salida": 0.0,
-   "proveedor": "google",
-   "razonamiento": true,
-   "salida": [
-    "image",
-    "text"
-   ],
-   "salida_max": 32768,
-   "tipo": "imagen"
   },
   {
    "alias": [],
@@ -1811,36 +1722,6 @@
    "precio_cache": 0.15,
    "precio_entrada": 1.5,
    "precio_salida": 7.5,
-   "proveedor": "google",
-   "razonamiento": true,
-   "salida": [
-    "text"
-   ],
-   "salida_max": 65536,
-   "tipo": "texto"
-  },
-  {
-   "alias": [],
-   "conocimiento": "2025-01-31",
-   "contexto": 1048576,
-   "entrada": [
-    "audio",
-    "image",
-    "pdf",
-    "text"
-   ],
-   "estado": "vigente",
-   "familia": "",
-   "fuente": "openrouter",
-   "herramientas": true,
-   "id": "gemini-2.5-pro-preview",
-   "lanzamiento": "2025-06-05",
-   "nombre": "Gemini 2.5 Pro Preview 06-05",
-   "openrouter": "google/gemini-2.5-pro-preview",
-   "pesos_abiertos": false,
-   "precio_cache": 0.0,
-   "precio_entrada": 0.0,
-   "precio_salida": 0.0,
    "proveedor": "google",
    "razonamiento": true,
    "salida": [
