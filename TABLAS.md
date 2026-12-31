@@ -1,7 +1,7 @@
 <!-- Archivo generado por `modelos-al-dia build`. No se edita a mano. -->
 # Tablas comparativas
 
-Datos al **29 de diciembre de 2026**. Versión interactiva: <https://beg-lag.github.io/modelos-al-dia/>.
+Datos al **31 de diciembre de 2026**. Versión interactiva: <https://beg-lag.github.io/modelos-al-dia/>.
 Precios de API en USD por millón de tokens (entrada/salida). Cada dato liga a su fuente.
 Etiquetas: [ESTIMADO], [SUPUESTO] y [BRECHA DE DATO] marcan lo que no está confirmado.
 
@@ -337,11 +337,3 @@ Fuente: [models.dev](https://models.dev) y [OpenRouter](https://openrouter.ai/mo
 | 1 dic 2026 | Google | API | [Gemini 2.5 Pro deprecation and automatic routing](https://ai.google.dev/gemini-api/docs/changelog#12-01-2026) |
 | 1 dic 2026 | Google | API | [Gemini 4 Argon deprecation](https://ai.google.dev/gemini-api/docs/changelog#12-01-2026) |
 | 1 dic 2026 | Anthropic | API | [We’ve launched Claude Managed Agents in beta on Amazon Bedrock.](https://platform.claude.com/docs/en/release-notes/overview) |
-| 30 nov 2026 | Google | Blog | [How agents are reshaping software engineering](https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/) |
-| 30 nov 2026 | Google | Blog | [What this year’s Black Friday trends say about how people shop](https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/) |
-| 30 nov 2026 | Anthropic | API | [The Claude Enterprise Analytics API now reports daily usage of the new projects experience, in beta for Claude Enterprise organizations, at GET /v1/organizations/analytics/projects.](https://platform.claude.com/docs/en/release-notes/overview) |
-| 30 nov 2026 | Anthropic | API | [We’ve removed fast mode for Claude Opus 4.8.](https://platform.claude.com/docs/en/release-notes/overview) |
-| 30 nov 2026 | Anthropic | API | [The Compliance API now covers the new projects experience, in beta for Claude Enterprise organizations.](https://platform.claude.com/docs/en/release-notes/overview) |
-| 30 nov 2026 | Anthropic | API | [We’ve retired the Claude Sonnet 4.5 model (claude-sonnet-4-5-20250929 and claude-sonnet-4-5) on the Claude API.](https://platform.claude.com/docs/en/release-notes/overview) |
-| 30 nov 2026 | Anthropic | API | [In Claude Managed Agents, update each agent that sets speed: "fast" on Claude Opus 4.8 (see Update semantics).](https://platform.claude.com/docs/en/release-notes/overview) |
-| 30 nov 2026 | Anthropic | API | [If your fast mode requests can fall back to Claude Opus 4.8, check that model’s fallback entry.](https://platform.claude.com/docs/en/release-notes/overview) |
