@@ -1,7 +1,7 @@
 <!-- Archivo generado por `modelos-al-dia build`. No se edita a mano. -->
 # Tablas comparativas
 
-Datos al **31 de diciembre de 2026**. Versión interactiva: <https://beg-lag.github.io/modelos-al-dia/>.
+Datos al **1 de enero de 2027**. Versión interactiva: <https://beg-lag.github.io/modelos-al-dia/>.
 Precios de API en USD por millón de tokens (entrada/salida). Cada dato liga a su fuente.
 Etiquetas: [ESTIMADO], [SUPUESTO] y [BRECHA DE DATO] marcan lo que no está confirmado.
 
@@ -330,10 +330,3 @@ Fuente: [models.dev](https://models.dev) y [OpenRouter](https://openrouter.ai/mo
 | 2 dic 2026 | Google | API | [Gemini 4 Live (gemini-4-live)](https://ai.google.dev/gemini-api/docs/changelog#12-02-2026) |
 | 2 dic 2026 | Google | API | [Gemini 4 Live Translate (gemini-4-live-translate)](https://ai.google.dev/gemini-api/docs/changelog#12-02-2026) |
 | 2 dic 2026 | Anthropic | Blog | [Joint statement on transition to post-quantum cryptography](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography) |
-| dic 2026 | xAI | API | [Ramp limits](https://docs.x.ai/docs/release-notes) |
-| 1 dic 2026 | Google | Blog | [Ask Family Link makes managing parental controls easier](https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/) |
-| 1 dic 2026 | Google | API | [Gemini 4 Carbon and Gemini 4 Argon standard pricing](https://ai.google.dev/gemini-api/docs/changelog#12-01-2026) |
-| 1 dic 2026 | Google | API | [Gemini 2.5 Flash deprecation and automatic routing](https://ai.google.dev/gemini-api/docs/changelog#12-01-2026) |
-| 1 dic 2026 | Google | API | [Gemini 2.5 Pro deprecation and automatic routing](https://ai.google.dev/gemini-api/docs/changelog#12-01-2026) |
-| 1 dic 2026 | Google | API | [Gemini 4 Argon deprecation](https://ai.google.dev/gemini-api/docs/changelog#12-01-2026) |
-| 1 dic 2026 | Anthropic | API | [We’ve launched Claude Managed Agents in beta on Amazon Bedrock.](https://platform.claude.com/docs/en/release-notes/overview) |
